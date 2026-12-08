@@ -1,12 +1,30 @@
 {
-  "timestamp": "2026-12-07T21:30:09.310499",
-  "fetched_count": 60,
+  "timestamp": "2026-12-08T10:12:09.128572",
+  "fetched_count": 50,
   "nodes": [
+    {
+      "id": "live-overall-why-nostalgia-and-retro-tech-went-mainst",
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "category": "overall",
+      "date": "2026-12-08",
+      "impact": "MODERATE",
+      "company": "MIT Tech Review AI",
+      "tldr": "Kari Lawler isn\u2019t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light...",
+      "specs": {
+        "source": "MIT Tech Review AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#AITrend"
+      ],
+      "sourceUrl": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "details": "Kari Lawler isn\u2019t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers.&#160; As befits a streamer whose&#8230;"
+    },
     {
       "id": "live-overall-ai-s-cryptography-scare-exposed-a-commun",
       "title": "AI\u2019s cryptography scare exposed a communication problem that isn\u2019t going away",
       "category": "overall",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "MIT Tech Review AI",
       "tldr": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography\u2014which hides sensitive data li...",
@@ -24,7 +42,7 @@
       "id": "live-overall-the-download-openai-s-chief-scientist-ha",
       "title": "The Download: OpenAI\u2019s chief scientist has an AI slowdown plan",
       "category": "overall",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "MIT Tech Review AI",
       "tldr": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI\u2019s chief scientist: \u201cWe ...",
@@ -33,8 +51,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#OpenAI",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#OpenAI"
       ],
       "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
       "details": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d \u2014Will Douglas Heaven Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he&#8230;"
@@ -43,7 +61,7 @@
       "id": "live-overall-openai-s-chief-scientist-we-must-establi",
       "title": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
       "category": "overall",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "MIT Tech Review AI",
       "tldr": "Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. \u201cThe scenario I am most concerned about is that ...",
@@ -52,8 +70,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#OpenAI",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#OpenAI"
       ],
       "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
       "details": "Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. \u201cThe scenario I am most concerned about is that we will enter an arms race on AI,\u201d he told me last Tuesday. \u201cI\u2019m worried that unchecked development could lead to systems that&#8230;"
@@ -62,7 +80,7 @@
       "id": "live-overall-the-download-air-breathing-satellites-an",
       "title": "The Download: Air-breathing satellites and AI\u2019s drug industry takeover",
       "category": "overall",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "MIT Tech Review AI",
       "tldr": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a...",
@@ -77,132 +95,28 @@
       "details": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet\u2019s&#8230;"
     },
     {
-      "id": "live-overall-here-s-how-ai-is-hijacking-the-drug-indu",
-      "title": "Here\u2019s how AI is hijacking the drug industry from the inside",
-      "category": "overall",
-      "date": "2026-12-07",
+      "id": "live-agentic_ai-post-quantum-ssh-on-the-hub",
+      "title": "Post-quantum SSH on the Hub",
+      "category": "agentic_ai",
+      "date": "2026-12-08",
       "impact": "MODERATE",
-      "company": "MIT Tech Review AI",
-      "tldr": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: \u201cI am the captain now.\u201d Lately, Anthropic, ...",
+      "company": "Hugging Face Blog",
+      "tldr": "",
       "specs": {
-        "source": "MIT Tech Review AI",
+        "source": "Hugging Face Blog",
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Anthropic",
-        "#UnitedNations"
+        "#AITrend"
       ],
-      "sourceUrl": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "details": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: \u201cI am the captain now.\u201d Lately, Anthropic, the frontier AI lab that went public in history\u2019s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario&#8230;"
-    },
-    {
-      "id": "live-overall-why-personalized-llm-agents-fail-at-impl",
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "category": "overall",
-      "date": "2026-12-07",
-      "impact": "HIGH",
-      "company": "arXiv CS.AI",
-      "tldr": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communi...",
-      "specs": {
-        "source": "arXiv CS.AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#AgenticAI",
-        "#Governance",
-        "#UnitedNations",
-        "#Reasoning"
-      ],
-      "sourceUrl": "https://arxiv.org/abs/2612.06323",
-      "details": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 27,720 items, we find that assistants honor explicitly declared revisions with near-perfect accuracy but barely recognize revisions implied by events, performing significantly below chance at 2.2 to 13.3\\%. These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3\\% accuracy, maintaining 90.0\\% on strictly unambiguous subsets where model accuracy falls to 2.2\\%. We demonstrate that this deficit is neither a long-context retrieval failure nor a bottleneck solvable by increased test-time computation. Blind-scored reasoning traces reveal a dissociation between stated reasoning and final choice where models that derive an event's consequence are no more likely to act on it than those that do not. The strongest predictor we identify is the weight the interaction places on the initial statement, which is set by the framing. Recasting the exchange as an ordinary conversation rather than an evaluation improves accuracy by 52 points, while inducing a mirror vulnerability where assistants improperly override explicit preferences. A deployed system can thus be overly deferential to initial statements and insufficiently deferential to recent ones, demonstrating that robust preference supersession relies fundamentally on the dynamics of the user-agent coupling. We have released the datasets, model output, and code."
-    },
-    {
-      "id": "live-overall-how-large-language-models-can-autonomous",
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a ",
-      "category": "overall",
-      "date": "2026-12-07",
-      "impact": "HIGH",
-      "company": "arXiv CS.AI",
-      "tldr": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wil...",
-      "specs": {
-        "source": "arXiv CS.AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#Governance",
-        "#DeepSeek",
-        "#UnitedNations",
-        "#Reasoning"
-      ],
-      "sourceUrl": "https://arxiv.org/abs/2612.06327",
-      "details": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step tasks are reliable once a previously unrecognized structured-output defect is fixed (a reasoning field must precede the numeric answer), but integration across steps fails through several distinct mechanisms, and one representation can make a step numerically ill-conditioned. Delegated to code, the picture changes. Across the seven models, writing a program yields a fully correct top-down answer in 82% of runs versus 39% answering directly (60% under a looser tolerance); given only a natural-language specification, the four strongest models wrote a correct solver passing 29 ground-truth tests in 20 of 20 attempts, and formulated four plain-English decision problems correctly in 128 of 128 runs. What remains are silent specification errors: chiefly treating a sunk cost as decision-relevant (21 of 32 formulation runs for DeepSeek; GPT-4o's power-utility code applies the invalid shortcut in 3 of 5 attempts) and entering a positive predictive value where a sensitivity is required (GPT-4o, 0 of 8). We conclude that the boundary lies not in arithmetic but in specification and verification, and offer a design principle: the model determines what to compute, the code computes it, and checks must verify its correctness."
-    },
-    {
-      "id": "live-overall-swo-structured-workflow-optimization-for",
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "category": "overall",
-      "date": "2026-12-07",
-      "impact": "HIGH",
-      "company": "arXiv CS.AI",
-      "tldr": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appro...",
-      "specs": {
-        "source": "arXiv CS.AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#Meta",
-        "#Governance",
-        "#AgenticAI",
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://arxiv.org/abs/2612.06334",
-      "details": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for iterative agent self-improvement. SWO provides the meta-optimizer with three forms of structured context: (1) structured failure evidence, (2) an explicit editable-surface representation over prompts, tools, workflow scaffolding, and executable code, and (3) cross-iteration optimization memory that records previous interventions and outcomes. This structure helps the optimizer diagnose failures, select appropriate intervention surfaces, and avoid redundant or regressive updates. Across the tau-bench benchmark family and VitaBench, SWO consistently improves task success and outperforms unconstrained native-agent self-optimization. SWO achieves up to a 21.0-point Pass^1 improvement on the tau-bench benchmark family and a 6.7-point improvement on VitaBench, while reducing optimization-token usage by approximately 17.4% and 27.3%, respectively. These results suggest that reliable agent self-improvement depends not only on stronger optimization models, but also on structuring the evidence, intervention space, and optimization history available to the optimizer."
-    },
-    {
-      "id": "live-overall-ownpi-your-own-principal-investigator",
-      "title": "OwnPI: Your Own Principal Investigator",
-      "category": "overall",
-      "date": "2026-12-07",
-      "impact": "MODERATE",
-      "company": "arXiv CS.AI",
-      "tldr": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research ...",
-      "specs": {
-        "source": "arXiv CS.AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#AgenticAI",
-        "#Governance",
-        "#EUAIAct",
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://arxiv.org/abs/2612.06341",
-      "details": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a general research core from domain-specific extensions. The core organizes work into stages, applies iterative produce--review cycles to research objectives, and provides high-level guidance on the overall direction of a project. It also supports the management of research progress, ongoing processes, and plans over long-running research trajectories. The domain-specific extensions include a hierarchical knowledge base and an agent-facing toolkit for brain-data research workflows. Ultimately, OwnPI aims to automate as much of the research process as possible to accelerate the pace of scientific research. The source code and product downloads are available at https://github.com/yzz673/OwnPI."
-    },
-    {
-      "id": "live-overall-language-mass-precision-a-measure-theore",
-      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-      "category": "overall",
-      "date": "2026-12-07",
-      "impact": "HIGH",
-      "company": "arXiv CS.AI",
-      "tldr": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We p...",
-      "specs": {
-        "source": "arXiv CS.AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#Governance",
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://arxiv.org/abs/2612.06345",
-      "details": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the mass of the entire model language. These masses are not empirical frequencies and do not constitute a stochastic model of the process. Rather, they are derived from a a fixed, full-support, reference measure that renders language precision well-defined for infinite languages and supports additive trace-level attribution of imprecision. We demonstrate that LMP satisfies the precision axioms of Tax et al. LMP separates precision from fitness, respects language inclusion, penalises overgeneralisation, and remains invariant under model-language equivalence. Under a geometric prior, LMP enables efficient exact computation for regular model languages. Evaluation on three heterogeneous real event logs shows that model rankings are largely stable under trace-prior variations and robust to log subsampling."
+      "sourceUrl": "https://huggingface.co/blog/ssh-post-quantum",
+      "details": "Live news development fetched from official RSS feed."
     },
     {
       "id": "live-agentic_ai-harness-adapters-for-all-now",
       "title": "Harness Adapters for All, Now!",
       "category": "agentic_ai",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "Hugging Face Blog",
       "tldr": "",
@@ -220,7 +134,7 @@
       "id": "live-agentic_ai-ash-a-leading-physical-ai-model-built-fo",
       "title": "Ash: a leading Physical AI model built for the edge",
       "category": "agentic_ai",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "HIGH",
       "company": "Hugging Face Blog",
       "tldr": "",
@@ -238,7 +152,7 @@
       "id": "live-agentic_ai-welcome-qwen-4-cutting-edge-intelligence",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "category": "agentic_ai",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "Hugging Face Blog",
       "tldr": "",
@@ -256,7 +170,7 @@
       "id": "live-agentic_ai-molmo-3-bringing-3d-understanding-and-gr",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "category": "agentic_ai",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "HIGH",
       "company": "Hugging Face Blog",
       "tldr": "",
@@ -271,121 +185,10 @@
       "details": "Live news development fetched from official RSS feed."
     },
     {
-      "id": "live-agentic_ai-visionpsy2-pushing-the-sub-1b-frontier-f",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "category": "agentic_ai",
-      "date": "2026-12-07",
-      "impact": "MODERATE",
-      "company": "Hugging Face Blog",
-      "tldr": "",
-      "specs": {
-        "source": "Hugging Face Blog",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#AITrend"
-      ],
-      "sourceUrl": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "details": "Live news development fetched from official RSS feed."
-    },
-    {
-      "id": "live-agentic_ai-agentic-ai-native-os-veda-comes-with-ful",
-      "title": "Agentic AI Native OS Veda Comes with Full Agentic Mode",
-      "category": "agentic_ai",
-      "date": "2026-12-07",
-      "impact": "MODERATE",
-      "company": "HackerNews Agentic AI",
-      "tldr": "Article URL: https://github.com/vahmoh/Veda/commit/8a9e46a6a7743a11752c0270f3af1a05fa513417 Comments URL: https://news.ycombinator.com/item?id=50689417 Points: 2 # Comments: 2",
-      "specs": {
-        "source": "HackerNews Agentic AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#AgenticAI"
-      ],
-      "sourceUrl": "https://github.com/vahmoh/Veda/commit/8a9e46a6a7743a11752c0270f3af1a05fa513417",
-      "details": "Article URL: https://github.com/vahmoh/Veda/commit/8a9e46a6a7743a11752c0270f3af1a05fa513417 Comments URL: https://news.ycombinator.com/item?id=50689417 Points: 2 # Comments: 2"
-    },
-    {
-      "id": "live-agentic_ai-what-defenders-need-to-know-about-agenti",
-      "title": "What defenders need to know about agentic AI framework ARTEX threat actors abuse",
-      "category": "agentic_ai",
-      "date": "2026-12-07",
-      "impact": "MODERATE",
-      "company": "HackerNews Agentic AI",
-      "tldr": "Article URL: https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/ Comments URL: https://news.ycombin...",
-      "specs": {
-        "source": "HackerNews Agentic AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#Microsoft",
-        "#AISecurity",
-        "#AgenticAI",
-        "#Governance"
-      ],
-      "sourceUrl": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-      "details": "Article URL: https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/ Comments URL: https://news.ycombinator.com/item?id=50667301 Points: 2 # Comments: 0"
-    },
-    {
-      "id": "live-agentic_ai-the-state-of-agentic-ai-shit-with-good-f",
-      "title": "The State of Agentic AI: Shit with Good Formatting",
-      "category": "agentic_ai",
-      "date": "2026-12-07",
-      "impact": "MODERATE",
-      "company": "HackerNews Agentic AI",
-      "tldr": "Article URL: https://github.com/kbr-/shit-with-good-formatting Comments URL: https://news.ycombinator.com/item?id=50650338 Points: 1 # Comments: 2",
-      "specs": {
-        "source": "HackerNews Agentic AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#AgenticAI"
-      ],
-      "sourceUrl": "https://github.com/kbr-/shit-with-good-formatting",
-      "details": "Article URL: https://github.com/kbr-/shit-with-good-formatting Comments URL: https://news.ycombinator.com/item?id=50650338 Points: 1 # Comments: 2"
-    },
-    {
-      "id": "live-agentic_ai-using-agentic-ai-to-create-the-next-gene",
-      "title": "Using Agentic AI to create the next generation of non-Java Kafka clients",
-      "category": "agentic_ai",
-      "date": "2026-12-07",
-      "impact": "MODERATE",
-      "company": "HackerNews Agentic AI",
-      "tldr": "Article URL: https://developer.confluent.io/blog/using-agentic-ai-to-create-non-java-clients/ Comments URL: https://news.ycombinator.com/item?id=50640178 Points: 1 # Comments: 0",
-      "specs": {
-        "source": "HackerNews Agentic AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#AgenticAI"
-      ],
-      "sourceUrl": "https://developer.confluent.io/blog/using-agentic-ai-to-create-non-java-clients/",
-      "details": "Article URL: https://developer.confluent.io/blog/using-agentic-ai-to-create-non-java-clients/ Comments URL: https://news.ycombinator.com/item?id=50640178 Points: 1 # Comments: 0"
-    },
-    {
-      "id": "live-agentic_ai-using-agentic-ai-to-create-the-next-gene",
-      "title": "Using Agentic AI to create the next generation of non-Java Kafka clients",
-      "category": "agentic_ai",
-      "date": "2026-12-07",
-      "impact": "MODERATE",
-      "company": "HackerNews Agentic AI",
-      "tldr": "Article URL: https://developer.confluent.io/blog/using-agentic-ai-to-create-non-java-clients/ Comments URL: https://news.ycombinator.com/item?id=50631576 Points: 1 # Comments: 0",
-      "specs": {
-        "source": "HackerNews Agentic AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#AgenticAI"
-      ],
-      "sourceUrl": "https://developer.confluent.io/blog/using-agentic-ai-to-create-non-java-clients/",
-      "details": "Article URL: https://developer.confluent.io/blog/using-agentic-ai-to-create-non-java-clients/ Comments URL: https://news.ycombinator.com/item?id=50631576 Points: 1 # Comments: 0"
-    },
-    {
       "id": "live-models-joint-statement-from-openai-and-anthropi",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "category": "models",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "OpenAI Newsroom",
       "tldr": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected.",
@@ -394,9 +197,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
+        "#UnitedNations",
         "#OpenAI",
-        "#Anthropic",
-        "#UnitedNations"
+        "#Anthropic"
       ],
       "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "details": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST\u2019s post-quantum standards, which are unaffected."
@@ -405,7 +208,7 @@
       "id": "live-models-expanding-ai-access-for-california-s-pub",
       "title": "Expanding AI access for California\u2019s public servants",
       "category": "models",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "OpenAI Newsroom",
       "tldr": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
@@ -423,7 +226,7 @@
       "id": "live-models-sierra-completes-3-months-of-work-in-2-d",
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "category": "models",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "OpenAI Newsroom",
       "tldr": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
@@ -441,7 +244,7 @@
       "id": "live-models-how-we-measure-alignment",
       "title": "How we measure alignment",
       "category": "models",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "OpenAI Newsroom",
       "tldr": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
@@ -459,7 +262,7 @@
       "id": "live-models-intuit-and-openai-build-nightfalcon-to-s",
       "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
       "category": "models",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "OpenAI Newsroom",
       "tldr": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
@@ -474,10 +277,50 @@
       "details": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation."
     },
     {
+      "id": "live-companies-american-manufacturing-needs-you-nvidia-",
+      "title": "American Manufacturing Needs You, NVIDIA\u2019s Suppliers Say",
+      "category": "companies",
+      "date": "2026-12-08",
+      "impact": "CRITICAL",
+      "company": "NVIDIA Newsroom",
+      "tldr": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first co...",
+      "specs": {
+        "source": "NVIDIA Newsroom",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#NVIDIA",
+        "#Governance",
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "details": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But [\u2026]"
+    },
+    {
+      "id": "live-companies-nvidia-open-models-invite-researchers-to",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "category": "companies",
+      "date": "2026-12-08",
+      "impact": "HIGH",
+      "company": "NVIDIA Newsroom",
+      "tldr": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world\u2019s top machine learning conferences, NVIDIA is equipping resear...",
+      "specs": {
+        "source": "NVIDIA Newsroom",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#NVIDIA",
+        "#EUAIAct",
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "details": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world\u2019s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [\u2026]"
+    },
+    {
       "id": "live-companies-nvidia-s-gilad-shainer-the-network-conne",
       "title": "NVIDIA\u2019s Gilad Shainer: The Network Connects Racks of Servers Into \u2018One Computer\u2019",
       "category": "companies",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "NVIDIA Newsroom",
       "tldr": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory \u2014 from servers, CPUs, GPUs and LPUs to DPUs, NIC...",
@@ -486,9 +329,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
+        "#NVIDIA",
         "#Governance",
-        "#NVIDIA"
+        "#UnitedNations"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
       "details": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory \u2014 from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches \u2014 he sees one thing. \u201cI see a single unit of computing,\u201d he said Thursday in a spotlight session at GTC Washington, [\u2026]"
@@ -497,7 +340,7 @@
       "id": "live-companies-light-switch-to-dimmer-nvidia-s-vladimir",
       "title": "Light Switch to Dimmer: NVIDIA\u2019s Vladimir Troy and Warren Barkley on Data Centers That Work With the",
       "category": "companies",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "NVIDIA Newsroom",
       "tldr": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. T...",
@@ -506,9 +349,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
+        "#NVIDIA",
         "#Governance",
-        "#NVIDIA"
+        "#UnitedNations"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/grid-data-centers/",
       "details": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is [\u2026]"
@@ -517,7 +360,7 @@
       "id": "live-companies-nvidia-s-sam-stanwyck-super-intelligence",
       "title": "NVIDIA\u2019s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate ",
       "category": "companies",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "CRITICAL",
       "company": "NVIDIA Newsroom",
       "tldr": "Accelerated computing is helping close the gap between today\u2019s quantum processors and machines that can solve some of science\u2019s hardest problems. At NVIDIA GTC Washington, D.C. on ...",
@@ -532,48 +375,10 @@
       "details": "Accelerated computing is helping close the gap between today\u2019s quantum processors and machines that can solve some of science\u2019s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, [\u2026]"
     },
     {
-      "id": "live-companies-nvidia-s-rory-kelleher-in-healthcare-ai-",
-      "title": "NVIDIA\u2019s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "category": "companies",
-      "date": "2026-12-07",
-      "impact": "CRITICAL",
-      "company": "NVIDIA Newsroom",
-      "tldr": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every pat...",
-      "specs": {
-        "source": "NVIDIA Newsroom",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#AgenticAI",
-        "#NVIDIA"
-      ],
-      "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "details": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA\u2019s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and global head of business [\u2026]"
-    },
-    {
-      "id": "live-companies-what-matters-is-doing-it-us-department-o",
-      "title": "\u2018What Matters Is Doing It\u2019: US Department of Energy\u2019s Dar\u00edo Gil and NVIDIA\u2019s Ian Buck on Genesis Mis",
-      "category": "companies",
-      "date": "2026-12-07",
-      "impact": "MODERATE",
-      "company": "NVIDIA Newsroom",
-      "tldr": "In just one year, the U.S. Department of Energy (DOE)\u2019s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical minerals. Dar\u00edo...",
-      "specs": {
-        "source": "NVIDIA Newsroom",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#UnitedNations",
-        "#NVIDIA"
-      ],
-      "sourceUrl": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-      "details": "In just one year, the U.S. Department of Energy (DOE)\u2019s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical minerals. Dar\u00edo Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis [\u2026]"
-    },
-    {
       "id": "live-security-cisa-adds-one-known-exploited-vulnerabil",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "category": "security",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "HIGH",
       "company": "CISA Cybersecurity",
       "tldr": "CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server ...",
@@ -582,11 +387,11 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Microsoft",
+        "#EUAIAct",
         "#AISecurity",
-        "#Fellowship",
         "#Governance",
-        "#EUAIAct"
+        "#Fellowship",
+        "#Microsoft"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
       "details": "CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of&nbsp;KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the&nbsp;specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s&nbsp;KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance."
@@ -595,7 +400,7 @@
       "id": "live-security-cisa-adds-three-known-exploited-vulnerab",
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "category": "security",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "HIGH",
       "company": "CISA Cybersecurity",
       "tldr": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorr...",
@@ -604,8 +409,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Microsoft",
         "#AISecurity",
+        "#Microsoft",
         "#Governance",
         "#Fellowship"
       ],
@@ -616,7 +421,7 @@
       "id": "live-security-cisa-adds-one-known-exploited-vulnerabil",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "category": "security",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "HIGH",
       "company": "CISA Cybersecurity",
       "tldr": "CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Au...",
@@ -636,7 +441,7 @@
       "id": "live-security-defense-critical-infrastructure-communit",
       "title": "Defense Critical Infrastructure Community Coordination Guide",
       "category": "security",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "HIGH",
       "company": "CISA Cybersecurity",
       "tldr": "Military installations depend on critical infrastructure\u2014including electricity, water, transportation, communications, fuel and other essential services\u2014often owned and operated by...",
@@ -645,10 +450,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AISecurity",
+        "#UnitedNations",
         "#Governance",
-        "#DefenseAI",
-        "#UnitedNations"
+        "#AISecurity",
+        "#DefenseAI"
       ],
       "sourceUrl": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
       "details": "Military installations depend on critical infrastructure\u2014including electricity, water, transportation, communications, fuel and other essential services\u2014often owned and operated by private utilities, commercial partners, and local government.&nbsp; This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners. It is not a crisis-management or incident-response playbook. Instead, this guide focuses on steady-state preparedness before a crisis occurs. It outlines a practical, five-step framework that can help clarify shared dependencies and strengthen resilience: Identify key stakeholders across defense, federal, state, local and private sector organizations; Map mission dependencies and identify interdependencies and potential single points of failure; Establish durable relationships and information-sharing forums before a crisis occurs; Build resilience plans that document roles, escalation processes, fallback procedures and recovery priorities; Exercise and validate plans through tabletop, functional and full-scale exercises. The guide supports an all-hazards approach to preparedness and emphasizes the importance of communication, mutual-aid agreements, coordinated planning and recurring exercises to help prepare for and recover from disruptions."
@@ -657,7 +462,7 @@
       "id": "live-security-nextgen-healthcare-mirth-connect",
       "title": "Nextgen Healthcare Mirth Connect",
       "category": "security",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "CISA Cybersecurity",
       "tldr": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would r...",
@@ -666,10 +471,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AISecurity",
+        "#UnitedNations",
         "#Governance",
-        "#DefenseAI",
-        "#UnitedNations"
+        "#AISecurity",
+        "#DefenseAI"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
       "details": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are affected: BridgeLink &lt;26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062) CVSS Vendor Equipment v3 9.8 Innovar Healthcare BridgeLink 3 Vulnerabilities Use of Default Credentials, Insufficiently Protected Credentials, Weak Password Requirements Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Nextgen Healthcare - United States BridgeLink - United States Open Integration Engine - Germany Vulnerabilities Expand All + CVE-2026-128050 If a new instance of Mirth Connect, Open Integration Engine, or BridgeLink is installed but remains default admin password is not changed and its API port is left exposed on the network, and the Role Based Access Control extension (Mirth Connect only) is not installed or configured to limit API privileges. A potential attacker could login to that server with the default admin credentials and create channels that execute arbitrary scripts that will run on that local machine. Read More 3 Affected Products Nextgen Healthcare Mirth Connect &lt;4.7.0 Product Status: known_affected Remediations MitigationNextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. MitigationUsers can download the latest official Docker image from the NextGen Healthcare customer portal. Innovar Healthcare BridgeLink &lt;26.3.1 Product Status: known_affected Remediations Vendor fixIf users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. MitigationBridgeLink has addressed the issue in version 26.3.1 and later. Open Integration Engine Open Integration Engine &lt;=4.6.0 Product Status: known_affected Remediations Vendor fixIf users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Vendor fixOpen Integration Engine recommends users update to version 4.6.1. Additional Metrics Relevant CWE: CWE-1392 Use of Default Credentials CVSS Version Base Score Base Severity Vector String 3.1 9.8 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H 4.0 9.3 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-128061 When keystore credentials are not explicitly set by the system administrator, those credentials may be left as default values and are not automatically changed to secure random values. In the case of Mirth Connect, this applies only to the official Docker image. Read More 5 Affected Products Nextgen Healthcare Mirth Connect &lt;4.7.0 Product Status: known_affected Remediations Innovar Healthcare BridgeLink &lt;26.3.1 Product Status: known_affected Remediations Vendor fixIf users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. MitigationBridgeLink has addressed the issue in version 26.3.1 and later. Open Integration Engine Open Integration Engine &lt;=4.6.0 Product Status: known_affected Remediations Innovar Healthcare BridgeLink &lt;26.3.1 Product Status: known_affected Remediations Vendor fixIf users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. MitigationBridgeLink has addressed the issue in version 26.3.1 and later. Nextgen Healthcare Mirth Connect &lt;=4.7.1 Product Status: known_affected Remediations MitigationNextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. MitigationUsers can download the latest official Docker image from the NextGen Healthcare customer portal. Additional Metrics Relevant CWE: CWE-522 Insufficiently Protected Credentials CVSS Version Base Score Base Severity Vector String 3.1 6.4 MEDIUM CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H 4.0 7.1 HIGH CVSS:4.0/AV:L/AC:H/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-128062 The default installations of Mirth Connect, Open Integration Engine, and BridgeLink have no minimum length or minimum upper/lower/numeric/special character requirements set for passwords, unless you set those limits in the Install Wizard (Mirth Connect only) or in the mirth.properties configuration file Read More 8 Affected Products Nextgen Healthcare Mirth Connect &lt;4.7.0 Product Status: known_affected Remediations Innovar Healthcare BridgeLink &lt;26.3.1 Product Status: known_affected Remediations Vendor fixIf users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. MitigationBridgeLink has addressed the issue in version 26.3.1 and later. Open Integration Engine Open Integration Engine &lt;=4.6.0 Product Status: known_affected Remediations Vendor fixIf users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Vendor fixOpen Integration Engine recommends users update to version 4.6.1. Innovar Healthcare BridgeLink &lt;26.3.1 Product Status: known_affected Remediations Vendor fixIf users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. MitigationBridgeLink has addressed the issue in version 26.3.1 and later. Nextgen Healthcare Mirth Connect &lt;=4.7.1 Product Status: known_affected Remediations MitigationNextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. MitigationUsers can download the latest official Docker image from the NextGen Healthcare customer portal. Innovar Healthcare BridgeLink &lt;26.3.1 Product Status: known_affected Remediations Vendor fixIf users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. MitigationBridgeLink has addressed the issue in version 26.3.1 and later. Nextgen Healthcare Mirth Connect &lt;=4.7.1 Product Status: known_affected Remediations MitigationNextgen Healthcare has addressed the vulnerabilities in version 4.7.0. Channel scripts are now disabled by default server-wide, and an administrator must manually enable scripting by setting a configuration variable. MitigationUsers can download the latest official Docker image from the NextGen Healthcare customer portal. Open Integration Engine Open Integration Engine &lt;=4.6.0 Product Status: known_affected Remediations Vendor fixIf users are unable to update to the fixed version, editing the mirth.properties configuration file will allow for updating password requirements. Vendor fixOpen Integration Engine recommends users update to version 4.6.1. Additional Metrics Relevant CWE: CWE-521 Weak Password Requirements CVSS Version Base Score Base Severity Vector String 3.1 6.5 MEDIUM CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N 4.0 6.9 MEDIUM CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N View CVE Details Acknowledgments Jeroen van der Ham-de Vos and Gus Verbeek reported these vulnerabilities to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.&nbsp; Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet.&nbsp; Locate control system networks and remote devices behind firewalls and isolating them from business networks.&nbsp; When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.&nbsp; CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.&nbsp; CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies.&nbsp; CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets.&nbsp; Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies.&nbsp; Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.&nbsp; CISA also recommends users take the following measures to protect themselves from social engineering attacks:&nbsp; Do not click web links or open attachments in unsolicited email messages.&nbsp; Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams.&nbsp; Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks.&nbsp; No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-01 Date Revision Summary 2026-12-01 1 Initial Publication Legal Notice and Terms of Use"
@@ -678,7 +483,7 @@
       "id": "live-fellowships-nsf-launches-accelerated-bachelor-s-to-p",
       "title": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanc",
       "category": "fellowships",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "HIGH",
       "company": "NSF News",
       "tldr": "The U.S. National Science Foundation today announced the NSF Accelerated Bachelor's to PhD (NSF AccelPhD) program. This pilot initiative will support innovative bachelor's-to-docto...",
@@ -696,7 +501,7 @@
       "id": "live-fellowships-nsf-announces-inaugural-x-labs-selection",
       "title": "NSF announces inaugural X-Labs selections focused on advancing scientific instrumentation",
       "category": "fellowships",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "NSF News",
       "tldr": "The U.S. National Science Foundation announced its intention to select seven teams to receive NSF X-Labs Phase 0 awards in the Scientific Instrumentation for Sensing and Imaging to...",
@@ -714,7 +519,7 @@
       "id": "live-fellowships-podcast-lasers-so-powerful-we-can-t-meas",
       "title": "Podcast: Lasers so powerful we can't measure them",
       "category": "fellowships",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "NSF News",
       "tldr": "Thomas White discusses the NSF Diagnostics for Extreme Light collaboration and its goal of improving the ability to make precise measurements at current and future high-power laser...",
@@ -732,7 +537,7 @@
       "id": "live-fellowships-nsf-statement-on-advancing-the-thirty-me",
       "title": "NSF statement on advancing the Thirty-Meter Telescope to the Final Design Phase",
       "category": "fellowships",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "NSF News",
       "tldr": "The U.S. National Science Foundation (NSF) has informed the Thirty-Meter Telescope International Organization (TIO) that the Thirty-Meter Telescope (TMT) project will advance to th...",
@@ -750,7 +555,7 @@
       "id": "live-fellowships-podcast-can-crispr-change-the-future-of-",
       "title": "Podcast: Can CRISPR change the future of food?",
       "category": "fellowships",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "NSF News",
       "tldr": "U.S. National Science Foundation-supported researcher Yiping Qi discusses the development of a CRISPR-combo system and how his lab is using it to transform perennial crops...",
@@ -765,10 +570,46 @@
       "details": "U.S. National Science Foundation-supported researcher Yiping Qi discusses the development of a CRISPR-combo system and how his lab is using it to transform perennial crops..."
     },
     {
+      "id": "live-military-pentagon-is-developing-baseline-ai-train",
+      "title": "Pentagon is developing baseline AI training for personnel",
+      "category": "military",
+      "date": "2026-12-08",
+      "impact": "MODERATE",
+      "company": "Defense One AI",
+      "tldr": "The Defense Intelligence Training and Education Board is working on some \"very basic\" requirements, a top training official said.",
+      "specs": {
+        "source": "Defense One AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#DefenseAI"
+      ],
+      "sourceUrl": "https://www.defenseone.com/policy/2026/12/pentagon-developing-baseline-ai-training/417618/",
+      "details": "The Defense Intelligence Training and Education Board is working on some \"very basic\" requirements, a top training official said."
+    },
+    {
+      "id": "live-military-army-s-panama-jungle-school-trains-soldi",
+      "title": "Army\u2019s Panama jungle school trains soldiers to operate in South America and beyond",
+      "category": "military",
+      "date": "2026-12-08",
+      "impact": "MODERATE",
+      "company": "Defense One AI",
+      "tldr": "Western Hemisphere Command is exploring new exercises that focus on counter-cartel mission.",
+      "specs": {
+        "source": "Defense One AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://www.defenseone.com/policy/2026/12/armys-panama-jungle-school-trains-soldiers-operate-south-america-and-beyond/417611/",
+      "details": "Western Hemisphere Command is exploring new exercises that focus on counter-cartel mission."
+    },
+    {
       "id": "live-military-diu-picks-three-companies-for-project-hy",
       "title": "DIU picks three companies for \u2018Project Hydra,\u2019 to connect Space Force ground systems",
       "category": "military",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "Defense One AI",
       "tldr": "Anduril, Raft, and Snowflake will develop software prototypes to link the Space Force\u2019s fragmented ground architecture.",
@@ -786,7 +627,7 @@
       "id": "live-military-fbi-cyber-chief-urges-firms-to-prep-for-",
       "title": "FBI cyber chief urges firms to prep for quantum-resistant encryption",
       "category": "military",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "Defense One AI",
       "tldr": "Leatherman said cyberattacks seem to have dipped after a crackdown on a group that breached the bureau earlier this year.",
@@ -804,7 +645,7 @@
       "id": "live-military-nvidia-ceo-says-he-never-reported-affair",
       "title": "Nvidia CEO says he never reported affair that raised Chinese spying concerns",
       "category": "military",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "Defense One AI",
       "tldr": "Senators grilled Jensen Huang Thursday, asking why a Chinese businesswoman\u2019s close access to him hadn\u2019t raised alarms. He claimed officials never warned him she might have ties to ...",
@@ -819,46 +660,10 @@
       "details": "Senators grilled Jensen Huang Thursday, asking why a Chinese businesswoman\u2019s close access to him hadn\u2019t raised alarms. He claimed officials never warned him she might have ties to Chinese intelligence."
     },
     {
-      "id": "live-military-defense-business-brief-recycling-critica",
-      "title": "Defense Business Brief: Recycling critical minerals FTW?; GAO zooms in on fraud, and more",
-      "category": "military",
-      "date": "2026-12-07",
-      "impact": "MODERATE",
-      "company": "Defense One AI",
-      "tldr": "",
-      "specs": {
-        "source": "Defense One AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#DefenseAI"
-      ],
-      "sourceUrl": "https://www.defenseone.com/business/2026/12/defense-business-brief-recycling-critical-minerals-ftw-gao-zooms-fraud-and-more/417531/",
-      "details": "Live news development fetched from official RSS feed."
-    },
-    {
-      "id": "live-military-china-s-recent-space-test-adds-to-orbita",
-      "title": "China\u2019s recent space test adds to orbital weapon drumbeat",
-      "category": "military",
-      "date": "2026-12-07",
-      "impact": "MODERATE",
-      "company": "Defense One AI",
-      "tldr": "The test comes a month after the U.S. disclosed the existence of its own orbital space weapons.",
-      "specs": {
-        "source": "Defense One AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#AITrend"
-      ],
-      "sourceUrl": "https://www.defenseone.com/threats/2026/12/chinas-recent-space-test-adds-orbital-weapon-drumbeat/417530/",
-      "details": "The test comes a month after the U.S. disclosed the existence of its own orbital space weapons."
-    },
-    {
       "id": "live-governance-nist-s-nanoscale-simulations-could-help-",
       "title": "NIST\u2019s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body",
       "category": "governance",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "NIST News",
       "tldr": "NIST and U.S. Army researchers have created accurate nanometer-scale simulations of these materials that match real-world tests, making their results potentially applicable to a wi...",
@@ -876,7 +681,7 @@
       "id": "live-governance-nist-project-aims-to-accelerate-mobile-d",
       "title": "NIST Project Aims to Accelerate Mobile Driver\u2019s License Adoption",
       "category": "governance",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "NIST News",
       "tldr": "Mobile driver\u2019s licenses could help U.S. citizens do business more securely, but there are few ways to use them \u2014 an issue the project is designed to help address.",
@@ -894,7 +699,7 @@
       "id": "live-governance-quantum-physics-can-verify-a-person-s-lo",
       "title": "Quantum Physics Can Verify a Person\u2019s Location, NIST Researchers Show",
       "category": "governance",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "NIST News",
       "tldr": "The technique offers the potential to protect infrastructure, safeguard financial institutions and prevent phishing.",
@@ -912,7 +717,7 @@
       "id": "live-governance-self-employed-solopreneur-nist-has-a-cyb",
       "title": "Self-Employed? Solopreneur? NIST Has a Cybersecurity Guide Just for You",
       "category": "governance",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "NIST News",
       "tldr": "The guide is designed to help solopreneurs prioritize and implement a selection of actions from the NIST Cybersecurity Framework that would best help their businesses.",
@@ -932,7 +737,7 @@
       "id": "live-governance-nist-report-provides-guidelines-for-tran",
       "title": "NIST Report Provides Guidelines for Transition to Post-Quantum Cryptography Standards",
       "category": "governance",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "NIST News",
       "tldr": "This report describes the timelines and migration activities for federal agencies, and it can serve as a key resource for technology providers and organizations that are developing...",
@@ -947,10 +752,31 @@
       "details": "This report describes the timelines and migration activities for federal agencies, and it can serve as a key resource for technology providers and organizations that are developing their quantum-readiness road maps."
     },
     {
+      "id": "live-governance-commission-designates-amazon-s-and-micro",
+      "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+      "category": "governance",
+      "date": "2026-12-08",
+      "impact": "HIGH",
+      "company": "EU Digital Strategy",
+      "tldr": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first g...",
+      "specs": {
+        "source": "EU Digital Strategy",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations",
+        "#Microsoft",
+        "#Governance",
+        "#EUAIAct"
+      ],
+      "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+      "details": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure). The companies now have six months to ensure full compliance of their cloud services with the applicable DMA obligations. The investigation Today's decisions follow two separate investigations launched on 18 November 2025. During these investigations, the Commission had intense exchanges with the companies concerned as well as the cloud industry at large: cloud customers, alternative cloud providers, independent software vendors and other market players. Following these exchanges, on 25 June 2026, the Commission informed Amazon and Microsoft of its preliminary view that they meet the requirements to be designated as gatekeepers, in relation to their cloud computing services. Today's decisions confirm such findings, in particular that: The two companies are the largest cloud providers in the EU. AWS and Azure are important gateways for countless businesses that need to deploy, operate, and scale digital services for consumers, across a wide range of industries such as travel, healthcare, finance and retail. They have held a durable leading market position for nearly two decades. The size of AWS's and Azure's operations, together with the breadth of their cloud offerings create a strong dependence on the two ecosystems, where proprietary technical features in particular make it difficult for businesses to switch to alternative providers. These structural characteristics are reinforced by large\u2011scale investments in artificial intelligence (AI) services, that are becoming increasingly relevant for businesses to deliver their services. Next steps for AWS and Azure Amazon and Microsoft have six months to ensure that AWS and Azure are compliant with the relevant obligations under the DMA, offering more choice and innovation opportunities to users of gatekeepers' services. The Commission will continue the ongoing dialogue with the companies to ensure the effective implementation and compliance with these obligations. Read the full press release Related topics Online platforms and e-commerce DMA - Digital Markets Act Related content Press release18 November 2025Commission launches market investigations on cloud computing services under the Digital Markets ActThe European Commission opened three market investigations on cloud computing services under the Digital Markets Act (DMA). Press release25 June 2026Commission reaches preliminary position that Amazon's and Microsoft's market leading cloud services should be designated under the DMAThe Commission has informed Amazon and Microsoft of its preliminary view that they should be designated as gatekeepers under the Digital Markets Act (DMA), for their cloud computing services, Amazon Web Services (AWS) and Microsoft Azure (Azure) respectively."
+    },
+    {
       "id": "live-governance-call-for-evidence-on-the-digital-service",
       "title": "Call for evidence on the Digital Services Act evaluation",
       "category": "governance",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "HIGH",
       "company": "EU Digital Strategy",
       "tldr": "Call for evidence on the Digital Services Act evaluation Anonymous (not verified) Fri, 12/04/2026 - 09:13 &nbsp; Opening: 04 December 2026 &nbsp; Closing: 22 January 2027 The Commi...",
@@ -959,9 +785,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
+        "#UnitedNations",
         "#Governance",
-        "#EUAIAct",
-        "#UnitedNations"
+        "#EUAIAct"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
       "details": "Call for evidence on the Digital Services Act evaluation Anonymous (not verified) Fri, 12/04/2026 - 09:13 &nbsp; Opening: 04 December 2026 &nbsp; Closing: 22 January 2027 The Commission is seeking input for the evaluation of the Digital Services Act (DSA). This will help assess the extent to which the DSA has met its objectives and remains fit for purpose in ensuring a safe, predictable and trustworthy online environment in a rapidly evolving digital world. Contribute to the consultation The evaluation will examine the effectiveness, efficiency, relevance and coherence of the DSA and will measure its added value for the EU. It will assess the scope of services covered by the DSA, its interplay with other legislation and its impact on the internal market and the application of specific provisions. This includes impacts on notice-and-action mechanisms, internal complaint-handling systems, out-of-court dispute settlement, codes of conduct and the requirement to appoint an EU legal representative. It will also assess the effectiveness of supervision and enforcement, the scope of obligations on small and micro enterprises and the DSA\u2019s impact on freedom of expression and information. The Commission will also examine how the DSA has affected the economic growth and development of Small and Medium sized Enterprises (SMEs) in the EU, as well as the functioning of the European Board for Digital Services. The assessment will cover the period since the DSA became applicable. Why a consultation? The Commission is consulting to gather a broad range of perspectives and first-hand input from stakeholders, experts and the wider public on the overall performance of the DSA. The feedback will support the evaluation of the Regulation\u2019s effectiveness and ensure that it remains fit for purpose in addressing emerging challenges in the digital world. Who can contribute? The Commission seeks contributions from providers of intermediary services and other digital services, businesses and trade associations, users and consumer organisations, civil society organisations, trusted flaggers, out-of-court dispute settlement bodies, national authorities, academics, the technical community and the general public. Next steps The main consultation activities are planned to take place from December 2026 till June 2027. In addition to this call for evidence, the Commission envisages targeted consultations on the obligations imposed by the DSA on small and micro enterprises and on the DSA\u2019s impact on SMEs\u2019 economic growth and development. A wide range of stakeholder groups including civil society, academia, national authorities, users and providers of intermediary services, the European Board for Digital Services and the Digital Services Expert Group will also be consulted. By November 2027, the Commission will evaluate the DSA and its impact on SMEs as well as assess the functioning of the Board for Digital Services and the application of Article 43 of the DSA on the supervisory fee and report to the European Parliament, the Council and the European Economic and Social Committee. Background The DSA is a key element of the EU\u2019s digital policy framework. It establishes a horizontal framework to help ensure a safe, predictable and trusted online environment in which fundamental rights are protected. The DSA entered into force in 2022. Some provisions started applying earlier to very large online platforms and very large online search engines, and since February 2024 the DSA has applied more generally to all other providers of intermediary services offering services to recipients located in the European Union. Under Article 91 of the DSA, the Commission is required to: (i) evaluate the DSA by 17 November 2027; (ii) to assess the potential impact of the DSA on the development and economic growth of SMEs; (iii) evaluate the functioning of the Board for Digital Services and the application of Article 43 of the DSA on the supervisory fee and report to the European Parliament, the Council and the European Economic and Social Committee. For the sake of administrative economy and effectiveness, all three reports under Article 91 will be published together in November 2027. Related topics Online platforms and e-commerce DSA - Digital Services Act"
@@ -970,7 +796,7 @@
       "id": "live-governance-eu-ban-on-ai-nudification-apps-starts-to",
       "title": "EU ban on AI \u2018nudification' apps starts to apply",
       "category": "governance",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "EU Digital Strategy",
       "tldr": "EU ban on AI \u2018nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI syst...",
@@ -979,12 +805,12 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Google",
-        "#AISecurity",
-        "#Governance",
-        "#Meta",
+        "#UnitedNations",
         "#EUAIAct",
-        "#UnitedNations"
+        "#AISecurity",
+        "#Google",
+        "#Governance",
+        "#Meta"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
       "details": "EU ban on AI \u2018nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including \u2018nudification' apps, and child sexual abuse material. Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU. From day one, the European Commission is also acting under the Digital Services Act. It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability and dissemination of \u2018nudification' apps on their services and how they have ensured that effective mitigating measures have been taken to prevent such dissemination. App stores are often the main way users access these apps, while search engines are another route. The Commission has asked whether these services have properly assessed the risks of potentially fuelling gender-based violence, what they are doing to stop users, including minors, from downloading illegal apps, and how they are addressing related risks on their services. Under the AI Act, these bans will be enforced by Member States' national authorities and the AI Office. Individuals and organisations can submit a complaint to the competent authorities or enforce them directly in court. A dedicated complaint tool is available for AI systems that fall within the AI Office's remit. Violations can be sanctioned with fines of up to \u20ac35 million or, for an undertaking, up to 7% of its total worldwide annual turnover. Henna Virkkunen, Executive Vice-President for Tech Sovereignty, Security and Democracy, said: \u201cNon-consensual deepfake nudes are a form of gender-based violence, mainly targeting women and girls. Removing content after the harm is done, or being transparent about it, is not nearly enough. The AI Act bans tools behind this abuse and strengthens the protection of women and children. If providers are not doing enough, the Commission will not hesitate to hold them to account.\u201d To support implementation, the Commission has also published draft guidelines for stakeholder feedback until 8 January 2027. The guidelines explain how the bans apply and complement the existing Commission guidelines on prohibited AI practices. Related topics Child safety online Trust and security Artificial intelligence"
@@ -993,7 +819,7 @@
       "id": "live-governance-consultation-on-the-draft-guidelines-on-",
       "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensua",
       "category": "governance",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "HIGH",
       "company": "EU Digital Strategy",
       "tldr": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material Anonymous (not verified) Wed...",
@@ -1002,10 +828,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
+        "#UnitedNations",
         "#AISecurity",
-        "#Governance",
         "#EUAIAct",
-        "#UnitedNations"
+        "#Governance"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
       "details": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material Anonymous (not verified) Wed, 12/02/2026 - 02:00 &nbsp; Opening: 02 December 2026 &nbsp; Closing: 08 January 2027 The Commission is collecting feedback on a draft addendum to the guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material. These concern the two prohibitions introduced with the AI Omnibus: AI systems that generate or manipulate non-consensual intimate or sexually explicit material depicting identifiable natural persons (Article 5(1)(ba) of the AI Act)&nbsp; AI systems generating and manipulating material or performance within the meaning of Directive 2011/93/EU (Article 5(bb) of the AI Act).&nbsp; These new prohibitions apply from 2 December 2026. The prohibitions seek to address the serious risks to human dignity, privacy, sexual autonomy and the rights of children arising from the development and use of such AI systems. The Commission has prepared draft guidelines to facilitate a consistent interpretation and practical application of these prohibitions. This includes clarifying the relevant concepts, the responsibilities of providers and deployers, the circumstances in which AI systems may fall within or outside their scope and the relevance of appropriate mitigation measures. Public consultation The Comission is seeking feedback from: providers and deployers of AI systems developers of general-purpose AI models technical experts civil society organisations organisations protecting children and victims of technology-facilitated sexual violence academia and research institutions public authorities, supervisory authorities the general public The consultation is open until 8 January 2027 22:00 (CET). Downloads Draft Addendum to the Guidelines on prohibited practices established by AI Act in relation to AI systems generating non-consensual intimate material and child sexual abuse material (PDF) Download&nbsp; Related topics Child safety online Trust and security Artificial intelligence Related content Policy and legislation04 February 2025Commission publishes the Guidelines on prohibited artificial intelligence (AI) practices, as defined by the AI ActThese guidelines provide an overview of AI practices that are deemed unacceptable due to their potential risks to European values and fundamental rights."
@@ -1014,7 +840,7 @@
       "id": "live-governance-commission-accepts-meta-s-commitments-un",
       "title": "Commission accepts Meta\u2019s commitments under the DSA to simplify reporting illegal content and challe",
       "category": "governance",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "EU Digital Strategy",
       "tldr": "Commission accepts Meta\u2019s commitments under the DSA to simplify reporting illegal content and challenging content moderation Anonymous (not verified) Mon, 11/30/2026 - 09:11 The Eu...",
@@ -1023,59 +849,56 @@
         "type": "Live RSS Feed"
       },
       "tags": [
+        "#UnitedNations",
         "#Meta",
         "#Governance",
-        "#EUAIAct",
-        "#UnitedNations"
+        "#EUAIAct"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
       "details": "Commission accepts Meta\u2019s commitments under the DSA to simplify reporting illegal content and challenging content moderation Anonymous (not verified) Mon, 11/30/2026 - 09:11 The European Commission secured commitments from Meta to empower EU users of Instagram and Facebook with easily accessible notice-and-action mechanisms and internal complaints handling systems, as required by the Digital Services Act (DSA). These mechanisms are essential to ensuring users can effectively exercise their rights online, especially their freedom of expression. They also help to limit users' exposure to illegal content. Meta's commitments follow concerns raised by the Commission in its preliminary findings of October 2025. The Commission has made the proposed commitments legally binding. Meta must implement them within four months. The Commission will carefully monitor Meta's compliance with these binding commitments for Facebook and Instagram. Read the full details in the press release Find further information about: Supervision of the designated very large online platforms and search engines under DSA Digital Services Act - main aspects of the regulation User rights under the Digital Services Act - an overview Related topics Online platforms and e-commerce DSA - Digital Services Act"
     },
     {
-      "id": "live-governance-commission-proposes-quantum-act-and-new-",
-      "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial",
-      "category": "governance",
-      "date": "2026-12-07",
-      "impact": "HIGH",
-      "company": "EU Digital Strategy",
-      "tldr": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security Anonymous (not verified) Wed, 11/25/2026 - 08:52 The Euro...",
-      "specs": {
-        "source": "EU Digital Strategy",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#AISecurity",
-        "#Governance",
-        "#EUAIAct",
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
-      "details": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security Anonymous (not verified) Wed, 11/25/2026 - 08:52 The European Commission has proposed the Quantum Act, a new framework to help turn Europe's quantum research into products and services, strengthen supply chains and prepare Europe's digital systems for post-quantum cryptography. GettyImages \u00a9 AliseFox The proposal also lays the groundwork for the Sovereign Tech Equity Fund (STEF). The impact of quantum technologies will be profound, from navigation without satellites and faster drug discovery to ultra-advanced batteries and next-generation secure communications. Quantum technologies are moving from laboratories to products and services. The Quantum Act has three main pillars: research excellence, bringing quantum technology into use, and keeping systems and supplies secure. These will be delivered through the Quantum Europe Framework Initiative, which will bring together EU and national programmes around shared priorities for research and industry. Henna Virkkunen, Executive Vice-President for Tech Sovereignty, Security and Democracy, said: \"Quantum technologies will shape the future of industry, security and innovation, and they will have a profound impact on our societies. Europe needs to accelerate now. With the Quantum Act, we are putting in place the key elements to turn our world-class quantum research into industrial capacity, strengthen critical supply chains and prepare for the cyber risks linked to quantum computing. Europe has already built strong foundations in quantum; now we must turn them into industrial scale, resilient supply chains and secure deployment.\" Read the full details in the press release Find out more information The Quantum Act Legislation - Proposal for a Quantum Act Frequently Asked Questions - The Quantum Act explained Factsheet - Quantum Act Related topics Advanced computing Quantum technologies Technological sovereignty Related content Policy and legislation25 November 2026Proposal for a Quantum ActThe Quantum Act proposal, announced in the Quantum Europe Strategy adopted in July 2025, aims to help Europe become a global leader in quantum technologies by 2030 by turning its quantum research into industrial leadership, market uptake and resilient supply chains."
-    },
-    {
-      "id": "live-multilateral-security-council-live-updates-on-iran-s-",
-      "title": "Security Council LIVE: Updates on Iran\u2019s nuclear programme",
+      "id": "live-multilateral-world-news-in-brief-heavy-rains-in-gaza-",
+      "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
       "category": "multilateral",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "UN News AI",
-      "tldr": "The Security Council will hear a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran\u2019s nuclear programme.",
+      "tldr": "Heavy rains that began last week continued to batter Gaza over the weekend, causing flooding, further displacement and rising humanitarian needs, the UN Office for the Coordination...",
       "specs": {
         "source": "UN News AI",
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AISecurity",
         "#UnitedNations"
       ],
+      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168951",
+      "details": "Heavy rains that began last week continued to batter Gaza over the weekend, causing flooding, further displacement and rising humanitarian needs, the UN Office for the Coordination of Humanitarian Affairs (OCHA) said on Monday."
+    },
+    {
+      "id": "live-multilateral-security-council-live-updates-on-iran-s-",
+      "title": "Security Council LIVE: Updates on Iran\u2019s nuclear programme",
+      "category": "multilateral",
+      "date": "2026-12-08",
+      "impact": "MODERATE",
+      "company": "UN News AI",
+      "tldr": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran\u2019s nuclear programme.",
+      "specs": {
+        "source": "UN News AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations",
+        "#AISecurity"
+      ],
       "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168949",
-      "details": "The Security Council will hear a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran\u2019s nuclear programme."
+      "details": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran\u2019s nuclear programme."
     },
     {
       "id": "live-multilateral-general-assembly-reaffirms-support-for-u",
       "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
       "category": "multilateral",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "UN News AI",
       "tldr": "The UN General Assembly on Monday adopted&nbsp;a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its...",
@@ -1093,7 +916,7 @@
       "id": "live-multilateral-live-myanmar-crisis-in-the-spotlight",
       "title": "Live: Myanmar crisis in the spotlight",
       "category": "multilateral",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "UN News AI",
       "tldr": "The historic ruling by the International Court of Justice (ICJ) in the Rohingya genocide case is now a test of the Security Council\u2019s ability to act collectively, the UN Special En...",
@@ -1102,9 +925,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
+        "#UnitedNations",
         "#AISecurity",
-        "#Governance",
-        "#UnitedNations"
+        "#Governance"
       ],
       "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168947",
       "details": "The historic ruling by the International Court of Justice (ICJ) in the Rohingya genocide case is now a test of the Security Council\u2019s ability to act collectively, the UN Special Envoy on Myanmar told members of the Security Council on Monday."
@@ -1113,7 +936,7 @@
       "id": "live-multilateral-lebanon-two-years-after-conflict-return-",
       "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
       "category": "multilateral",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "impact": "MODERATE",
       "company": "UN News AI",
       "tldr": "Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have mis...",
@@ -1126,25 +949,6 @@
       ],
       "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168946",
       "details": "Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have missed, because of the Hezbollah-Israel conflict."
-    },
-    {
-      "id": "live-multilateral-dr-congo-un-commission-calls-for-urgent-",
-      "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-      "category": "multilateral",
-      "date": "2026-12-07",
-      "impact": "MODERATE",
-      "company": "UN News AI",
-      "tldr": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators a...",
-      "specs": {
-        "source": "UN News AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#Governance",
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168945",
-      "details": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators appointed by the UN Human Rights Commission said on Monday."
     }
   ]
 }
