@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-12T23:46:16.363235",
+  "timestamp": "2026-12-13T12:11:07.226055",
   "fetched_count": 50,
   "nodes": [
     {
       "id": "live-overall-why-dim-software-factories-are-the-way-f",
       "title": "Why dim software factories are the way forward",
       "category": "overall",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "MIT Tech Review AI",
       "tldr": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn\u2019t quite fit together, and they came off the assembly line still needing work. Manufac...",
@@ -24,7 +24,7 @@
       "id": "live-overall-the-download-ai-s-ivf-gamble-and-nvidia-",
       "title": "The Download: AI\u2019s IVF gamble and Nvidia\u2019s anti-smuggling plan",
       "category": "overall",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "MIT Tech Review AI",
       "tldr": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don...",
@@ -33,8 +33,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#NVIDIA",
-        "#Governance"
+        "#Governance",
+        "#NVIDIA"
       ],
       "sourceUrl": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
       "details": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don\u2019t know if it\u2019s actually helping. Artificial intelligence is rapidly infiltrating medicine\u2014and it might even be able to help people have babies.&#160; That\u2019s the hope of&#8230;"
@@ -43,7 +43,7 @@
       "id": "live-overall-four-not-quite-breakthroughs-that-will-s",
       "title": "Four not-quite-breakthroughs that will shape 2027",
       "category": "overall",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "CRITICAL",
       "company": "MIT Tech Review AI",
       "tldr": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It\u2019s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience kno...",
@@ -61,7 +61,7 @@
       "id": "live-overall-ai-is-infiltrating-ivf-we-don-t-know-if-",
       "title": "AI is infiltrating IVF. We don\u2019t know if it\u2019s actually helping.",
       "category": "overall",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "MIT Tech Review AI",
       "tldr": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able...",
@@ -79,7 +79,7 @@
       "id": "live-overall-the-download-an-ai-doomsday-forecast-and",
       "title": "The Download: An AI doomsday forecast and the end of gas stations",
       "category": "overall",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "MIT Tech Review AI",
       "tldr": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI ...",
@@ -97,7 +97,7 @@
       "id": "live-agentic_ai-swarms-solos-messageboards-and-artifacto",
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "category": "agentic_ai",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "Hugging Face Blog",
       "tldr": "",
@@ -115,7 +115,7 @@
       "id": "live-agentic_ai-petabyte-scale-streaming-copy-from-amazo",
       "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
       "category": "agentic_ai",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "Hugging Face Blog",
       "tldr": "",
@@ -133,7 +133,7 @@
       "id": "live-agentic_ai-the-open-data-behind-nemotron-models",
       "title": "The Open Data Behind Nemotron Models",
       "category": "agentic_ai",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "HIGH",
       "company": "Hugging Face Blog",
       "tldr": "",
@@ -151,7 +151,7 @@
       "id": "live-agentic_ai-training-the-next-olmo-with-google-cloud",
       "title": "Training the next Olmo with Google Cloud TPUs",
       "category": "agentic_ai",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "Hugging Face Blog",
       "tldr": "",
@@ -169,7 +169,7 @@
       "id": "live-agentic_ai-qvac-transcribepsy2-more-accurate-multil",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "category": "agentic_ai",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "Hugging Face Blog",
       "tldr": "",
@@ -184,10 +184,100 @@
       "details": "Live news development fetched from official RSS feed."
     },
     {
+      "id": "live-agentic_ai-ask-hn-anyone-using-agentic-ai-for-busin",
+      "title": "Ask HN: Anyone using Agentic AI for business networking?",
+      "category": "agentic_ai",
+      "date": "2026-12-13",
+      "impact": "MODERATE",
+      "company": "HackerNews Agentic AI",
+      "tldr": "Comments URL: https://news.ycombinator.com/item?id=50864296 Points: 2 # Comments: 0",
+      "specs": {
+        "source": "HackerNews Agentic AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#AgenticAI"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50864296",
+      "details": "Comments URL: https://news.ycombinator.com/item?id=50864296 Points: 2 # Comments: 0"
+    },
+    {
+      "id": "live-agentic_ai-show-hn-experimenting-with-agentic-ai-to",
+      "title": "Show HN: Experimenting with agentic AI to create a new browser engine",
+      "category": "agentic_ai",
+      "date": "2026-12-13",
+      "impact": "MODERATE",
+      "company": "HackerNews Agentic AI",
+      "tldr": "Hi. I'm trying to experiment with agentic ai for it to create a completely new browser engine.Of course I won't expect blink, gecho or webkit level of speed.The agent is given a si...",
+      "specs": {
+        "source": "HackerNews Agentic AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#AgenticAI"
+      ],
+      "sourceUrl": "https://github.com/pahal-desai/BrowserEngineExperiment",
+      "details": "Hi. I'm trying to experiment with agentic ai for it to create a completely new browser engine.Of course I won't expect blink, gecho or webkit level of speed.The agent is given a single prompt and every single decision will be made by the agent.It selected rust as the language to create it.Let me know what your think about it Thanks :) Comments URL: https://news.ycombinator.com/item?id=50834698 Points: 1 # Comments: 0"
+    },
+    {
+      "id": "live-agentic_ai-agentic-ai-based-hpc-simulation-platform",
+      "title": "Agentic AI based HPC simulation platform",
+      "category": "agentic_ai",
+      "date": "2026-12-13",
+      "impact": "MODERATE",
+      "company": "HackerNews Agentic AI",
+      "tldr": "Article URL: https://avetrion.com/ Comments URL: https://news.ycombinator.com/item?id=50831251 Points: 2 # Comments: 2",
+      "specs": {
+        "source": "HackerNews Agentic AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#AgenticAI"
+      ],
+      "sourceUrl": "https://avetrion.com/",
+      "details": "Article URL: https://avetrion.com/ Comments URL: https://news.ycombinator.com/item?id=50831251 Points: 2 # Comments: 2"
+    },
+    {
+      "id": "live-agentic_ai-one-does-not-simply-panic-about-agentic-",
+      "title": "One Does Not Simply Panic About Agentic AI",
+      "category": "agentic_ai",
+      "date": "2026-12-13",
+      "impact": "MODERATE",
+      "company": "HackerNews Agentic AI",
+      "tldr": "Article URL: https://isc.sans.edu/diary/33582 Comments URL: https://news.ycombinator.com/item?id=50827955 Points: 2 # Comments: 0",
+      "specs": {
+        "source": "HackerNews Agentic AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#AgenticAI"
+      ],
+      "sourceUrl": "https://isc.sans.edu/diary/33582",
+      "details": "Article URL: https://isc.sans.edu/diary/33582 Comments URL: https://news.ycombinator.com/item?id=50827955 Points: 2 # Comments: 0"
+    },
+    {
+      "id": "live-agentic_ai-agentic-ai-native-os-veda-comes-with-ful",
+      "title": "Agentic AI Native OS Veda Comes with Full Agentic Mode",
+      "category": "agentic_ai",
+      "date": "2026-12-13",
+      "impact": "MODERATE",
+      "company": "HackerNews Agentic AI",
+      "tldr": "Article URL: https://github.com/vahmoh/Veda/commit/8a9e46a6a7743a11752c0270f3af1a05fa513417 Comments URL: https://news.ycombinator.com/item?id=50689417 Points: 2 # Comments: 2",
+      "specs": {
+        "source": "HackerNews Agentic AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#AgenticAI"
+      ],
+      "sourceUrl": "https://github.com/vahmoh/Veda/commit/8a9e46a6a7743a11752c0270f3af1a05fa513417",
+      "details": "Article URL: https://github.com/vahmoh/Veda/commit/8a9e46a6a7743a11752c0270f3af1a05fa513417 Comments URL: https://news.ycombinator.com/item?id=50689417 Points: 2 # Comments: 2"
+    },
+    {
       "id": "live-models-introducing-gpt-6-3-astra",
       "title": "Introducing GPT\u20116.3 Astra",
       "category": "models",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "HIGH",
       "company": "OpenAI Newsroom",
       "tldr": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
@@ -205,7 +295,7 @@
       "id": "live-models-how-mozilla-used-gpt-6-cyber-to-find-146",
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "category": "models",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "OpenAI Newsroom",
       "tldr": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
@@ -223,7 +313,7 @@
       "id": "live-models-investing-in-san-francisco",
       "title": "Investing in San Francisco",
       "category": "models",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "OpenAI Newsroom",
       "tldr": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
@@ -232,8 +322,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#OpenAI",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#OpenAI"
       ],
       "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing",
       "details": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
@@ -242,7 +332,7 @@
       "id": "live-models-honoring-human-rights-defenders",
       "title": "Honoring human rights defenders",
       "category": "models",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "OpenAI Newsroom",
       "tldr": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
@@ -251,8 +341,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#OpenAI",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#OpenAI"
       ],
       "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders",
       "details": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
@@ -261,7 +351,7 @@
       "id": "live-models-additional-privacy-information-for-austr",
       "title": "Additional privacy information for Australian users",
       "category": "models",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "OpenAI Newsroom",
       "tldr": "Learn what personal information OpenAI\u2019s computer programs may use to manage accounts and personalise services for Australian users.",
@@ -270,8 +360,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#OpenAI",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#OpenAI"
       ],
       "sourceUrl": "https://openai.com/policies/au-privacy-information",
       "details": "Learn what personal information OpenAI\u2019s computer programs may use to manage accounts and personalise services for Australian users."
@@ -280,7 +370,7 @@
       "id": "live-companies-perplexity-computer-runs-on-nvidia-accel",
       "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
       "category": "companies",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "HIGH",
       "company": "NVIDIA Newsroom",
       "tldr": "Perplexity is extending agents from the cloud to users\u2019 local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA...",
@@ -289,9 +379,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
+        "#UnitedNations",
         "#NVIDIA",
         "#Perplexity",
-        "#UnitedNations",
         "#AgenticAI"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
@@ -301,7 +391,7 @@
       "id": "live-companies-american-manufacturing-needs-you-nvidia-",
       "title": "American Manufacturing Needs You, NVIDIA\u2019s Suppliers Say",
       "category": "companies",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "CRITICAL",
       "company": "NVIDIA Newsroom",
       "tldr": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first co...",
@@ -310,9 +400,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
+        "#UnitedNations",
         "#NVIDIA",
-        "#Governance",
-        "#UnitedNations"
+        "#Governance"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
       "details": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But [\u2026]"
@@ -321,7 +411,7 @@
       "id": "live-companies-nvidia-open-models-invite-researchers-to",
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
       "category": "companies",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "HIGH",
       "company": "NVIDIA Newsroom",
       "tldr": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world\u2019s top machine learning conferences, NVIDIA is equipping resear...",
@@ -330,8 +420,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#NVIDIA",
         "#UnitedNations",
+        "#NVIDIA",
         "#EUAIAct"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
@@ -341,7 +431,7 @@
       "id": "live-companies-nvidia-s-gilad-shainer-the-network-conne",
       "title": "NVIDIA\u2019s Gilad Shainer: The Network Connects Racks of Servers Into \u2018One Computer\u2019",
       "category": "companies",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "NVIDIA Newsroom",
       "tldr": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory \u2014 from servers, CPUs, GPUs and LPUs to DPUs, NIC...",
@@ -350,9 +440,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
+        "#UnitedNations",
         "#NVIDIA",
-        "#Governance",
-        "#UnitedNations"
+        "#Governance"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
       "details": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory \u2014 from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches \u2014 he sees one thing. \u201cI see a single unit of computing,\u201d he said Thursday in a spotlight session at GTC Washington, [\u2026]"
@@ -361,7 +451,7 @@
       "id": "live-companies-light-switch-to-dimmer-nvidia-s-vladimir",
       "title": "Light Switch to Dimmer: NVIDIA\u2019s Vladimir Troy and Warren Barkley on Data Centers That Work With the",
       "category": "companies",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "NVIDIA Newsroom",
       "tldr": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. T...",
@@ -370,9 +460,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
+        "#UnitedNations",
         "#NVIDIA",
-        "#Governance",
-        "#UnitedNations"
+        "#Governance"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/grid-data-centers/",
       "details": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is [\u2026]"
@@ -381,7 +471,7 @@
       "id": "live-security-cisa-adds-one-known-exploited-vulnerabil",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "category": "security",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "HIGH",
       "company": "CISA Cybersecurity",
       "tldr": "CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-140097&nbsp;Vite Improper Encodin...",
@@ -390,8 +480,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
         "#AISecurity",
+        "#Governance",
         "#Fellowship"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -401,7 +491,7 @@
       "id": "live-security-cisa-adds-four-known-exploited-vulnerabi",
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "category": "security",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "HIGH",
       "company": "CISA Cybersecurity",
       "tldr": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Veri...",
@@ -410,9 +500,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
         "#AISecurity",
         "#Microsoft",
+        "#Governance",
         "#Fellowship"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -422,7 +512,7 @@
       "id": "live-security-systerel-s2opc",
       "title": "Systerel S2OPC",
       "category": "security",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "HIGH",
       "company": "CISA Cybersecurity",
       "tldr": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC &gt;=...",
@@ -431,11 +521,11 @@
         "type": "Live RSS Feed"
       },
       "tags": [
+        "#AISecurity",
+        "#DefenseAI",
         "#EUAIAct",
         "#UnitedNations",
-        "#DefenseAI",
-        "#Governance",
-        "#AISecurity"
+        "#Governance"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
       "details": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC &gt;=1.0.0|&lt;1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Authentication for Critical Function Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transportation Systems Countries/Areas Deployed: Europe, North America Company Headquarters Location: France Vulnerabilities CVE-2026-142466 When S2OPC runs as a Discovery Server, RegisterServer2 is accepted on SecurityPolicy None channels, and the ServerUri is not checked against the caller's certificate. Read More 1 Affected Product Systerel S2OPC &gt;=1.0.0|&lt;1.7.4 Product Status: known_affected Remediations Vendor fixSysterel recommends users update to S2OPC 1.7.4 (https://gitlab.com/systerel/S2OPC/-/work_items/1847). Only Discovery Server deployments are affected which is not the default application type. As a workaround until updating to the newest version, do not use the Discovery Server application type. Additional Metrics Relevant CWE: CWE-306 Missing Authentication for Critical Function CVSS Version Base Score Base Severity Vector String 3.1 6.5 MEDIUM CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L 4.0 6.9 MEDIUM CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N View CVE Details Acknowledgments Jason Huibin Wang of iTrust Centre for Research in Cyber Security, Singapore University of Technology and Design (SUTD) reported this vulnerability to Systerel and CISA. Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet. Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies. CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets. Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies. Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-10 Date Revision Summary 2026-12-10 1 Initial Publication Legal Notice and Terms of Use"
@@ -444,7 +534,7 @@
       "id": "live-security-sunhillo-sureline",
       "title": "Sunhillo Sureline",
       "category": "security",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "CISA Cybersecurity",
       "tldr": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target devi...",
@@ -453,12 +543,12 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#EUAIAct",
         "#Meta",
-        "#UnitedNations",
+        "#AISecurity",
         "#DefenseAI",
-        "#Governance",
-        "#AISecurity"
+        "#EUAIAct",
+        "#UnitedNations",
+        "#Governance"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
       "details": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline &lt;9.1.5 (CVE-2026-105819, CVE-2026-112350, CVE-2026-112351, CVE-2026-112352, CVE-2026-119676, CVE-2026-91031) CVSS Vendor Equipment v3 9.8 Sunhillo Sureline 5 Vulnerabilities Use of Hard-coded Credentials, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'), Reliance on Cookies without Validation and Integrity Checking, Improper Neutralization of Special Elements used in a Command ('Command Injection') Background Critical Infrastructure Sectors: Transportation Systems Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-105819 Sunhillo Sureline devices ship with a hard-coded secret used to compute the expected response to a challenge in the text-based technical support menu. Because the secret is a single static value identical across all firmware builds and devices, any user who can reach the menu, regardless of permission level, can compute the required response string and break out to an interactive shell running as root. This menu can be accessed through SSH, telnet, or serial console. Read More 1 Affected Product Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Additional Metrics Relevant CWE: CWE-798 Use of Hard-coded Credentials CVSS Version Base Score Base Severity Vector String 3.1 8.3 HIGH CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L 4.0 8.6 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-112350 Sunhillo SureLine before 9.1.5 contains a path traversal vulnerability in the radarUpdater.cgi endpoint that allows unauthenticated remote attackers to read arbitrary files with root privileges due to missing authentication checks and insufficient sanitization of the filename parameter. Attackers can use directory traversal sequences to access sensitive files such as /etc/shadow, the web user database, the root SSH private key, and the device's TLS private key, leading to full system compromise. Read More 2 Affected Products Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Additional Metrics Relevant CWE: CWE-22 Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') CVSS Version Base Score Base Severity Vector String 3.1 7.5 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N 4.0 8.7 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N View CVE Details CVE-2026-112351 Sunhillo SureLine before 9.1.5 contains an OS command injection vulnerability in the networkDiag.cgi endpoint that allows an authenticated remote attacker with any web account to execute arbitrary commands as root by injecting shell metacharacters into the ipAddr or dnsAddr parameters. Attackers can bypass the incomplete character denylist from the prior CVE-2021-36380 fix using URL-encoded newline (%0a) or ampersand (%26) sequences that act as command separators after decoding in the ping, nslookup, or traceroute diagnostic modes, leading to full system compromise. Read More 3 Affected Products Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Additional Metrics Relevant CWE: CWE-78 Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') CVSS Version Base Score Base Severity Vector String 3.1 8.8 HIGH CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H 4.0 8.7 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-112352 Sunhillo SureLine before 9.1.5 contains an authentication bypass vulnerability that allows an unauthenticated remote attacker to impersonate any user with an active web session by forging a session cookie containing only a cleartext username with no random identifier or integrity protection. Attackers can guess default account names such as Admin or sftp_user and submit a forged username cookie to satisfy the login check in checkLogin (libwebcmn.so) and networkDiag.cgi, chaining into root command execution. Read More 4 Affected Products Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Additional Metrics Relevant CWE: CWE-565 Reliance on Cookies without Validation and Integrity Checking CVSS Version Base Score Base Severity Vector String 3.1 9.1 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N 4.0 9.1 CRITICAL CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N View CVE Details CVE-2026-119676 An attacker can execute arbitrary commands as root by placing a malicious configuration file on the target device. The file can be placed either by uploading a malicious XML file through the web management application, or by tricking an operator into importing a malicious configuration file. The attacker achieves arbitrary command execution as root the next time the primary process daemon starts after the configuration file is loaded. Read More 5 Affected Products Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Additional Metrics Relevant CWE: CWE-77 Improper Neutralization of Special Elements used in a Command ('Command Injection') CVSS Version Base Score Base Severity Vector String 3.1 8 HIGH CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H 4.0 8.6 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-91031 The affected product is vulnerable to command injection as root through a vulnerable Common Gateway Interface script. This vulnerability can be exploited by an unauthenticated user and allows a malicious user to execute arbitrary commands on the target device. Read More 6 Affected Products Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Sunhillo Sureline &lt;9.1.5 Product Status: known_affected Remediations Vendor fixSunhillo states that all vulnerabilities are patched in version 9.1.5. Sunhillo recommends that users upgrade to version 9.1.5 to address all vulnerabilities. For further information, please contact Sunhillo at the support center available here: https://www.sunhillo.com/support/. Additional Metrics Relevant CWE: CWE-77 Improper Neutralization of Special Elements used in a Command ('Command Injection') CVSS Version Base Score Base Severity Vector String 3.1 9.8 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H 4.0 9.3 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Ian Brenner of FAA AIS reported CVE-2026-119676 and CVE-2026-91031 to CISA Shannon Francis and Brian O'Hare of FAA AIS reported CVE-2026-105819 to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet. Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies. CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets. Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies. Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-10 Date Revision Summary 2026-12-10 1 Initial Publication Legal Notice and Terms of Use"
@@ -467,7 +557,7 @@
       "id": "live-security-cirrus-link-solutions-llc-mqtt-engine-mo",
       "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
       "category": "security",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "CISA Cybersecurity",
       "tldr": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, ...",
@@ -476,11 +566,11 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Google",
-        "#UnitedNations",
+        "#AISecurity",
         "#DefenseAI",
-        "#Governance",
-        "#AISecurity"
+        "#UnitedNations",
+        "#Google",
+        "#Governance"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
       "details": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / DynamoDB) &gt;=4.0.17|&lt;=4.0.36, &gt;=5.0.0|&lt;=5.0.4 (CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908) Azure Injector (IoT Hub / IoT Central / IoT Edge Hub / Event Hub) &gt;=4.0.17|&lt;=4.0.36, &gt;=5.0.0|&lt;=5.0.4 (CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908) Google Cloud Injector &gt;=4.0.17|&lt;=4.0.36, &gt;=5.0.0|&lt;=5.0.4 (CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908) MQTT Engine &gt;=4.0.23|&lt;=4.0.36, &gt;=5.0.0|&lt;=5.0.4 (CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908) MQTT Transmission &gt;=4.0.0|&lt;=4.0.36, &gt;=5.0.0|&lt;=5.0.4, &gt;=3.4.6|&lt;=3.4.12 (CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908) CVSS Vendor Equipment v3 9.8 Cirrus Link Solutions, LLC AWS Injector (Kinesis / DynamoDB) 2 Vulnerabilities Empty Password in Configuration File, Use of Hard-coded Password Background Critical Infrastructure Sectors: Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-129747 The database account is an administrator account with an empty password. An attacker who can reach the port can connect without credentials and run arbitrary SQL. Because the account has administrator rights, the attacker can also run arbitrary Java code inside the Ignition Gateway process, with that process's privileges. Read More 11 Affected Products Cirrus Link Solutions, LLC AWS Injector (Kinesis / DynamoDB) &gt;=4.0.17|&lt;=4.0.36 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 4.0.37 (Ignition 8.1), available from Inductive Automation's third-party module downloads: 4.0.37 for Ignition 8.1.x: https://inductiveautomation.com/downloads/third-party-modules/8.1.55 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC AWS Injector (Kinesis / DynamoDB) &gt;=5.0.0|&lt;=5.0.4 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 5.0.5 (Ignition 8.3), available from Inductive Automation's third-party module downloads: 5.0.5 for Ignition 8.3.x: https://inductiveautomation.com/downloads/third-party-modules/8.3.10 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC Azure Injector (IoT Hub / IoT Central / IoT Edge Hub / Event Hub) &gt;=4.0.17|&lt;=4.0.36 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 4.0.37 (Ignition 8.1), available from Inductive Automation's third-party module downloads: 4.0.37 for Ignition 8.1.x: https://inductiveautomation.com/downloads/third-party-modules/8.1.55 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC Azure Injector (IoT Hub / IoT Central / IoT Edge Hub / Event Hub) &gt;=5.0.0|&lt;=5.0.4 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 5.0.5 (Ignition 8.3), available from Inductive Automation's third-party module downloads: 5.0.5 for Ignition 8.3.x: https://inductiveautomation.com/downloads/third-party-modules/8.3.10 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC Google Cloud Injector &gt;=4.0.17|&lt;=4.0.36 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 4.0.37 (Ignition 8.1), available from Inductive Automation's third-party module downloads: 4.0.37 for Ignition 8.1.x: https://inductiveautomation.com/downloads/third-party-modules/8.1.55 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC Google Cloud Injector &gt;=5.0.0|&lt;=5.0.4 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 5.0.5 (Ignition 8.3), available from Inductive Automation's third-party module downloads: 5.0.5 for Ignition 8.3.x: https://inductiveautomation.com/downloads/third-party-modules/8.3.10 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC MQTT Engine &gt;=4.0.23|&lt;=4.0.36 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 4.0.37 (Ignition 8.1), available from Inductive Automation's third-party module downloads: 4.0.37 for Ignition 8.1.x: https://inductiveautomation.com/downloads/third-party-modules/8.1.55 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC MQTT Engine &gt;=5.0.0|&lt;=5.0.4 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 5.0.5 (Ignition 8.3), available from Inductive Automation's third-party module downloads: 5.0.5 for Ignition 8.3.x: https://inductiveautomation.com/downloads/third-party-modules/8.3.10 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC MQTT Transmission &gt;=4.0.0|&lt;=4.0.36 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 4.0.37 (Ignition 8.1), available from Inductive Automation's third-party module downloads: 4.0.37 for Ignition 8.1.x: https://inductiveautomation.com/downloads/third-party-modules/8.1.55 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC MQTT Transmission &gt;=5.0.0|&lt;=5.0.4 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 5.0.5 (Ignition 8.3), available from Inductive Automation's third-party module downloads: 5.0.5 for Ignition 8.3.x: https://inductiveautomation.com/downloads/third-party-modules/8.3.10 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC MQTT Transmission &gt;=3.4.6|&lt;=3.4.12 Product Status: known_affected Remediations MitigationVersions 3.4.6\u20133.4.12 are affected and end of life. Cirrus Link recommends users upgrade to a supported version (4.0.37 or 5.0.5) or apply the workarounds from CLS-SA-2026-002. No other 3.4.x module starts an embedded database server. See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Additional Metrics Relevant CWE: CWE-258 Empty Password in Configuration File CVSS Version Base Score Base Severity Vector String 3.1 9.8 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H 4.0 9.3 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-134908 The database server has a management password built into the software, the same on every install. An attacker who can reach the port can use it to shut the server down. Alarm persistence or store-and-forward then stops silently, with no gateway log entry, and does not recover until the gateway restarts. Read More 22 Affected Products Cirrus Link Solutions, LLC AWS Injector (Kinesis / DynamoDB) &gt;=4.0.17|&lt;=4.0.36 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 4.0.37 (Ignition 8.1), available from Inductive Automation's third-party module downloads: 4.0.37 for Ignition 8.1.x: https://inductiveautomation.com/downloads/third-party-modules/8.1.55 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC AWS Injector (Kinesis / DynamoDB) &gt;=5.0.0|&lt;=5.0.4 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 5.0.5 (Ignition 8.3), available from Inductive Automation's third-party module downloads: 5.0.5 for Ignition 8.3.x: https://inductiveautomation.com/downloads/third-party-modules/8.3.10 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC Azure Injector (IoT Hub / IoT Central / IoT Edge Hub / Event Hub) &gt;=4.0.17|&lt;=4.0.36 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 4.0.37 (Ignition 8.1), available from Inductive Automation's third-party module downloads: 4.0.37 for Ignition 8.1.x: https://inductiveautomation.com/downloads/third-party-modules/8.1.55 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC Azure Injector (IoT Hub / IoT Central / IoT Edge Hub / Event Hub) &gt;=5.0.0|&lt;=5.0.4 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 5.0.5 (Ignition 8.3), available from Inductive Automation's third-party module downloads: 5.0.5 for Ignition 8.3.x: https://inductiveautomation.com/downloads/third-party-modules/8.3.10 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC Google Cloud Injector &gt;=4.0.17|&lt;=4.0.36 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 4.0.37 (Ignition 8.1), available from Inductive Automation's third-party module downloads: 4.0.37 for Ignition 8.1.x: https://inductiveautomation.com/downloads/third-party-modules/8.1.55 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC Google Cloud Injector &gt;=5.0.0|&lt;=5.0.4 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 5.0.5 (Ignition 8.3), available from Inductive Automation's third-party module downloads: 5.0.5 for Ignition 8.3.x: https://inductiveautomation.com/downloads/third-party-modules/8.3.10 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC MQTT Engine &gt;=4.0.23|&lt;=4.0.36 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 4.0.37 (Ignition 8.1), available from Inductive Automation's third-party module downloads: 4.0.37 for Ignition 8.1.x: https://inductiveautomation.com/downloads/third-party-modules/8.1.55 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC MQTT Engine &gt;=5.0.0|&lt;=5.0.4 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 5.0.5 (Ignition 8.3), available from Inductive Automation's third-party module downloads: 5.0.5 for Ignition 8.3.x: https://inductiveautomation.com/downloads/third-party-modules/8.3.10 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC MQTT Transmission &gt;=4.0.0|&lt;=4.0.36 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 4.0.37 (Ignition 8.1), available from Inductive Automation's third-party module downloads: 4.0.37 for Ignition 8.1.x: https://inductiveautomation.com/downloads/third-party-modules/8.1.55 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC MQTT Transmission &gt;=5.0.0|&lt;=5.0.4 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 5.0.5 (Ignition 8.3), available from Inductive Automation's third-party module downloads: 5.0.5 for Ignition 8.3.x: https://inductiveautomation.com/downloads/third-party-modules/8.3.10 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC MQTT Transmission &gt;=3.4.6|&lt;=3.4.12 Product Status: known_affected Remediations MitigationVersions 3.4.6\u20133.4.12 are affected and end of life. Cirrus Link recommends users upgrade to a supported version (4.0.37 or 5.0.5) or apply the workarounds from CLS-SA-2026-002. No other 3.4.x module starts an embedded database server. See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC Azure Injector (IoT Hub / IoT Central / IoT Edge Hub / Event Hub) &gt;=4.0.17|&lt;=4.0.36 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 4.0.37 (Ignition 8.1), available from Inductive Automation's third-party module downloads: 4.0.37 for Ignition 8.1.x: https://inductiveautomation.com/downloads/third-party-modules/8.1.55 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC Azure Injector (IoT Hub / IoT Central / IoT Edge Hub / Event Hub) &gt;=5.0.0|&lt;=5.0.4 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 5.0.5 (Ignition 8.3), available from Inductive Automation's third-party module downloads: 5.0.5 for Ignition 8.3.x: https://inductiveautomation.com/downloads/third-party-modules/8.3.10 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC Google Cloud Injector &gt;=4.0.17|&lt;=4.0.36 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 4.0.37 (Ignition 8.1), available from Inductive Automation's third-party module downloads: 4.0.37 for Ignition 8.1.x: https://inductiveautomation.com/downloads/third-party-modules/8.1.55 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC Google Cloud Injector &gt;=5.0.0|&lt;=5.0.4 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 5.0.5 (Ignition 8.3), available from Inductive Automation's third-party module downloads: 5.0.5 for Ignition 8.3.x: https://inductiveautomation.com/downloads/third-party-modules/8.3.10 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC MQTT Engine &gt;=4.0.23|&lt;=4.0.36 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 4.0.37 (Ignition 8.1), available from Inductive Automation's third-party module downloads: 4.0.37 for Ignition 8.1.x: https://inductiveautomation.com/downloads/third-party-modules/8.1.55 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC MQTT Engine &gt;=5.0.0|&lt;=5.0.4 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 5.0.5 (Ignition 8.3), available from Inductive Automation's third-party module downloads: 5.0.5 for Ignition 8.3.x: https://inductiveautomation.com/downloads/third-party-modules/8.3.10 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC MQTT Transmission &gt;=4.0.0|&lt;=4.0.36 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 4.0.37 (Ignition 8.1), available from Inductive Automation's third-party module downloads: 4.0.37 for Ignition 8.1.x: https://inductiveautomation.com/downloads/third-party-modules/8.1.55 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC MQTT Transmission &gt;=5.0.0|&lt;=5.0.4 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 5.0.5 (Ignition 8.3), available from Inductive Automation's third-party module downloads: 5.0.5 for Ignition 8.3.x: https://inductiveautomation.com/downloads/third-party-modules/8.3.10 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC MQTT Transmission &gt;=3.4.6|&lt;=3.4.12 Product Status: known_affected Remediations MitigationVersions 3.4.6\u20133.4.12 are affected and end of life. Cirrus Link recommends users upgrade to a supported version (4.0.37 or 5.0.5) or apply the workarounds from CLS-SA-2026-002. No other 3.4.x module starts an embedded database server. See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC AWS Injector (Kinesis / DynamoDB) &gt;=4.0.17|&lt;=4.0.36 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 4.0.37 (Ignition 8.1), available from Inductive Automation's third-party module downloads: 4.0.37 for Ignition 8.1.x: https://inductiveautomation.com/downloads/third-party-modules/8.1.55 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Cirrus Link Solutions, LLC AWS Injector (Kinesis / DynamoDB) &gt;=5.0.0|&lt;=5.0.4 Product Status: known_affected Remediations Vendor fixCirrus Link recommends users upgrade to 5.0.5 (Ignition 8.3), available from Inductive Automation's third-party module downloads: 5.0.5 for Ignition 8.3.x: https://inductiveautomation.com/downloads/third-party-modules/8.3.10 See Cirrus Link Solutions advisory CLS-SA-2026-002 at the following location: https://docs.cirrus-link.com/security/CLS-SA-2026-002 Additional Metrics Relevant CWE: CWE-259 Use of Hard-coded Password CVSS Version Base Score Base Severity Vector String 3.1 9.8 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H 4.0 9.3 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Ethan Thomason of CedarTech reported this issue to Inductive Automation, Cirrus Link, and CISA. Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet. Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies. CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets. Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies. Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-10 Date Revision Summary 2026-12-10 1 Initial Publication 2026-12-10 2 Initial Publication Legal Notice and Terms of Use"
@@ -489,7 +579,7 @@
       "id": "live-fellowships-nsf-and-doe-mark-inauguration-of-vera-c-",
       "title": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile",
       "category": "fellowships",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "NSF News",
       "tldr": "The U.S. Department of Energy (DOE) and the U.S. National Science Foundation (NSF) today announced the official inauguration of the NSF\u2013DOE Vera C. Rubin Observatory at its mountai...",
@@ -507,7 +597,7 @@
       "id": "live-fellowships-nsf-awards-funding-to-expand-student-and",
       "title": "NSF awards funding to expand student and educator participation in Presidential SI Challenge",
       "category": "fellowships",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "NSF News",
       "tldr": "The U.S. National Science Foundation today announced more than $2.4 million in supplemental funding to 27 existing NSF awardees to support participation in the nationwide President...",
@@ -525,7 +615,7 @@
       "id": "live-fellowships-podcast-3d-printing-is-about-to-go-beyon",
       "title": "Podcast: 3D printing is about to go beyond plastic",
       "category": "fellowships",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "NSF News",
       "tldr": "NSF-supported researcher Ryan Truby discusses a new additive manufacturing technique and how it is converging with materials design in applications including soft robotics...",
@@ -543,7 +633,7 @@
       "id": "live-fellowships-nsf-launches-quantum-x-grand-research-ch",
       "title": "NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computin",
       "category": "fellowships",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "HIGH",
       "company": "NSF News",
       "tldr": "The U.S. National Science Foundation today launched the Quantum+X Grand Research Challenge, a three-year, $33 million national prize competition designed to close the large gap bet...",
@@ -561,7 +651,7 @@
       "id": "live-fellowships-nsf-launches-accelerated-bachelor-s-to-p",
       "title": "NSF launches Accelerated Bachelor's to PhD program to fast-track the development of America's advanc",
       "category": "fellowships",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "HIGH",
       "company": "NSF News",
       "tldr": "The U.S. National Science Foundation today announced the NSF Accelerated Bachelor's to PhD (NSF AccelPhD) program. This pilot initiative will support innovative bachelor's-to-docto...",
@@ -579,7 +669,7 @@
       "id": "live-military-pentagon-has-approved-classified-version",
       "title": "Pentagon has approved classified version of long-awaited cyber strategy, sources say",
       "category": "military",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "Defense One AI",
       "tldr": "It\u2019s not known whether a public version of the strategy, the first overhaul since 2023, will be released.",
@@ -597,7 +687,7 @@
       "id": "live-military-foreign-hackers-targeted-cyber-command-s",
       "title": "Foreign hackers targeted Cyber Command: sources",
       "category": "military",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "Defense One AI",
       "tldr": "Some intrusion attempts appear to have used a modified version of Artex, an AI hacking tool linked to a Chinese engineer.",
@@ -615,7 +705,7 @@
       "id": "live-military-we-call-the-shots-spacex-can-t-limit-pen",
       "title": "\u2018We call the shots\u2019: SpaceX can\u2019t limit Pentagon\u2019s service, Space Command nom says",
       "category": "military",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "Defense One AI",
       "tldr": "Lawmakers sought reassurances after Ukraine unexpectedly saw reduced satellite-communications service.",
@@ -633,7 +723,7 @@
       "id": "live-military-classified-briefing-prompts-lawmakers-to",
       "title": "Classified briefing prompts lawmakers to back faster shift to quantum-resistant encryption",
       "category": "military",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "Defense One AI",
       "tldr": "House lawmakers met behind closed doors with OpenAI and Anthropic. Now some want a briefing from administration cyber officials.",
@@ -652,7 +742,7 @@
       "id": "live-military-defense-one-futures-ep-2-robot-war-part-",
       "title": "Defense One Futures, Ep. 2: \u2018Robot War, Part II\u2019",
       "category": "military",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "Defense One AI",
       "tldr": "Ukraine and NATO are accelerating efforts to adapt to the complexities of Russian robotic warfare.",
@@ -670,7 +760,7 @@
       "id": "live-governance-nist-drafts-updated-super-intelligence-r",
       "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
       "category": "governance",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "NIST News",
       "tldr": "NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.",
@@ -688,7 +778,7 @@
       "id": "live-governance-nist-finalizes-update-to-privacy-framewo",
       "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
       "category": "governance",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "NIST News",
       "tldr": "The finalized update to the NIST Privacy Framework will support organizations\u2019 use of the framework alongside NIST\u2019s Cybersecurity Framework.",
@@ -706,7 +796,7 @@
       "id": "live-governance-nist-s-nanoscale-simulations-could-help-",
       "title": "NIST\u2019s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body",
       "category": "governance",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "NIST News",
       "tldr": "NIST and U.S. Army researchers have created accurate nanometer-scale simulations of these materials that match real-world tests, making their results potentially applicable to a wi...",
@@ -724,7 +814,7 @@
       "id": "live-governance-nist-project-aims-to-accelerate-mobile-d",
       "title": "NIST Project Aims to Accelerate Mobile Driver\u2019s License Adoption",
       "category": "governance",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "NIST News",
       "tldr": "Mobile driver\u2019s licenses could help U.S. citizens do business more securely, but there are few ways to use them \u2014 an issue the project is designed to help address.",
@@ -742,7 +832,7 @@
       "id": "live-governance-quantum-physics-can-verify-a-person-s-lo",
       "title": "Quantum Physics Can Verify a Person\u2019s Location, NIST Researchers Show",
       "category": "governance",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "NIST News",
       "tldr": "The technique offers the potential to protect infrastructure, safeguard financial institutions and prevent phishing.",
@@ -760,7 +850,7 @@
       "id": "live-governance-commission-designates-amazon-s-and-micro",
       "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
       "category": "governance",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "HIGH",
       "company": "EU Digital Strategy",
       "tldr": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first g...",
@@ -781,7 +871,7 @@
       "id": "live-governance-call-for-evidence-on-the-digital-service",
       "title": "Call for evidence on the Digital Services Act evaluation",
       "category": "governance",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "HIGH",
       "company": "EU Digital Strategy",
       "tldr": "Call for evidence on the Digital Services Act evaluation Anonymous (not verified) Fri, 12/04/2026 - 09:13 &nbsp; Opening: 04 December 2026 &nbsp; Closing: 22 January 2027 The Commi...",
@@ -790,8 +880,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
         "#UnitedNations",
+        "#Governance",
         "#EUAIAct"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
@@ -801,7 +891,7 @@
       "id": "live-governance-eu-ban-on-ai-nudification-apps-starts-to",
       "title": "EU ban on AI \u2018nudification' apps starts to apply",
       "category": "governance",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "EU Digital Strategy",
       "tldr": "EU ban on AI \u2018nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI syst...",
@@ -810,12 +900,12 @@
         "type": "Live RSS Feed"
       },
       "tags": [
+        "#Meta",
+        "#AISecurity",
+        "#UnitedNations",
         "#EUAIAct",
         "#Google",
-        "#Meta",
-        "#UnitedNations",
-        "#Governance",
-        "#AISecurity"
+        "#Governance"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
       "details": "EU ban on AI \u2018nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including \u2018nudification' apps, and child sexual abuse material. Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU. From day one, the European Commission is also acting under the Digital Services Act. It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability and dissemination of \u2018nudification' apps on their services and how they have ensured that effective mitigating measures have been taken to prevent such dissemination. App stores are often the main way users access these apps, while search engines are another route. The Commission has asked whether these services have properly assessed the risks of potentially fuelling gender-based violence, what they are doing to stop users, including minors, from downloading illegal apps, and how they are addressing related risks on their services. Under the AI Act, these bans will be enforced by Member States' national authorities and the AI Office. Individuals and organisations can submit a complaint to the competent authorities or enforce them directly in court. A dedicated complaint tool is available for AI systems that fall within the AI Office's remit. Violations can be sanctioned with fines of up to \u20ac35 million or, for an undertaking, up to 7% of its total worldwide annual turnover. Henna Virkkunen, Executive Vice-President for Tech Sovereignty, Security and Democracy, said: \u201cNon-consensual deepfake nudes are a form of gender-based violence, mainly targeting women and girls. Removing content after the harm is done, or being transparent about it, is not nearly enough. The AI Act bans tools behind this abuse and strengthens the protection of women and children. If providers are not doing enough, the Commission will not hesitate to hold them to account.\u201d To support implementation, the Commission has also published draft guidelines for stakeholder feedback until 8 January 2027. The guidelines explain how the bans apply and complement the existing Commission guidelines on prohibited AI practices. Related topics Child safety online Trust and security Artificial intelligence"
@@ -824,7 +914,7 @@
       "id": "live-governance-consultation-on-the-draft-guidelines-on-",
       "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensua",
       "category": "governance",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "HIGH",
       "company": "EU Digital Strategy",
       "tldr": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material Anonymous (not verified) Wed...",
@@ -833,9 +923,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
-        "#AISecurity",
         "#UnitedNations",
+        "#AISecurity",
+        "#Governance",
         "#EUAIAct"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
@@ -845,7 +935,7 @@
       "id": "live-governance-commission-accepts-meta-s-commitments-un",
       "title": "Commission accepts Meta\u2019s commitments under the DSA to simplify reporting illegal content and challe",
       "category": "governance",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "impact": "MODERATE",
       "company": "EU Digital Strategy",
       "tldr": "Commission accepts Meta\u2019s commitments under the DSA to simplify reporting illegal content and challenging content moderation Anonymous (not verified) Mon, 11/30/2026 - 09:11 The Eu...",
@@ -854,104 +944,13 @@
         "type": "Live RSS Feed"
       },
       "tags": [
+        "#UnitedNations",
         "#Meta",
         "#Governance",
-        "#UnitedNations",
         "#EUAIAct"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-accepts-metas-commitments-under-dsa-simplify-reporting-illegal-content-and-challenging",
       "details": "Commission accepts Meta\u2019s commitments under the DSA to simplify reporting illegal content and challenging content moderation Anonymous (not verified) Mon, 11/30/2026 - 09:11 The European Commission secured commitments from Meta to empower EU users of Instagram and Facebook with easily accessible notice-and-action mechanisms and internal complaints handling systems, as required by the Digital Services Act (DSA). These mechanisms are essential to ensuring users can effectively exercise their rights online, especially their freedom of expression. They also help to limit users' exposure to illegal content. Meta's commitments follow concerns raised by the Commission in its preliminary findings of October 2025. The Commission has made the proposed commitments legally binding. Meta must implement them within four months. The Commission will carefully monitor Meta's compliance with these binding commitments for Facebook and Instagram. Read the full details in the press release Find further information about: Supervision of the designated very large online platforms and search engines under DSA Digital Services Act - main aspects of the regulation User rights under the Digital Services Act - an overview Related topics Online platforms and e-commerce DSA - Digital Services Act"
-    },
-    {
-      "id": "live-multilateral-bringing-war-torn-gaza-s-historic-firas-",
-      "title": "Bringing war-torn Gaza\u2019s historic Firas Market back to life",
-      "category": "multilateral",
-      "date": "2026-12-12",
-      "impact": "MODERATE",
-      "company": "UN News AI",
-      "tldr": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City\u2019s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-lon...",
-      "specs": {
-        "source": "UN News AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168987",
-      "details": "Palestinians of all ages are eagerly anticipating the re-opening of Gaza City\u2019s historic Firas Market, which turned into a waste and debris dump during the devastating two-year-long Hamas-Israel war."
-    },
-    {
-      "id": "live-multilateral-the-world-can-change-children-take-centr",
-      "title": "\u2018The world can change\u2019: Children take centre stage as UNICEF turns 80",
-      "category": "multilateral",
-      "date": "2026-12-12",
-      "impact": "MODERATE",
-      "company": "UN News AI",
-      "tldr": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powe...",
-      "specs": {
-        "source": "UN News AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168992",
-      "details": "Why can some children go to school while others cannot? Why do some children have plenty to eat while others go hungry? Why do children have to suffer because of wars they are powerless to stop? These are the questions UNICEF Executive Director Catherine Russell hears from children around the world."
-    },
-    {
-      "id": "live-multilateral-world-news-in-brief-violence-escalates-i",
-      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, ",
-      "category": "multilateral",
-      "date": "2026-12-12",
-      "impact": "MODERATE",
-      "company": "UN News AI",
-      "tldr": "Escalating armed violence in Haiti\u2019s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped witho...",
-      "specs": {
-        "source": "UN News AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-      "details": "Escalating armed violence in Haiti\u2019s capital, Port-au-Prince, and the neighbouring commune of Carrefour is forcing thousands to flee their homes, while leaving others trapped without access to essential services, the UN Office for the Coordination of Humanitarian Affairs (OCHA) warned."
-    },
-    {
-      "id": "live-multilateral-security-council-live-syria-s-fragile-pr",
-      "title": "Security Council LIVE: Syria\u2019s fragile progress",
-      "category": "multilateral",
-      "date": "2026-12-12",
-      "impact": "MODERATE",
-      "company": "UN News AI",
-      "tldr": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of wa...",
-      "specs": {
-        "source": "UN News AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#AISecurity",
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168990",
-      "details": "Syria continues to grapple with peace, humanitarian needs and a fragile security landscape two years after the fall of the Bashar Al-Assad regime following more than a decade of war. The Security Council heard the latest updates from top UN officials on Friday afternoon."
-    },
-    {
-      "id": "live-multilateral-dr-congo-ebola-cases-top-13-000-as-fight",
-      "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-      "category": "multilateral",
-      "date": "2026-12-12",
-      "impact": "MODERATE",
-      "company": "UN News AI",
-      "tldr": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,...",
-      "specs": {
-        "source": "UN News AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168991",
-      "details": "Fighting and artillery fire near a displacement camp in the eastern Democratic Republic of the Congo (DRC) are hampering efforts to contain an Ebola outbreak that has surpassed 13,000 confirmed cases."
     }
   ]
 }
