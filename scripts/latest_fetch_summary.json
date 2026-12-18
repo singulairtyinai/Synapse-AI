@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-17T20:21:37.214998",
-  "fetched_count": 50,
+  "timestamp": "2026-12-18T04:25:41.562092",
+  "fetched_count": 55,
   "nodes": [
     {
       "id": "live-overall-longevity-seekers-are-usually-the-bad-gu",
       "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
       "category": "overall",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "MIT Tech Review AI",
       "tldr": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead charact...",
@@ -24,7 +24,7 @@
       "id": "live-overall-the-download-ai-s-year-in-10-charts-and-",
       "title": "The Download: AI\u2019s year in 10 charts and China\u2019s grip on rare earths",
       "category": "overall",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "MIT Tech Review AI",
       "tldr": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what chan...",
@@ -42,7 +42,7 @@
       "id": "live-overall-why-is-the-world-so-worried-about-china-",
       "title": "Why is the world so worried about China\u2019s control of rare earths?",
       "category": "overall",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "MIT Tech Review AI",
       "tldr": "Leaders from the world\u2019s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also...",
@@ -60,7 +60,7 @@
       "id": "live-overall-these-10-charts-show-what-changed-in-ai-",
       "title": "These 10 charts show what changed in AI in 2026",
       "category": "overall",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "MIT Tech Review AI",
       "tldr": "It\u2019s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even impro...",
@@ -78,7 +78,7 @@
       "id": "live-overall-the-download-the-internet-s-bot-takeover",
       "title": "The Download: The internet\u2019s bot takeover and introducing AI @ Work",
       "category": "overall",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "MIT Tech Review AI",
       "tldr": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the inter...",
@@ -96,7 +96,7 @@
       "id": "live-overall-rsigraph-a-recursively-self-improving-pl",
       "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
       "category": "overall",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "arXiv CS.AI",
       "tldr": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain cha...",
@@ -105,10 +105,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AgenticAI",
-        "#UnitedNations",
         "#Governance",
-        "#Reasoning"
+        "#Reasoning",
+        "#AgenticAI",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://arxiv.org/abs/2612.25152",
       "details": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and task decomposition. The structural information needed for reasoning varies with both the graph topology and the query, making a single fixed decomposition strategy poorly suited to diverse tasks. To address this challenge, we propose RSIGraph, a recursively self-improving planner that refines explicit agent skills for graph partitioning through execution feedback. Specifically, the planner produces task-aware partitions, decomposes the original problem into subgraph-specific questions, and assigns these questions to specialized agents for local reasoning. A master agent then combines their outputs with inter-subgraph information to reconstruct the final solution. Through successive rounds of skill evolution, RSIGraph improves how reasoning is organized, reducing the burden on individual agents while preserving the structural relationships required for global inference. Extensive experiments show that RSIGraph consistently outperforms existing methods across diverse tasks and scales, especially on larger instances where direct end-to-end reasoning is less reliable."
@@ -117,7 +117,7 @@
       "id": "live-overall-calibrating-agentic-llms-for-clinical-pr",
       "title": "Calibrating Agentic LLMs for Clinical Prediction",
       "category": "overall",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "arXiv CS.AI",
       "tldr": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies ...",
@@ -126,9 +126,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
+        "#Governance",
         "#AgenticAI",
-        "#UnitedNations",
-        "#Governance"
+        "#UnitedNations"
       ],
       "sourceUrl": "https://arxiv.org/abs/2612.25160",
       "details": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-calibrated risk estimates are essential for guiding treatment and prevention decision-making. In this work, we provide conditional theoretical analyses of how agentic LLM architectures, task knowledge, and tool use affect calibration performance in clinical prediction. Motivated by these analyses, we propose $C^2$Align, a Calibrated and Clinically Aligned framework, to optimize calibration while maintaining or even improving discrimination. $C^2$Align aligns two complementary agent branches: an ensemble of task-homogeneous LLM agents and a set of clinical task-inspired LLM agents. This alignment is achieved through a novel discrimination- and calibration-aware loss that encourages clinically meaningful agreement while controlling probabilistic miscalibration. We evaluate this framework on four clinical prediction benchmarks (spanning prognostic prediction and disease diagnosis tasks) using diverse LLMs, agent architectures, and calibration methods over both MIMIC-III and MIMIC-IV datasets, and on an external in-hospital mortality cohort from an independent hospital (TJH). Extensive experiments, supported by theoretical motivation under assumptions, demonstrate that $C^2$Align improves calibration while maintaining or enhancing discrimination. Our work provides a theoretical, methodological, and benchmark reference for developing well-calibrated agentic LLMs for trustworthy clinical prediction."
@@ -137,7 +137,7 @@
       "id": "live-overall-does-performance-on-educational-tasks-de",
       "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
       "category": "overall",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "arXiv CS.AI",
       "tldr": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in dow...",
@@ -146,8 +146,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
-        "#Governance"
+        "#Governance",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://arxiv.org/abs/2612.25177",
       "details": "arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared architecture and pretraining. Across three downstream student-facing tasks, knowledge tracing, answer scoring and student simulation, math ability generally correlates with zero-shot performance but matters primarily when task data is scarce: lower math ability models require 2.5\\times more data to match higher math ability models. With sufficient finetuning, all grade-level models converge without recovering the removed math ability. These results show that student-facing tasks require a different set of skills than solving math problems, so an LLM's math ability matters only when task data for these tasks is scarce."
@@ -156,7 +156,7 @@
       "id": "live-overall-a-self-improving-rubric-generation-agent",
       "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
       "category": "overall",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "arXiv CS.AI",
       "tldr": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate...",
@@ -165,10 +165,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AgenticAI",
-        "#UnitedNations",
         "#Governance",
-        "#EUAIAct"
+        "#EUAIAct",
+        "#AgenticAI",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://arxiv.org/abs/2612.25198",
       "details": "arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to scale. A rubric-generation agent could automate this process, yet its quality would ordinarily depend on a manually designed prompt and workflow. We ask whether such an agent can instead improve itself from experience. Starting from a minimal single-pass generator, an editor proposes revisions to its shared generation policy while keeping model weights fixed. A validation gate accepts only candidates that improve an objective combining Code Development projected score calibration, full rubric paper-derived requirement coverage, and Code Development matched-leaf agreement. The selected agent is frozen before evaluation on papers held out from optimization. On a fixed split of 20 PaperBench papers, optimization accepts four updates within 30 rounds. We additionally compare against a substantially more detailed author-designed policy, created with AI assistance but without access to development metrics, optimization outcomes, or held-out results. Across 330 held-out submissions, the final agent reduces MAE from $0.1276$ to $0.0943$, raises Spearman correlation from $0.8269$ to $0.8950$, and raises hierarchical coverage from $0.6868$ to $0.7627$. These results show that validation-gated self-improvement can improve a reusable rubric-generation policy that transfers to papers held out from optimization."
@@ -177,7 +177,7 @@
       "id": "live-overall-aide-end-to-end-agentic-ai-for-inverse-s",
       "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
       "category": "overall",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "arXiv CS.AI",
       "tldr": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural desi...",
@@ -186,19 +186,39 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AgenticAI",
-        "#UnitedNations",
         "#Governance",
-        "#Reasoning"
+        "#Reasoning",
+        "#AgenticAI",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://arxiv.org/abs/2612.25217",
       "details": "arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-agent framework in which large language models and vision-language models drive an end-to-end reasoning-simulation-optimization loop, coupling finite-element analysis with active-learning optimization to guide each design decision. An AIDE-designed serpentine interconnect for chest-mounted e-tattoos reaches a measured stretchability of 121.6%, eightfold that of the initial user-provided design and within 1% of the simulation prediction. For stretchable interconnects with motif design, AIDE identifies more than three times as many mechanical-electrical Pareto-optimal geometries as random sampling within the same 50-simulation budget. In a human benchmark on a buckling-dominated filamentary serpentine network, AIDE completes inverse design 93-fold faster than novices and 35-fold faster than a domain expert, with the highest score in blinded expert evaluation. These results demonstrate autonomous, efficient and simulation-grounded inverse design of stretchable electronic structures and suggest a scalable route to structural design under coupled mechanical and electrical constraints."
     },
     {
+      "id": "live-agentic_ai-fine-tuning-nvidia-nemotron-3-5-decision",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "category": "agentic_ai",
+      "date": "2026-12-18",
+      "impact": "HIGH",
+      "company": "Hugging Face Blog",
+      "tldr": "",
+      "specs": {
+        "source": "Hugging Face Blog",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#NVIDIA",
+        "#AgenticAI",
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "details": "Live news development fetched from official RSS feed."
+    },
+    {
       "id": "live-agentic_ai-adding-segmentation-and-text-free-pointi",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "category": "agentic_ai",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "Hugging Face Blog",
       "tldr": "",
@@ -216,7 +236,7 @@
       "id": "live-agentic_ai-granite-switch-4-1-2-augmenting-frontier",
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "category": "agentic_ai",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "Hugging Face Blog",
       "tldr": "",
@@ -234,7 +254,7 @@
       "id": "live-agentic_ai-mapping-the-ai-evaluation-ecosystem-expe",
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "category": "agentic_ai",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "Hugging Face Blog",
       "tldr": "",
@@ -252,7 +272,7 @@
       "id": "live-agentic_ai-smolswarm-learning-to-collaborate-throug",
       "title": "SmolSwarm: learning to collaborate through self-distillation",
       "category": "agentic_ai",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "Hugging Face Blog",
       "tldr": "",
@@ -267,28 +287,101 @@
       "details": "Live news development fetched from official RSS feed."
     },
     {
-      "id": "live-agentic_ai-hugging-face-memo-series",
-      "title": "Hugging Face Memo Series",
+      "id": "live-agentic_ai-taxonomy-of-open-source-ai-and-agentic-a",
+      "title": "Taxonomy of Open Source, AI and Agentic AI",
       "category": "agentic_ai",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
-      "company": "Hugging Face Blog",
-      "tldr": "",
+      "company": "HackerNews Agentic AI",
+      "tldr": "Article URL: https://openintelligence.foundation/open-source-ai-taxonomy/ Comments URL: https://news.ycombinator.com/item?id=50917508 Points: 2 # Comments: 0",
       "specs": {
-        "source": "Hugging Face Blog",
+        "source": "HackerNews Agentic AI",
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AITrend"
+        "#AgenticAI",
+        "#UnitedNations"
       ],
-      "sourceUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "details": "Live news development fetched from official RSS feed."
+      "sourceUrl": "https://openintelligence.foundation/open-source-ai-taxonomy/",
+      "details": "Article URL: https://openintelligence.foundation/open-source-ai-taxonomy/ Comments URL: https://news.ycombinator.com/item?id=50917508 Points: 2 # Comments: 0"
+    },
+    {
+      "id": "live-agentic_ai-deerfield-backed-ascertain-lands-24m-to-",
+      "title": "Deerfield-backed Ascertain lands $24M to scale agentic AI",
+      "category": "agentic_ai",
+      "date": "2026-12-18",
+      "impact": "MODERATE",
+      "company": "HackerNews Agentic AI",
+      "tldr": "Article URL: https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work Comments URL: https://news.ycombinator.com...",
+      "specs": {
+        "source": "HackerNews Agentic AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#AgenticAI"
+      ],
+      "sourceUrl": "https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work",
+      "details": "Article URL: https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work Comments URL: https://news.ycombinator.com/item?id=50887446 Points: 1 # Comments: 0"
+    },
+    {
+      "id": "live-agentic_ai-ask-hn-anyone-using-agentic-ai-for-busin",
+      "title": "Ask HN: Anyone using Agentic AI for business networking?",
+      "category": "agentic_ai",
+      "date": "2026-12-18",
+      "impact": "MODERATE",
+      "company": "HackerNews Agentic AI",
+      "tldr": "Comments URL: https://news.ycombinator.com/item?id=50864296 Points: 2 # Comments: 0",
+      "specs": {
+        "source": "HackerNews Agentic AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#AgenticAI"
+      ],
+      "sourceUrl": "https://news.ycombinator.com/item?id=50864296",
+      "details": "Comments URL: https://news.ycombinator.com/item?id=50864296 Points: 2 # Comments: 0"
+    },
+    {
+      "id": "live-agentic_ai-show-hn-experimenting-with-agentic-ai-to",
+      "title": "Show HN: Experimenting with agentic AI to create a new browser engine",
+      "category": "agentic_ai",
+      "date": "2026-12-18",
+      "impact": "MODERATE",
+      "company": "HackerNews Agentic AI",
+      "tldr": "Hi. I'm trying to experiment with agentic ai for it to create a completely new browser engine.Of course I won't expect blink, gecho or webkit level of speed.The agent is given a si...",
+      "specs": {
+        "source": "HackerNews Agentic AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#AgenticAI"
+      ],
+      "sourceUrl": "https://github.com/pahal-desai/BrowserEngineExperiment",
+      "details": "Hi. I'm trying to experiment with agentic ai for it to create a completely new browser engine.Of course I won't expect blink, gecho or webkit level of speed.The agent is given a single prompt and every single decision will be made by the agent.It selected rust as the language to create it.Let me know what your think about it Thanks :) Comments URL: https://news.ycombinator.com/item?id=50834698 Points: 1 # Comments: 0"
+    },
+    {
+      "id": "live-agentic_ai-agentic-ai-based-hpc-simulation-platform",
+      "title": "Agentic AI based HPC simulation platform",
+      "category": "agentic_ai",
+      "date": "2026-12-18",
+      "impact": "MODERATE",
+      "company": "HackerNews Agentic AI",
+      "tldr": "Article URL: https://avetrion.com/ Comments URL: https://news.ycombinator.com/item?id=50831251 Points: 2 # Comments: 2",
+      "specs": {
+        "source": "HackerNews Agentic AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#AgenticAI"
+      ],
+      "sourceUrl": "https://avetrion.com/",
+      "details": "Article URL: https://avetrion.com/ Comments URL: https://news.ycombinator.com/item?id=50831251 Points: 2 # Comments: 2"
     },
     {
       "id": "live-models-global-post-election-report",
       "title": "Global post-election report",
       "category": "models",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "OpenAI Newsroom",
       "tldr": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
@@ -306,7 +399,7 @@
       "id": "live-models-perfectted-is-making-ai-everyone-s-advan",
       "title": "PerfectTed is making AI everyone\u2019s advantage",
       "category": "models",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "OpenAI Newsroom",
       "tldr": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
@@ -315,8 +408,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
-        "#OpenAI"
+        "#OpenAI",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
       "details": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
@@ -325,7 +418,7 @@
       "id": "live-models-how-deutsche-telekom-turns-conversation-",
       "title": "How Deutsche Telekom turns conversation into connection",
       "category": "models",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "OpenAI Newsroom",
       "tldr": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
@@ -344,7 +437,7 @@
       "id": "live-models-how-brex-is-testing-daybreak-to-speed-up",
       "title": "How Brex is testing Daybreak to speed up security reviews",
       "category": "models",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "OpenAI Newsroom",
       "tldr": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
@@ -363,7 +456,7 @@
       "id": "live-models-the-judgement-bubble",
       "title": "The judgement bubble",
       "category": "models",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "OpenAI Newsroom",
       "tldr": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
@@ -381,7 +474,7 @@
       "id": "live-companies-what-should-companies-invest-in-when-ai-",
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "category": "companies",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "NVIDIA Newsroom",
       "tldr": "Editor\u2019s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI ...",
@@ -390,8 +483,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
-        "#NVIDIA"
+        "#NVIDIA",
+        "#Governance"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
       "details": "Editor\u2019s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production \u2014 from transparent research copilots [\u2026]"
@@ -400,7 +493,7 @@
       "id": "live-companies-perplexity-computer-runs-on-nvidia-accel",
       "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
       "category": "companies",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "NVIDIA Newsroom",
       "tldr": "Perplexity is extending agents from the cloud to users\u2019 local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA...",
@@ -409,10 +502,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
+        "#NVIDIA",
         "#AgenticAI",
-        "#UnitedNations",
         "#Perplexity",
-        "#NVIDIA"
+        "#UnitedNations"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
       "details": "Perplexity is extending agents from the cloud to users\u2019 local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity\u2019s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following [\u2026]"
@@ -421,7 +514,7 @@
       "id": "live-companies-american-manufacturing-needs-you-nvidia-",
       "title": "American Manufacturing Needs You, NVIDIA\u2019s Suppliers Say",
       "category": "companies",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "CRITICAL",
       "company": "NVIDIA Newsroom",
       "tldr": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first co...",
@@ -430,9 +523,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
+        "#NVIDIA",
         "#Governance",
-        "#NVIDIA"
+        "#UnitedNations"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
       "details": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But [\u2026]"
@@ -441,7 +534,7 @@
       "id": "live-companies-nvidia-open-models-invite-researchers-to",
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
       "category": "companies",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "NVIDIA Newsroom",
       "tldr": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world\u2019s top machine learning conferences, NVIDIA is equipping resear...",
@@ -450,9 +543,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
+        "#NVIDIA",
         "#EUAIAct",
-        "#NVIDIA"
+        "#UnitedNations"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "details": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world\u2019s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [\u2026]"
@@ -461,7 +554,7 @@
       "id": "live-companies-nvidia-s-gilad-shainer-the-network-conne",
       "title": "NVIDIA\u2019s Gilad Shainer: The Network Connects Racks of Servers Into \u2018One Computer\u2019",
       "category": "companies",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "NVIDIA Newsroom",
       "tldr": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory \u2014 from servers, CPUs, GPUs and LPUs to DPUs, NIC...",
@@ -470,9 +563,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
+        "#NVIDIA",
         "#Governance",
-        "#NVIDIA"
+        "#UnitedNations"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
       "details": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory \u2014 from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches \u2014 he sees one thing. \u201cI see a single unit of computing,\u201d he said Thursday in a spotlight session at GTC Washington, [\u2026]"
@@ -481,7 +574,7 @@
       "id": "live-security-inductive-automation-ignition",
       "title": "Inductive Automation Ignition",
       "category": "security",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "CISA Cybersecurity",
       "tldr": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of In...",
@@ -490,10 +583,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
-        "#Governance",
         "#DefenseAI",
-        "#AISecurity"
+        "#Governance",
+        "#AISecurity",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
       "details": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway &gt;=8.3.0|&lt;=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-146833 Ignition does not correctly enforce the Legacy Database Access client permission on certain database operations. An authenticated Vision client user who lacks this permission could perform unauthorized database operations, including writes, on database connections available to the project. Read More 1 Affected Product Inductive Automation Ignition Gateway &gt;=8.3.0|&lt;=8.3.10 Product Status: known_affected, known_not_affected Remediations Vendor fixInductive Automation has fixed this vulnerability in Ignition 8.3.11 and recommends that users upgrade to 8.3.11 or later. For more information, see the Inductive Automation Trust Center. https://security.inductiveautomation.com/ Additional Metrics Relevant CWE: CWE-863 Incorrect Authorization CVSS Version Base Score Base Severity Vector String 3.1 6.5 MEDIUM CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N 4.0 7.1 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N View CVE Details Acknowledgments Ta\u011fma\u00e7 reported this vulnerability to CISA. Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet. Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies. CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets. Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies. Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting this vulnerability has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-17 Date Revision Summary 2026-12-17 1 Initial Publication Legal Notice and Terms of Use"
@@ -502,7 +595,7 @@
       "id": "live-security-lantronix-inc-eds5000",
       "title": "Lantronix Inc. EDS5000",
       "category": "security",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "CRITICAL",
       "company": "CISA Cybersecurity",
       "tldr": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file w...",
@@ -511,10 +604,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
-        "#Governance",
         "#DefenseAI",
-        "#AISecurity"
+        "#Governance",
+        "#AISecurity",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
       "details": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware &lt;2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1 Vulnerability Improper Link Resolution Before File Access ('Link Following') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-147700 The dsrcts_server service listens on TCP port 8887 without authentication. It accepts a port number and data from network requests and uses them to create files under /var/run/. The service runs with root privileges and does not validate existing symbolic links before writing to files. Consequently, a remote unauthenticated attacker could exploit a pre-existing symbolic link to create or overwrite files with attacker-controlled content, potentially affecting files targeted through symbolic links. This results in an unauthenticated root-privileged file write vulnerability in the Lantronix EDS5000. Read More 1 Affected Product Lantronix Inc. EDS5000 Device Server Firmware &lt;2.3.0.1R1 Product Status: known_affected Remediations Vendor fixLantronix has provided a fix and recommends users update EDS5000 device server firmware to v2.3.0.1R1. Additional Metrics Relevant CWE: CWE-59 Improper Link Resolution Before File Access ('Link Following') CVSS Version Base Score Base Severity Vector String 3.1 7.4 HIGH CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H 4.0 8.3 HIGH CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Bhaveshkumar Parmar (RAY) reported this vulnerability to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet. Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies. CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets. Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies. Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-17 Date Revision Summary 2026-12-17 1 Initial Publication Legal Notice and Terms of Use"
@@ -523,7 +616,7 @@
       "id": "live-security-dps-telecom-netguardian832-g5",
       "title": "DPS Telecom NetGuardian832-G5",
       "category": "security",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "CISA Cybersecurity",
       "tldr": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-...",
@@ -532,10 +625,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
-        "#Governance",
         "#DefenseAI",
-        "#AISecurity"
+        "#Governance",
+        "#AISecurity",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
       "details": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469, CVE-2026-149190) CVSS Vendor Equipment v3 9.8 DPS Telecom NetGuardian832-G5 12 Vulnerabilities Stack-based Buffer Overflow, Plaintext Storage of a Password, Authentication Bypass by Spoofing, Out-of-bounds Write, Missing Authentication for Critical Function, Integer Overflow or Wraparound, Cleartext Transmission of Sensitive Information, Out-of-bounds Read, Use of a Broken or Risky Cryptographic Algorithm, Use of Hard-coded Cryptographic Key, Allocation of Resources Without Limits or Throttling, Improper Verification of Cryptographic Signature Background Critical Infrastructure Sectors: Communications, Energy Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities Expand All + CVE-2026-134590 DPS Telecom NetGuardian 832A G5 contains stack based buffer overflows in its SSH transport and key exchange processing. An unauthenticated remote attacker could send crafted SSH traffic to corrupt stack memory, potentially causing a denial of service or altering program control flow. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-121 Stack-based Buffer Overflow CVSS Version Base Score Base Severity Vector String 3.1 6.8 MEDIUM CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:L 4.0 7 HIGH CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N View CVE Details CVE-2026-134906 DPS Telecom NetGuardian 832A G5 uses nonunique default administrative and SNMP credentials, stores and displays the administrative password in plaintext, and performs password comparisons without preserving case distinctions. An attacker could use these weaknesses to recover credentials or obtain unauthorized access to affected services. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-256 Plaintext Storage of a Password CVSS Version Base Score Base Severity Vector String 3.1 7.5 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N 4.0 8.7 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N View CVE Details CVE-2026-134911 DPS Telecom NetGuardian 832A G5 associates web administrative authorization with the apparent source network address rather than a unique authenticated session. Another client whose requests appear to originate from an authorized address, such as through a shared network address or proxy, could obtain administrative access. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-290 Authentication Bypass by Spoofing CVSS Version Base Score Base Severity Vector String 3.1 9.8 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H 4.0 9.3 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-140328 DPS Telecom NetGuardian 832A G5 contains an out-of-bounds write in DCP message processing. An unauthenticated remote attacker could send crafted network data that writes beyond the intended buffer, potentially corrupting memory. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-787 Out-of-bounds Write CVSS Version Base Score Base Severity Vector String 3.1 8.2 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:L 4.0 8.8 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N View CVE Details CVE-2026-140438 DPS Telecom NetGuardian 832A G5 does not authenticate DCP messages before processing critical device operations. An unauthenticated remote attacker could retrieve the device alarm and point map or restart the device. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-306 Missing Authentication for Critical Function CVSS Version Base Score Base Severity Vector String 3.1 8.2 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N 4.0 8.8 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N View CVE Details CVE-2026-140439 DPS Telecom NetGuardian 832A G5 uses an insufficiently sized index while processing uploaded configuration data. An authenticated remote attacker could provide crafted data that causes the index to wrap and produces a bounded overwrite of adjacent memory, potentially affecting device integrity or availability. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-190 Integer Overflow or Wraparound CVSS Version Base Score Base Severity Vector String 3.1 5.4 MEDIUM CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L 4.0 5.3 MEDIUM CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N View CVE Details CVE-2026-141678 DPS Telecom NetGuardian 832A G5 permits administrative credentials to be transmitted over an unencrypted HTTP connection and supports legacy cryptographic mechanisms for protected management services. An attacker able to observe affected network traffic could recover credentials transmitted through the cleartext management interface. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-319 Cleartext Transmission of Sensitive Information CVSS Version Base Score Base Severity Vector String 3.1 7.5 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N 4.0 8.7 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N View CVE Details CVE-2026-144494 DPS Telecom NetGuardian 832A G5 does not adequately restrict memory access through certain management functions. An authenticated remote attacker could read unintended process memory through the diagnostic interface or cause bounded out of bounds writes through affected configuration handlers. The memory disclosure could expose credentials and cryptographic key material. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-125 Out-of-bounds Read CVSS Version Base Score Base Severity Vector String 3.1 6.5 MEDIUM CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N 4.0 7.1 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N View CVE Details CVE-2026-144495 DPS Telecom NetGuardian 832A G5 contains a stack based buffer overflow in its HTTP request processing. An unauthenticated remote attacker could submit a crafted request to corrupt stack memory and restart the device. The vulnerability may also permit alteration of program control flow. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-121 Stack-based Buffer Overflow CVSS Version Base Score Base Severity Vector String 3.1 8.2 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:L 4.0 8.8 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N View CVE Details CVE-2026-146742 DPS Telecom NetGuardian 832A G5 uses reversible XOR based obfuscation to protect stored configuration data. An attacker who obtains an affected configuration file could recover credentials and other sensitive device settings without access to a device specific secret. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-327 Use of a Broken or Risky Cryptographic Algorithm CVSS Version Base Score Base Severity Vector String 3.1 7.5 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N 4.0 8.7 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N View CVE Details CVE-2026-146745 DPS Telecom NetGuardian 832A G5 firmware contains a nonunique TLS private key shared across multiple devices. An attacker who obtains the key could decrypt captured HTTPS communications where the applicable TLS configuration uses RSA key exchange. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-321 Use of Hard-coded Cryptographic Key CVSS Version Base Score Base Severity Vector String 3.1 7.5 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N 4.0 8.7 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N View CVE Details CVE-2026-146852 DPS Telecom NetGuardian 832A G5 uses nonunique SSH host keys across multiple devices. An on path attacker who obtains the key material could impersonate an affected device and conduct an active interception attack. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-321 Use of Hard-coded Cryptographic Key CVSS Version Base Score Base Severity Vector String 3.1 6.2 MEDIUM CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N 4.0 6.9 MEDIUM CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N View CVE Details CVE-2026-147462 DPS Telecom NetGuardian 832A G5 does not adequately limit resources consumed while processing repeated web requests. An authenticated remote attacker could exhaust available resources and restart the device, resulting in a denial-of-service. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-770 Allocation of Resources Without Limits or Throttling CVSS Version Base Score Base Severity Vector String 3.1 5.3 MEDIUM CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L 4.0 6.9 MEDIUM CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N View CVE Details CVE-2026-147468 When DNP3 is enabled, DPS Telecom NetGuardian 832A G5 does not authenticate incoming DNP3 requests. An unauthenticated remote attacker could submit control requests to the affected service. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-306 Missing Authentication for Critical Function CVSS Version Base Score Base Severity Vector String 3.1 6.5 MEDIUM CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L 4.0 6.9 MEDIUM CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N View CVE Details CVE-2026-147469 DPS Telecom NetGuardian 832A G5 firmware contains a hard coded cryptographic key shared across devices for the optional encrypted configuration transfer feature. An attacker who obtains the key material and captures an affected transfer could decrypt credentials and other sensitive configuration information. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-321 Use of Hard-coded Cryptographic Key CVSS Version Base Score Base Severity Vector String 3.1 7.5 HIGH CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N 4.0 8.7 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N View CVE Details CVE-2026-149190 DPS Telecom NetGuardian 832A G5 does not cryptographically verify the authenticity of firmware images before installation. An authenticated attacker with firmware update privileges could install a modified firmware image that persists after the device restarts. Read More 1 Affected Product DPS Telecom NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 Product Status: known_affected Remediations MitigationDPS Telecom stated that the affected G5 product has reached end-of-life and will not receive further updates. No remediation is planned at this time. Additional Metrics Relevant CWE: CWE-347 Improper Verification of Cryptographic Signature CVSS Version Base Score Base Severity Vector String 3.1 8.8 HIGH CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H 4.0 8.7 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Dylan Golden reported these vulnerabilities to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet. Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies. CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets. Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies. Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-17 Date Revision Summary 2026-12-17 1 Initial Publication Legal Notice and Terms of Use"
@@ -544,7 +637,7 @@
       "id": "live-security-crebri-technologies-erp",
       "title": "Crebri Technologies ERP",
       "category": "security",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "CISA Cybersecurity",
       "tldr": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ER...",
@@ -553,10 +646,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
-        "#Governance",
         "#DefenseAI",
-        "#AISecurity"
+        "#Governance",
+        "#AISecurity",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
       "details": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: India Vulnerabilities CVE-2026-147536 In all versions of Crebri ERP, an unauthenticated attacker can access the password reset token for any user allowing them to reset the password and takeover accounts. Read More 1 Affected Product Crebri Technologies ERP vers:all/* Product Status: known_affected Remediations No fix plannedCrebri Technologies has not responded to requests to work with CISA to mitigate this vulnerability. Users of affected versions of ERP are invited to contact Crebri Technologies customer support for additional information. Additional Metrics Relevant CWE: CWE-640 Weak Password Recovery Mechanism for Forgotten Password CVSS Version Base Score Base Severity Vector String 3.1 9.8 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H 4.0 9.3 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Abdullah Alannaz reported this vulnerability to CISA. Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet. Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies. CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets. Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies. Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-17 Date Revision Summary 2026-12-17 1 Initial Publication Legal Notice and Terms of Use"
@@ -565,7 +658,7 @@
       "id": "live-security-tenda-technology-co-hg15",
       "title": "Tenda Technology Co. HG15",
       "category": "security",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "CISA Cybersecurity",
       "tldr": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root...",
@@ -574,10 +667,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
-        "#Governance",
         "#DefenseAI",
-        "#AISecurity"
+        "#Governance",
+        "#AISecurity",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
       "details": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT &lt;=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410) CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 Vulnerabilities Use of Hard-coded Credentials, Hidden Functionality Background Critical Infrastructure Sectors: Communications, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities Expand All + CVE-2026-134905 The affected product ships with hard-coded default credentials for the administrative interface, including the super-user credential and the administrator credential. An attacker who knows or guesses these credentials can authenticate to the web management interface, or use the default super-user credential with an exposed Telnet service, to gain full administrative or root access to the device. Read More 1 Affected Product Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT &lt;=4.0.0-260302 Product Status: known_affected Remediations None availableTenda did not respond to CISA's request for coordination. Users are encouraged to reach out to Tenda for support. Support contact information can be found at https://www.tendacn.com/support/office. Additional Metrics Relevant CWE: CWE-798 Use of Hard-coded Credentials CVSS Version Base Score Base Severity Vector String 3.1 9.8 CRITICAL CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H 4.0 9.3 CRITICAL CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details CVE-2026-146410 The affected product contains an undocumented pre-authentication backdoor that allows an unauthenticated attacker on the local network to modify firewall rules and expose a root-owned telnet service. The telnet service still requires valid credentials for login. On devices retaining the factory-default super-user credential, it can be used to complete login and obtain a root shell. Read More 1 Affected Product Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT &lt;=4.0.0-260302 Product Status: known_affected Remediations None availableTenda did not respond to CISA's request for coordination. Users are encouraged to reach out to Tenda for support. Support contact information can be found at https://www.tendacn.com/support/office. Additional Metrics Relevant CWE: CWE-912 Hidden Functionality CVSS Version Base Score Base Severity Vector String 3.1 7.1 HIGH CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N 4.0 7.1 HIGH CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N View CVE Details Acknowledgments Jithin Nambiar J reported these vulnerabilities to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet. Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies. CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets. Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies. Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-17 Date Revision Summary 2026-12-17 1 Initial Publication Legal Notice and Terms of Use"
@@ -586,7 +679,7 @@
       "id": "live-fellowships-podcast-programming-nanoparticles-to-bui",
       "title": "Podcast: Programming nanoparticles to build new materials",
       "category": "fellowships",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "NSF News",
       "tldr": "U.S. National Science Foundation-supported researcher Rob Macfarlane discusses how his lab is advancing nanoparticles for next-generation materials...",
@@ -604,7 +697,7 @@
       "id": "live-fellowships-nsf-and-doe-mark-inauguration-of-vera-c-",
       "title": "NSF and DOE mark inauguration of Vera C. Rubin Observatory in Chile",
       "category": "fellowships",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "NSF News",
       "tldr": "The U.S. Department of Energy (DOE) and the U.S. National Science Foundation (NSF) today announced the official inauguration of the NSF\u2013DOE Vera C. Rubin Observatory at its mountai...",
@@ -622,7 +715,7 @@
       "id": "live-fellowships-nsf-awards-funding-to-expand-student-and",
       "title": "NSF awards funding to expand student and educator participation in Presidential SI Challenge",
       "category": "fellowships",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "NSF News",
       "tldr": "The U.S. National Science Foundation today announced more than $2.4 million in supplemental funding to 27 existing NSF awardees to support participation in the nationwide President...",
@@ -640,7 +733,7 @@
       "id": "live-fellowships-podcast-3d-printing-is-about-to-go-beyon",
       "title": "Podcast: 3D printing is about to go beyond plastic",
       "category": "fellowships",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "NSF News",
       "tldr": "NSF-supported researcher Ryan Truby discusses a new additive manufacturing technique and how it is converging with materials design in applications including soft robotics...",
@@ -658,7 +751,7 @@
       "id": "live-fellowships-nsf-launches-quantum-x-grand-research-ch",
       "title": "NSF launches Quantum+X Grand Research Challenge, a $33M national competition to put quantum computin",
       "category": "fellowships",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "NSF News",
       "tldr": "The U.S. National Science Foundation today launched the Quantum+X Grand Research Challenge, a three-year, $33 million national prize competition designed to close the large gap bet...",
@@ -673,10 +766,28 @@
       "details": "The U.S. National Science Foundation today launched the Quantum+X Grand Research Challenge, a three-year, $33 million national prize competition designed to close the large gap between rapidly..."
     },
     {
+      "id": "live-military-inside-a-deceptive-global-ai-powered-rus",
+      "title": "Inside a deceptive, global, AI-powered Russian recruiting campaign",
+      "category": "military",
+      "date": "2026-12-18",
+      "impact": "MODERATE",
+      "company": "Defense One AI",
+      "tldr": "A joint investigation by three U.S. AI giants tracked a team that used more than 60 online services and evaded social-media blocks.",
+      "specs": {
+        "source": "Defense One AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#AITrend"
+      ],
+      "sourceUrl": "https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/",
+      "details": "A joint investigation by three U.S. AI giants tracked a team that used more than 60 online services and evaded social-media blocks."
+    },
+    {
       "id": "live-military-defense-firms-can-use-chinese-ai-for-now",
       "title": "Defense firms can use Chinese AI for now, but new rules may loom ahead",
       "category": "military",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "Defense One AI",
       "tldr": "Congress and the White House eye restrictions and disclosure requirements.",
@@ -694,7 +805,7 @@
       "id": "live-military-judge-trump-admin-cannot-tie-security-gr",
       "title": "Judge: Trump admin cannot tie security grants to election-rule changes",
       "category": "military",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "Defense One AI",
       "tldr": "The administration's threats to withhold funds for counterterrorism and emergency management were \"unprecedented,\" the judge said.",
@@ -704,8 +815,8 @@
       },
       "tags": [
         "#Fellowship",
-        "#UnitedNations",
-        "#AISecurity"
+        "#AISecurity",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://www.defenseone.com/policy/2026/12/judge-trump-security-grants-election-changes/417871/",
       "details": "The administration's threats to withhold funds for counterterrorism and emergency management were \"unprecedented,\" the judge said."
@@ -714,7 +825,7 @@
       "id": "live-military-defense-business-brief-1-1-with-the-army",
       "title": "Defense Business Brief: 1:1 with the Army\u2019s chief weapons buyer",
       "category": "military",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "Defense One AI",
       "tldr": "",
@@ -732,7 +843,7 @@
       "id": "live-military-army-s-new-munitions-tracker-uses-ai-to-",
       "title": "Army\u2019s new munitions tracker uses AI to forecast usage, solve problems",
       "category": "military",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "Defense One AI",
       "tldr": "The Total Army Combat and Training Munitions Information System took just four months to go from contract award to fully operational.",
@@ -741,35 +852,35 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
-        "#Governance"
+        "#Governance",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://www.defenseone.com/technology/2026/12/armys-new-munitions-tracker-uses-ai-forecast-usage-solve-problems/417852/",
       "details": "The Total Army Combat and Training Munitions Information System took just four months to go from contract award to fully operational."
     },
     {
-      "id": "live-military-the-estimated-cost-of-the-sentinel-icbm-",
-      "title": "The estimated cost of the Sentinel ICBM program has doubled",
-      "category": "military",
-      "date": "2026-12-17",
+      "id": "live-governance-nist-initiates-effort-to-help-distinguis",
+      "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+      "category": "governance",
+      "date": "2026-12-18",
       "impact": "MODERATE",
-      "company": "Defense One AI",
-      "tldr": "\u201cWe made some assumptions,\u201d the program chief said. \u201cMany of those assumptions did not ring true.\u201d",
+      "company": "NIST News",
+      "tldr": "NIST is asking forensic examiners to share their methods for spotting deepfaked images, videos and audio.",
       "specs": {
-        "source": "Defense One AI",
+        "source": "NIST News",
         "type": "Live RSS Feed"
       },
       "tags": [
         "#AITrend"
       ],
-      "sourceUrl": "https://www.defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851/",
-      "details": "\u201cWe made some assumptions,\u201d the program chief said. \u201cMany of those assumptions did not ring true.\u201d"
+      "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+      "details": "NIST is asking forensic examiners to share their methods for spotting deepfaked images, videos and audio."
     },
     {
       "id": "live-governance-nist-drafts-updated-super-intelligence-r",
       "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
       "category": "governance",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "NIST News",
       "tldr": "NIST has released a draft of its SI Risk Management Framework 2.0, the successor to the AI Risk Management Framework 1.0.",
@@ -787,7 +898,7 @@
       "id": "live-governance-nist-finalizes-update-to-privacy-framewo",
       "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
       "category": "governance",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "NIST News",
       "tldr": "The finalized update to the NIST Privacy Framework will support organizations\u2019 use of the framework alongside NIST\u2019s Cybersecurity Framework.",
@@ -805,7 +916,7 @@
       "id": "live-governance-nist-s-nanoscale-simulations-could-help-",
       "title": "NIST\u2019s Nanoscale Simulations Could Help Manufacturers Develop Stronger Materials for Aerospace, Body",
       "category": "governance",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "NIST News",
       "tldr": "NIST and U.S. Army researchers have created accurate nanometer-scale simulations of these materials that match real-world tests, making their results potentially applicable to a wi...",
@@ -823,7 +934,7 @@
       "id": "live-governance-nist-project-aims-to-accelerate-mobile-d",
       "title": "NIST Project Aims to Accelerate Mobile Driver\u2019s License Adoption",
       "category": "governance",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "NIST News",
       "tldr": "Mobile driver\u2019s licenses could help U.S. citizens do business more securely, but there are few ways to use them \u2014 an issue the project is designed to help address.",
@@ -838,28 +949,10 @@
       "details": "Mobile driver\u2019s licenses could help U.S. citizens do business more securely, but there are few ways to use them \u2014 an issue the project is designed to help address."
     },
     {
-      "id": "live-governance-quantum-physics-can-verify-a-person-s-lo",
-      "title": "Quantum Physics Can Verify a Person\u2019s Location, NIST Researchers Show",
-      "category": "governance",
-      "date": "2026-12-17",
-      "impact": "MODERATE",
-      "company": "NIST News",
-      "tldr": "The technique offers the potential to protect infrastructure, safeguard financial institutions and prevent phishing.",
-      "specs": {
-        "source": "NIST News",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#AITrend"
-      ],
-      "sourceUrl": "https://www.nist.gov/news-events/news/2026/11/quantum-physics-can-verify-persons-location-nist-researchers-show",
-      "details": "The technique offers the potential to protect infrastructure, safeguard financial institutions and prevent phishing."
-    },
-    {
       "id": "live-governance-aliexpress-outlines-corrective-measures-",
       "title": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act",
       "category": "governance",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "EU Digital Strategy",
       "tldr": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act Anonymous (not verified) Wed, 12/16/2026 - 13:00 The European Commission has accepted AliE...",
@@ -868,9 +961,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
         "#Governance",
-        "#EUAIAct"
+        "#EUAIAct",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
       "details": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act Anonymous (not verified) Wed, 12/16/2026 - 13:00 The European Commission has accepted AliExpress\u2019 action plan to remedy its infringements of the Digital Services Act (DSA). The action plan, submitted by AliExpress in October, focuses on remedying its infringements related to its risk assessment and mitigation obligations under the DSA concerning the dissemination of illegal products on its marketplace. Every EU citizen should be able to shop online safely and with confidence. The approved measures mark an important step towards strengthening consumer protection online. To adequately identify, analyse and assess the risks stemming from its service, AliExpress has committed to implementing the following solutions: Monitor and assess specific indicators to evaluate the human resources needed for the content moderation systems. Adopt specific quantitative indicators to assess the risk of dissemination of illegal products, with a focus on the risk scale, impact, survival time and the exposure of identical and similar illegal products on the platform. Assess how its recommender and advertising systems may influence and amplify the dissemination of illegal products on its marketplace, based on relevant and reliable metrics. In order to put in place reasonable, proportionate and effective mitigation measures tailored to the specific systemic risk identified, AliExpress has committed to implementing the following four solutions: Allocate and maintain adequate human moderation resources to ensure an effective detection system of illegal products. Properly enforce the penalty policy to prevent traders from repeatedly uploading illegal products on the platform, building on specific indicators. Allocate sufficient resources to properly enforce the category control and check that products contain the adequate certificate requirements.&nbsp; Allocate sufficient resources to properly enforce the brand authorisation system and implement adequate brand verification controls for branded products and products associated by sellers to unspecified brands. The Board for Digital Services was consulted on the action plan and provided its opinion on 19 November. It considered the proposed changes partially adequate to remedy the infringements, with room for improvement during the implementation phase.&nbsp; The Commission has taken the Board\u2019s opinion into consideration and has clarified key requirements that AliExpress must consider in the implementation of the action plan. Next steps AliExpress has now until 4 September 2027 to implement its action plan.&nbsp; These measures will be subjected to an external and independent audit, which AliExpress has committed to perform. AliExpress will submit the audit report to the Commission within six months after implementing the measures set out in its action plan. AliExpress will follow up with the Commission within one month to report on the implementation of the audit\u2019s recommendations.The Commission will closely supervise AliExpress' implementation of the action plan, paying particular attention to the issues which the Board considered in need of additional information. Background The Commission issued preliminary findings against AliExpress in June 2025, indicating a suspicion that AliExpress was in breach of Article 34 and 35 of the Digital Services Act (DSA) with regards to the assessment and mitigation of the systemic risk of illegal products being disseminated on its marketplace. In July 2026, these findings were confirmed in a non-compliance decision and the Commission issued a \u20ac550 million fine to AliExpress for failing to meet its risk assessment and mitigation obligations. Find further information about: Supervision of the designated very large online platforms and search engines under DSA Digital Services Act - main aspects of the regulation User rights under the Digital Services Act - an overview Related topics Online platforms and e-commerce DSA - Digital Services Act"
@@ -879,7 +972,7 @@
       "id": "live-governance-guidelines-on-trusted-flaggers-under-the",
       "title": "Guidelines on trusted flaggers under the Digital Services Act",
       "category": "governance",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "EU Digital Strategy",
       "tldr": "Guidelines on trusted flaggers under the Digital Services Act Anonymous (not verified) Wed, 12/16/2026 - 11:25 The guidelines on trusted flaggers under the Digital Services Act (DS...",
@@ -888,9 +981,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
         "#Governance",
-        "#EUAIAct"
+        "#EUAIAct",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
       "details": "Guidelines on trusted flaggers under the Digital Services Act Anonymous (not verified) Wed, 12/16/2026 - 11:25 The guidelines on trusted flaggers under the Digital Services Act (DSA) support the effective functioning of the mechanism and reinforce its safeguards. The Guidelines and their two annexes are available at the bottom of the page in all EU official languages. Trusted flaggers are independent entities with expertise in identifying and notifying specific types of illegal content, such as child sexual abuse material, intellectual property rights infringements and online fraud. The Commission has developed guidelines to further clarify the application of this mechanism under Article 22 of the DSA, reinforce its safeguards and support all stakeholders involved, including existing and prospective trusted flaggers, online platforms, Digital Services Coordinators (DSCs) and civil society. The guidelines address key elements of the trusted flagger mechanism under Article 22 of the DSA, including: The process of awarding trusted flagger status, which falls within the competence of DSCs, for example in the case of entities established across Member States or the type of supporting documents to be provided. Eligibility conditions for trusted flaggers, including the need to demonstrate for proven expertise in detecting and identifying specific types of illegal content, independence from online platforms, impartiality and freedom from political or other influence that could undermine their objectivity. Mechanisms to safeguard the integrity of the system, including procedures for suspending and revoking trusted flagger status where the relevant conditions are no longer met. It provides guidance to DSCs on how to maintain oversight on trusted flaggers activities. Technical and practical aspects of submitting and processing notices which flag illegal content to facilitate effective cooperation between trusted flaggers and providers of online platforms. It addresses, in particular, the interplay between notices submitted by trusted flaggers and those submitted by users. Annual transparency reporting requirements to strengthen public transparency and scrutiny of the activities of trusted flaggers. This should facilitate reporting by trusted flaggers by clarifying what information trusted flaggers should report and enable stronger consistency within the ecosystem.Transparency reporting is particularly important in helping the general public better understand the work of trusted flaggers and the broader challenges posed by illegal content online. The guidelines take due account of the feedback received during the targeted consultation on the draft guidelines, which received contributions from stakeholders with relevant experience and expertise, including online platform providers, trusted flaggers, researchers and civil society organisations. The guidelines were adopted following consultation with the European Board for Digital Services. Explore more: Questions &amp; answers about the Trusted Flaggers Who are the Trusted Flaggers under the Digital Services Act? (factsheet) Background Under the DSA, providers of online platforms must give priority to notices submitted by trusted flaggers, as these notices are expected to be more accurate and easier to process (while they must also process notices coming to them from all users of their services). Online platforms remain responsible for assessing whether the notified content is illegal and whether any content moderation action is necessary. Voluntary cooperation mechanisms between online platforms and organisations with expertise in specific areas of illegal content predate the DSA and have a demonstrated track record of success, for example in combating the dissemination of child sexual abuse material and supporting copyright enforcement. Article 22 of the DSA codified and harmonised these mechanisms across the EU and introduced safeguards to ensure that trusted flaggers operate independently, objectively and transparently. It also introduced new rules to enhance public scrutiny of their activities and ensure full respect for fundamental rights, including freedom of expression. Since the implementation of the DSA in 2024, almost 100 entities have been awarded trusted flagger status across a diverse range of areas of expertise. During this period, trusted flaggers, online platforms, DSCs and the Commission have gained valuable practical experience on the functioning of the mechanism. Downloads 1. Guidelines_BG Download&nbsp; 1. Guidelines_CS Download&nbsp; 1. Guidelines_DA Download&nbsp; 1. Guidelines_DE Download&nbsp; 1. Guidelines_EL Download&nbsp; 1. Guidelines_EN Download&nbsp; 1. Guidelines_ES Download&nbsp; 1. Guidelines_FI Download&nbsp; 1. Guidelines_FR Download&nbsp; 1. Guidelines_GA Download&nbsp; 1. Guidelines_HU Download&nbsp; 1. Guidelines_IT Download&nbsp; 1. Guidelines_LT Download&nbsp; 1. Guidelines_LV Download&nbsp; 1. Guidelines_MT Download&nbsp; 1. Guidelines_NL Download&nbsp; 1. Guidelines_PL Download&nbsp; 1. Guidelines_RO Download&nbsp; 1. Guidelines_SK Download&nbsp; 1. Guidelines_SL Download&nbsp; 1. Guidelines_SV Download&nbsp; 2. Annex I_BG Download&nbsp; 2. Annex I_CS Download&nbsp; 2. Annex I_DA Download&nbsp; 2. Annex I_DE Download&nbsp; 2. Annex I_EL Download&nbsp; 2. Annex I_EN Download&nbsp; 2. Annex I_ES Download&nbsp; 2. Annex I_ET Download&nbsp; 2. Annex I_FI Download&nbsp; 2. Annex I_FR Download&nbsp; 2. Annex I_GA Download&nbsp; 2. Annex I_HR Download&nbsp; 2. Annex I_HU Download&nbsp; 2. Annex I_IT Download&nbsp; 2. Annex I_LT Download&nbsp; 2. Annex I_LV Download&nbsp; 2. Annex I_MT Download&nbsp; 2. Annex I_NL Download&nbsp; 2. Annex I_PL Download&nbsp; 2. Annex I_PT Download&nbsp; 2. Annex I_RO Download&nbsp; 2. Annex I_SK Download&nbsp; 2. Annex I_SL Download&nbsp; 2. Annex I_SV Download&nbsp; 3. Annex II_BG Download&nbsp; 3. Annex II_CS Download&nbsp; 3. Annex II_DA Download&nbsp; 3. Annex II_DE Download&nbsp; 3. Annex II_EL Download&nbsp; 3. Annex II_EN Download&nbsp; 3. Annex II_ES Download&nbsp; 3. Annex II_ET Download&nbsp; 3. Annex II_FI Download&nbsp; 3. Annex II_FR Download&nbsp; 3. Annex II_GA Download&nbsp; 3. Annex II_HR Download&nbsp; 3. Annex II_HU Download&nbsp; 3. Annex II_IT Download&nbsp; 3. Annex II_LT Download&nbsp; 3. Annex II_LV Download&nbsp; 3. Annex II_MT Download&nbsp; 3. Annex II_NL Download&nbsp; 3. Annex II_PL Download&nbsp; 3. Annex II_PT Download&nbsp; 3. Annex II_RO Download&nbsp; 3. Annex II_SK Download&nbsp; 3. Annex II_SL Download&nbsp; 3. Annex II_SV Download&nbsp; Guidelines_ET Download&nbsp; Guidelines_HR Download&nbsp; Guidelines_PT Download&nbsp; Related topics Online platforms and e-commerce DSA - Digital Services Act"
@@ -899,7 +992,7 @@
       "id": "live-governance-commission-designates-amazon-s-and-micro",
       "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
       "category": "governance",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "EU Digital Strategy",
       "tldr": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first g...",
@@ -908,10 +1001,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
+        "#Microsoft",
         "#Governance",
         "#EUAIAct",
-        "#Microsoft"
+        "#UnitedNations"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
       "details": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure). The companies now have six months to ensure full compliance of their cloud services with the applicable DMA obligations. The investigation Today's decisions follow two separate investigations launched on 18 November 2025. During these investigations, the Commission had intense exchanges with the companies concerned as well as the cloud industry at large: cloud customers, alternative cloud providers, independent software vendors and other market players. Following these exchanges, on 25 June 2026, the Commission informed Amazon and Microsoft of its preliminary view that they meet the requirements to be designated as gatekeepers, in relation to their cloud computing services. Today's decisions confirm such findings, in particular that: The two companies are the largest cloud providers in the EU. AWS and Azure are important gateways for countless businesses that need to deploy, operate, and scale digital services for consumers, across a wide range of industries such as travel, healthcare, finance and retail. They have held a durable leading market position for nearly two decades. The size of AWS's and Azure's operations, together with the breadth of their cloud offerings create a strong dependence on the two ecosystems, where proprietary technical features in particular make it difficult for businesses to switch to alternative providers. These structural characteristics are reinforced by large\u2011scale investments in artificial intelligence (AI) services, that are becoming increasingly relevant for businesses to deliver their services. Next steps for AWS and Azure Amazon and Microsoft have six months to ensure that AWS and Azure are compliant with the relevant obligations under the DMA, offering more choice and innovation opportunities to users of gatekeepers' services. The Commission will continue the ongoing dialogue with the companies to ensure the effective implementation and compliance with these obligations. Read the full press release Related topics Online platforms and e-commerce DMA - Digital Markets Act Related content Press release18 November 2025Commission launches market investigations on cloud computing services under the Digital Markets ActThe European Commission opened three market investigations on cloud computing services under the Digital Markets Act (DMA). Press release25 June 2026Commission reaches preliminary position that Amazon's and Microsoft's market leading cloud services should be designated under the DMAThe Commission has informed Amazon and Microsoft of its preliminary view that they should be designated as gatekeepers under the Digital Markets Act (DMA), for their cloud computing services, Amazon Web Services (AWS) and Microsoft Azure (Azure) respectively."
@@ -920,7 +1013,7 @@
       "id": "live-governance-call-for-evidence-on-the-digital-service",
       "title": "Call for evidence on the Digital Services Act evaluation",
       "category": "governance",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "HIGH",
       "company": "EU Digital Strategy",
       "tldr": "Call for evidence on the Digital Services Act evaluation Anonymous (not verified) Fri, 12/04/2026 - 09:13 &nbsp; Opening: 04 December 2026 &nbsp; Closing: 22 January 2027 The Commi...",
@@ -929,9 +1022,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
         "#Governance",
-        "#EUAIAct"
+        "#EUAIAct",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
       "details": "Call for evidence on the Digital Services Act evaluation Anonymous (not verified) Fri, 12/04/2026 - 09:13 &nbsp; Opening: 04 December 2026 &nbsp; Closing: 22 January 2027 The Commission is seeking input for the evaluation of the Digital Services Act (DSA). This will help assess the extent to which the DSA has met its objectives and remains fit for purpose in ensuring a safe, predictable and trustworthy online environment in a rapidly evolving digital world. Contribute to the consultation The evaluation will examine the effectiveness, efficiency, relevance and coherence of the DSA and will measure its added value for the EU. It will assess the scope of services covered by the DSA, its interplay with other legislation and its impact on the internal market and the application of specific provisions. This includes impacts on notice-and-action mechanisms, internal complaint-handling systems, out-of-court dispute settlement, codes of conduct and the requirement to appoint an EU legal representative. It will also assess the effectiveness of supervision and enforcement, the scope of obligations on small and micro enterprises and the DSA\u2019s impact on freedom of expression and information. The Commission will also examine how the DSA has affected the economic growth and development of Small and Medium sized Enterprises (SMEs) in the EU, as well as the functioning of the European Board for Digital Services. The assessment will cover the period since the DSA became applicable. Why a consultation? The Commission is consulting to gather a broad range of perspectives and first-hand input from stakeholders, experts and the wider public on the overall performance of the DSA. The feedback will support the evaluation of the Regulation\u2019s effectiveness and ensure that it remains fit for purpose in addressing emerging challenges in the digital world. Who can contribute? The Commission seeks contributions from providers of intermediary services and other digital services, businesses and trade associations, users and consumer organisations, civil society organisations, trusted flaggers, out-of-court dispute settlement bodies, national authorities, academics, the technical community and the general public. Next steps The main consultation activities are planned to take place from December 2026 till June 2027. In addition to this call for evidence, the Commission envisages targeted consultations on the obligations imposed by the DSA on small and micro enterprises and on the DSA\u2019s impact on SMEs\u2019 economic growth and development. A wide range of stakeholder groups including civil society, academia, national authorities, users and providers of intermediary services, the European Board for Digital Services and the Digital Services Expert Group will also be consulted. By November 2027, the Commission will evaluate the DSA and its impact on SMEs as well as assess the functioning of the Board for Digital Services and the application of Article 43 of the DSA on the supervisory fee and report to the European Parliament, the Council and the European Economic and Social Committee. Background The DSA is a key element of the EU\u2019s digital policy framework. It establishes a horizontal framework to help ensure a safe, predictable and trusted online environment in which fundamental rights are protected. The DSA entered into force in 2022. Some provisions started applying earlier to very large online platforms and very large online search engines, and since February 2024 the DSA has applied more generally to all other providers of intermediary services offering services to recipients located in the European Union. Under Article 91 of the DSA, the Commission is required to: (i) evaluate the DSA by 17 November 2027; (ii) to assess the potential impact of the DSA on the development and economic growth of SMEs; (iii) evaluate the functioning of the Board for Digital Services and the application of Article 43 of the DSA on the supervisory fee and report to the European Parliament, the Council and the European Economic and Social Committee. For the sake of administrative economy and effectiveness, all three reports under Article 91 will be published together in November 2027. Related topics Online platforms and e-commerce DSA - Digital Services Act"
@@ -940,7 +1033,7 @@
       "id": "live-governance-eu-ban-on-ai-nudification-apps-starts-to",
       "title": "EU ban on AI \u2018nudification' apps starts to apply",
       "category": "governance",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "impact": "MODERATE",
       "company": "EU Digital Strategy",
       "tldr": "EU ban on AI \u2018nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI syst...",
@@ -949,12 +1042,12 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AISecurity",
-        "#UnitedNations",
-        "#Google",
-        "#Governance",
         "#Meta",
-        "#EUAIAct"
+        "#AISecurity",
+        "#Governance",
+        "#EUAIAct",
+        "#Google",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
       "details": "EU ban on AI \u2018nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including \u2018nudification' apps, and child sexual abuse material. Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU. From day one, the European Commission is also acting under the Digital Services Act. It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability and dissemination of \u2018nudification' apps on their services and how they have ensured that effective mitigating measures have been taken to prevent such dissemination. App stores are often the main way users access these apps, while search engines are another route. The Commission has asked whether these services have properly assessed the risks of potentially fuelling gender-based violence, what they are doing to stop users, including minors, from downloading illegal apps, and how they are addressing related risks on their services. Under the AI Act, these bans will be enforced by Member States' national authorities and the AI Office. Individuals and organisations can submit a complaint to the competent authorities or enforce them directly in court. A dedicated complaint tool is available for AI systems that fall within the AI Office's remit. Violations can be sanctioned with fines of up to \u20ac35 million or, for an undertaking, up to 7% of its total worldwide annual turnover. Henna Virkkunen, Executive Vice-President for Tech Sovereignty, Security and Democracy, said: \u201cNon-consensual deepfake nudes are a form of gender-based violence, mainly targeting women and girls. Removing content after the harm is done, or being transparent about it, is not nearly enough. The AI Act bans tools behind this abuse and strengthens the protection of women and children. If providers are not doing enough, the Commission will not hesitate to hold them to account.\u201d To support implementation, the Commission has also published draft guidelines for stakeholder feedback until 8 January 2027. The guidelines explain how the bans apply and complement the existing Commission guidelines on prohibited AI practices. Related topics Child safety online Trust and security Artificial intelligence"
