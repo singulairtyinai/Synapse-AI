@@ -1,7 +1,44 @@
 {
-  "timestamp": "2026-12-22T01:59:08.058863",
-  "fetched_count": 60,
+  "timestamp": "2026-12-22T11:06:04.154103",
+  "fetched_count": 55,
   "nodes": [
+    {
+      "id": "live-overall-ai-in-science-5-existential-questions-an",
+      "title": "AI in science: 5 existential questions, answered",
+      "category": "overall",
+      "date": "2026-12-22",
+      "impact": "MODERATE",
+      "company": "MIT Tech Review AI",
+      "tldr": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an A...",
+      "specs": {
+        "source": "MIT Tech Review AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations",
+        "#Governance"
+      ],
+      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "details": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;"
+    },
+    {
+      "id": "live-overall-mit-technology-review-s-most-popular-sto",
+      "title": "MIT Technology Review\u2019s most popular stories of 2026",
+      "category": "overall",
+      "date": "2026-12-22",
+      "impact": "MODERATE",
+      "company": "MIT Tech Review AI",
+      "tldr": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. W...",
+      "specs": {
+        "source": "MIT Tech Review AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "details": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT\u2019s campus.&#160;&#160;&#160; Before we dive into whatever 2027 may hold,&#8230;"
+    },
     {
       "id": "live-overall-why-biologists-sense-an-ai-reckoning-ahe",
       "title": "Why biologists sense an AI reckoning ahead",
@@ -58,142 +95,6 @@
       "details": "Hello, and welcome to MIT Technology Review\u2019s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual \u201cworst\u201d list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than&#8230;"
     },
     {
-      "id": "live-overall-the-download-changing-hollywood-s-longev",
-      "title": "The Download: Changing Hollywood\u2019s longevity narrative",
-      "category": "overall",
-      "date": "2026-12-22",
-      "impact": "MODERATE",
-      "company": "MIT Tech Review AI",
-      "tldr": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually ...",
-      "specs": {
-        "source": "MIT Tech Review AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#Governance"
-      ],
-      "sourceUrl": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-      "details": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths&#8230;"
-    },
-    {
-      "id": "live-overall-why-people-aren-t-always-on-board-with-l",
-      "title": "Why people aren\u2019t always on board with longevity research",
-      "category": "overall",
-      "date": "2026-12-22",
-      "impact": "MODERATE",
-      "company": "MIT Tech Review AI",
-      "tldr": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She\u2019s losing work because of it. She wants to find a way to slow or potentially rever...",
-      "specs": {
-        "source": "MIT Tech Review AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#AITrend"
-      ],
-      "sourceUrl": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
-      "details": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She\u2019s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you\u2019ll&#8230;"
-    },
-    {
-      "id": "live-overall-consilient-persona-induction-from-observ",
-      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-      "category": "overall",
-      "date": "2026-12-22",
-      "impact": "HIGH",
-      "company": "arXiv CS.AI",
-      "tldr": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual de...",
-      "specs": {
-        "source": "arXiv CS.AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#Reasoning",
-        "#Governance",
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://arxiv.org/abs/2612.29581",
-      "details": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political articles by one journalist may like politics or that journalist; only articles separating topic from journalist tell the two apart. Under an invariance assumption, we derive a finite-sample bound on the prediction error of every explanation that fits the history, depending on the number of distinguishing observations rather than the history's length. This motivates our new method, consilient persona induction, which asks a language model for claims that hold across contrasting contexts. On restaurant choice by synthetic users and newspaper authorship attribution, it improves held-out accuracy over the best baseline by $13.8$ and $11.1$ percentage points. On proprietary streaming-company data, it raises the log probability of the chosen title, relative to the titles shown, by $0.165$ over no persona. Reasoning about when observed behaviour identifies response distributions in new contexts can thus improve the personas from which language models simulate users for synthetic experiments."
-    },
-    {
-      "id": "live-overall-nvidia-labs-open-computer-agent-noca-sec",
-      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-      "category": "overall",
-      "date": "2026-12-22",
-      "impact": "HIGH",
-      "company": "arXiv CS.AI",
-      "tldr": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that n...",
-      "specs": {
-        "source": "arXiv CS.AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#NVIDIA",
-        "#UnitedNations",
-        "#AgenticAI",
-        "#AISecurity",
-        "#Governance"
-      ],
-      "sourceUrl": "https://arxiv.org/abs/2612.29645",
-      "details": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls outside the model keep its effects within the task's scope. We present NVIDIA-Labs Open Computer Agent (NOCA), an open-source research framework for studying secure computer use. NOCA separates proposal from authority: models propose plans, actions, and completion assessments, while a task runtime outside the model decides which proposals take effect, maintains the task state, and determines when the task is complete. NOCA (1) divides authority across agent, host, and target, running the agent in an OpenShell sandbox with provider and tool credentials kept on the host and reaching the target only through authenticated controllers; (2) completes a task only when each requirement cites an eligible recorded observation and no action has an unresolved outcome; and (3) binds each graphical action to the observation it was chosen from, records in-flight actions before dispatch, and reconciles uncertain effects after an interruption instead of replaying them. We also describe how secure computer use can be measured with controls and evaluation outside the authority of the agent under test. NOCA reaches 90.8% mean partial credit on the updated 360-task OSWorld 1.0 suite. On OSWorld 2.1 it ranks first by mean partial score (83.0%) among the leaderboard entries we reviewed, with 44.4% full success on 108 tasks. On MyPCBench and WeaveBench it scores higher than each leaderboard entry that uses the same model with a different harness, and it passes 76.4% of the WebArena-Verified tasks it ran."
-    },
-    {
-      "id": "live-overall-division-free-resultants-all-density-mod",
-      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-      "category": "overall",
-      "date": "2026-12-22",
-      "impact": "HIGH",
-      "company": "arXiv CS.AI",
-      "tldr": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,0...",
-      "specs": {
-        "source": "arXiv CS.AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#Governance",
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://arxiv.org/abs/2612.29654",
-      "details": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant $\\mathrm{Res}_{3,3}$ in 12 generic multiplications (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with an $\\mathbb{F}_2$-optimal 5-product bilinear stage), $\\mathrm{Res}_{3,2}$ in 6, $\\mathrm{Res}_{4,3}$ in 15, the symmetric $4 \\times 4$ determinant in 22, and non-native elliptic-curve zero-knowledge witness tables in 219 columns ($3.73\\times$ down from 817). (2) A depth-3 eight-arm cyclic-arc Voronoi join solving modular subset-sum in certified time $< 2^{0.339998 n} < 2^{0.3400 n}$ and space $< 2^{0.2500 n}$ across all densities $\\rho = n / \\log_2 p \\in (0, \\infty)$. (3) Syzygy structure for Semaev summation polynomials on $E_7 : y^2 = x^3 + 7$, including Kronecker rank $5 \\cdot 3^{m-1}$, an 18-term self-isotropic quartic dropping $f_6(3 \\mid 3)$ to rank $68 < 70$, right-way 3-SAT and modular subset-sum reductions into arbitrary-point zero-sum ideals, and $84.26\\text{ KiB}$ evaluation of degree-$2^{35}$ doubling-orbit polynomials. (4) Torsion-layer Hilbert polynomials through depth 5 ($1024 d - 10260$ at $d_5^\\star = 23$), central trinomial $\\mathrm{SL}_3$ pullback spectra, and Cauchy separation rank $2 \\cdot 4^m + 4k - 3$. (5) Hasse-binomial stencils proving minimum integer moment-annihilating norms $2 \\gcd(M, H^k(2k)!/k!)$ on $H\\mathbb{Z} \\cup (H\\mathbb{Z}+1)$. (6) Extremal endpoints $(W-1)^2$, $W(W-1)$ and step bound $c \\ge 2^k - 1$ ($k \\ge 4$) for monochromatic dyadic Thue-Morse progressions."
-    },
-    {
-      "id": "live-overall-scaling-relationships-and-family-resembl",
-      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regardin",
-      "category": "overall",
-      "date": "2026-12-22",
-      "impact": "HIGH",
-      "company": "arXiv CS.AI",
-      "tldr": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously p...",
-      "specs": {
-        "source": "arXiv CS.AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#EUAIAct",
-        "#UnitedNations",
-        "#Governance"
-      ],
-      "sourceUrl": "https://arxiv.org/abs/2612.29685",
-      "details": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models spanning 20 model families from 0.26B to 402B non-embedding parameters. Many self-related metrics increase with model scale, including stated goal-guarding, verbal eval-awareness, persona consistency, self-prediction, and paired text self-recognition (but the relationship disappears after text quality control). Across these metrics, self-related size scaling is largely inseparable from capability on multiple-choice tests (MMLU-Pro). Model family effects (spec, architecture, training, etc.) explain more variability than scale in some cases, including two-role self-preservation tendencies and stated goal-guarding for changes that are neutral or more-HHH (helpful, honest, and harmless). For example, although a model's stated resistance to changing its goals generally increases with scale (for neutral changes: about 10 percentage points more likely to decline for every 10x of parameters), some families consistently decline goal changes more frequently than others. Model family is especially important (92% of explained variance) for predicting resistance to changes that would make a model more aligned with the assistant persona (more-HHH). Larger, more capable models appear better at adopting the assistant persona, including declining less-HHH changes, while family traits may be more important for driving generic goal-guarding and self-preservation. The family-dominated metrics tend to describe hypothesized instrumental convergent behaviors. Post-training at fixed size can shift family-dominated metrics by amounts equivalent to a several-fold size increase, suggesting the potential to research aspects of self-modeling at relatively small scales."
-    },
-    {
-      "id": "live-overall-generative-recommendation-is-not-languag",
-      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens",
-      "category": "overall",
-      "date": "2026-12-22",
-      "impact": "HIGH",
-      "company": "arXiv CS.AI",
-      "tldr": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest nei...",
-      "specs": {
-        "source": "arXiv CS.AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#Governance",
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://arxiv.org/abs/2612.29693",
-      "details": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must be tokenized into SIDs to predict SID targets, this input discretization is not necessary. Sequential embedding-based retrieval (Seq-EBR, e.g., SASRec, HSTU) can be trained generatively, but it neither discretizes items nor suffers from these issues. We present a core equivalence between GR and Sequential EBR, and based on this insight, we propose Continuous Representations with Isolated Semantic-ID Prediction (CRISP). CRISP aims to decouple item sequence modeling from discrete SID generation to leverage the strengths of both GR and Seq-EBR. To do this, CRISP introduces span-isolated attention, a hierarchical history pointer (HHP), and an SID output head such that inference only sees a compact item embedding sequence, retains ANN-free generative retrieval ability, and benefits from in-context learning like LLMs. Experiments demonstrate that CRISP achieves SOTA performance, on average +33.8% Recall@32 on RecIF-Bench alongside a $>4\\times$ inference speedup and +9.6% HR@10 on Amazon over OneRec."
-    },
-    {
       "id": "live-agentic_ai-up-to-4-5x-faster-lfm3-on-laptops-and-ph",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "category": "agentic_ai",
@@ -224,8 +125,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
-        "#AgenticAI"
+        "#AgenticAI",
+        "#Governance"
       ],
       "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "details": "Live news development fetched from official RSS feed."
@@ -298,8 +199,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
-        "#AgenticAI"
+        "#AgenticAI",
+        "#Governance"
       ],
       "sourceUrl": "https://github.com/vijaydeepsinha/harbor",
       "details": "Article URL: https://github.com/vijaydeepsinha/harbor Comments URL: https://news.ycombinator.com/item?id=50964333 Points: 2 # Comments: 0"
@@ -335,8 +236,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
-        "#AgenticAI"
+        "#AgenticAI",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://openintelligence.foundation/open-source-ai-taxonomy/",
       "details": "Article URL: https://openintelligence.foundation/open-source-ai-taxonomy/ Comments URL: https://news.ycombinator.com/item?id=50917508 Points: 2 # Comments: 0"
@@ -408,8 +309,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#OpenAI",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#OpenAI"
       ],
       "sourceUrl": "https://openai.com/index/gpt-ada-physics",
       "details": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
@@ -433,25 +334,6 @@
       "details": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
     },
     {
-      "id": "live-models-introducing-gpt-6-2-cyber-and-cyber-crit",
-      "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
-      "category": "models",
-      "date": "2026-12-22",
-      "impact": "HIGH",
-      "company": "OpenAI Newsroom",
-      "tldr": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "specs": {
-        "source": "OpenAI Newsroom",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#OpenAI",
-        "#AISecurity"
-      ],
-      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "details": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
-    },
-    {
       "id": "live-models-hebbia-gets-the-right-answer-in-40-fewer",
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "category": "models",
@@ -470,6 +352,25 @@
       "details": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
     },
     {
+      "id": "live-models-introducing-gpt-6-2-cyber-and-cyber-crit",
+      "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+      "category": "models",
+      "date": "2026-12-22",
+      "impact": "HIGH",
+      "company": "OpenAI Newsroom",
+      "tldr": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "specs": {
+        "source": "OpenAI Newsroom",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#AISecurity",
+        "#OpenAI"
+      ],
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "details": "Meet GPT-6.2 Cyber, OpenAI\u2019s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+    },
+    {
       "id": "live-companies-what-should-companies-invest-in-when-ai-",
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "category": "companies",
@@ -482,8 +383,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
-        "#NVIDIA"
+        "#NVIDIA",
+        "#Governance"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
       "details": "Editor\u2019s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production \u2014 from transparent research copilots [\u2026]"
@@ -501,10 +402,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#NVIDIA",
         "#UnitedNations",
+        "#AgenticAI",
         "#Perplexity",
-        "#AgenticAI"
+        "#NVIDIA"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
       "details": "Perplexity is extending agents from the cloud to users\u2019 local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity\u2019s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following [\u2026]"
@@ -522,9 +423,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
+        "#UnitedNations",
         "#NVIDIA",
-        "#UnitedNations"
+        "#Governance"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
       "details": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But [\u2026]"
@@ -543,8 +444,8 @@
       },
       "tags": [
         "#EUAIAct",
-        "#NVIDIA",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#NVIDIA"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "details": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world\u2019s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [\u2026]"
@@ -562,9 +463,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
+        "#UnitedNations",
         "#NVIDIA",
-        "#UnitedNations"
+        "#Governance"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
       "details": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory \u2014 from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches \u2014 he sees one thing. \u201cI see a single unit of computing,\u201d he said Thursday in a spotlight session at GTC Washington, [\u2026]"
@@ -582,8 +483,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AISecurity",
         "#Fellowship",
+        "#AISecurity",
         "#UnitedNations",
         "#Governance"
       ],
@@ -604,8 +505,8 @@
       },
       "tags": [
         "#AISecurity",
-        "#DefenseAI",
         "#UnitedNations",
+        "#DefenseAI",
         "#Governance"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
@@ -625,8 +526,8 @@
       },
       "tags": [
         "#AISecurity",
-        "#DefenseAI",
         "#UnitedNations",
+        "#DefenseAI",
         "#Governance"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
@@ -646,8 +547,8 @@
       },
       "tags": [
         "#AISecurity",
-        "#DefenseAI",
         "#UnitedNations",
+        "#DefenseAI",
         "#Governance"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
@@ -667,8 +568,8 @@
       },
       "tags": [
         "#AISecurity",
-        "#DefenseAI",
         "#UnitedNations",
+        "#DefenseAI",
         "#Governance"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
@@ -765,6 +666,42 @@
       "details": "The U.S. National Science Foundation today launched the Quantum+X Grand Research Challenge, a three-year, $33 million national prize competition designed to close the large gap between rapidly..."
     },
     {
+      "id": "live-military-senate-sends-trump-bill-to-extend-conten",
+      "title": "Senate sends Trump bill to extend contentious foreign surveillance program through June",
+      "category": "military",
+      "date": "2026-12-22",
+      "impact": "MODERATE",
+      "company": "Defense One AI",
+      "tldr": "Sen. Mike Lee let the bill come to a vote after talks with intelligence officials about limits on searches for Americans\u2019 communications. He voted against the extension, which pass...",
+      "specs": {
+        "source": "Defense One AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://www.defenseone.com/policy/2026/12/senate-sends-trump-bill-extend-contentious-foreign-surveillance-program-through-june/417945/",
+      "details": "Sen. Mike Lee let the bill come to a vote after talks with intelligence officials about limits on searches for Americans\u2019 communications. He voted against the extension, which passed without a key requirement sought."
+    },
+    {
+      "id": "live-military-senate-leaves-trump-s-pick-for-national-",
+      "title": "Senate leaves Trump\u2019s pick for national cyber director unconfirmed",
+      "category": "military",
+      "date": "2026-12-22",
+      "impact": "MODERATE",
+      "company": "Defense One AI",
+      "tldr": "Senators adjourned early Sunday without confirming Kirsten Davies to the National Cyber Director role. Confirmation next year may be trickier.",
+      "specs": {
+        "source": "Defense One AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://www.defenseone.com/technology/2026/12/senate-leaves-trumps-pick-national-cyber-director-unconfirmed/417944/",
+      "details": "Senators adjourned early Sunday without confirming Kirsten Davies to the National Cyber Director role. Confirmation next year may be trickier."
+    },
+    {
       "id": "live-military-a-warning-from-tomorrow",
       "title": "A warning from tomorrow",
       "category": "military",
@@ -795,9 +732,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
+        "#UnitedNations",
         "#DefenseAI",
-        "#UnitedNations"
+        "#Governance"
       ],
       "sourceUrl": "https://www.defenseone.com/policy/2026/12/lawmakers-pentagon-arms-makers-limbo/417911/",
       "details": "Defense firms are breaking ground, ramping up to fulfill orders whose funding is uncertain."
@@ -819,42 +756,6 @@
       ],
       "sourceUrl": "https://www.defenseone.com/technology/2026/12/armys-divers-are-putting-underwater-robots-work/417910/",
       "details": "Didn\u2019t know the service had divers? They help its hundreds of ocean-going ships."
-    },
-    {
-      "id": "live-military-inside-a-deceptive-global-ai-powered-rus",
-      "title": "Inside a deceptive, global, AI-powered Russian recruiting campaign",
-      "category": "military",
-      "date": "2026-12-22",
-      "impact": "MODERATE",
-      "company": "Defense One AI",
-      "tldr": "A joint investigation by three U.S. AI giants tracked a team that used more than 60 online services and evaded social-media blocks.",
-      "specs": {
-        "source": "Defense One AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#AITrend"
-      ],
-      "sourceUrl": "https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/",
-      "details": "A joint investigation by three U.S. AI giants tracked a team that used more than 60 online services and evaded social-media blocks."
-    },
-    {
-      "id": "live-military-defense-firms-can-use-chinese-ai-for-now",
-      "title": "Defense firms can use Chinese AI for now, but new rules may loom ahead",
-      "category": "military",
-      "date": "2026-12-22",
-      "impact": "MODERATE",
-      "company": "Defense One AI",
-      "tldr": "Congress and the White House eye restrictions and disclosure requirements.",
-      "specs": {
-        "source": "Defense One AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#DefenseAI"
-      ],
-      "sourceUrl": "https://www.defenseone.com/business/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417870/",
-      "details": "Congress and the White House eye restrictions and disclosure requirements."
     },
     {
       "id": "live-governance-nist-report-assesses-wind-damage-from-hu",
@@ -959,8 +860,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#EUAIAct",
         "#UnitedNations",
+        "#EUAIAct",
         "#Governance"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
@@ -979,8 +880,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#EUAIAct",
         "#UnitedNations",
+        "#EUAIAct",
         "#Governance"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
@@ -999,10 +900,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#EUAIAct",
+        "#Microsoft",
         "#UnitedNations",
-        "#Governance",
-        "#Microsoft"
+        "#EUAIAct",
+        "#Governance"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
       "details": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure). The companies now have six months to ensure full compliance of their cloud services with the applicable DMA obligations. The investigation Today's decisions follow two separate investigations launched on 18 November 2025. During these investigations, the Commission had intense exchanges with the companies concerned as well as the cloud industry at large: cloud customers, alternative cloud providers, independent software vendors and other market players. Following these exchanges, on 25 June 2026, the Commission informed Amazon and Microsoft of its preliminary view that they meet the requirements to be designated as gatekeepers, in relation to their cloud computing services. Today's decisions confirm such findings, in particular that: The two companies are the largest cloud providers in the EU. AWS and Azure are important gateways for countless businesses that need to deploy, operate, and scale digital services for consumers, across a wide range of industries such as travel, healthcare, finance and retail. They have held a durable leading market position for nearly two decades. The size of AWS's and Azure's operations, together with the breadth of their cloud offerings create a strong dependence on the two ecosystems, where proprietary technical features in particular make it difficult for businesses to switch to alternative providers. These structural characteristics are reinforced by large\u2011scale investments in artificial intelligence (AI) services, that are becoming increasingly relevant for businesses to deliver their services. Next steps for AWS and Azure Amazon and Microsoft have six months to ensure that AWS and Azure are compliant with the relevant obligations under the DMA, offering more choice and innovation opportunities to users of gatekeepers' services. The Commission will continue the ongoing dialogue with the companies to ensure the effective implementation and compliance with these obligations. Read the full press release Related topics Online platforms and e-commerce DMA - Digital Markets Act Related content Press release18 November 2025Commission launches market investigations on cloud computing services under the Digital Markets ActThe European Commission opened three market investigations on cloud computing services under the Digital Markets Act (DMA). Press release25 June 2026Commission reaches preliminary position that Amazon's and Microsoft's market leading cloud services should be designated under the DMAThe Commission has informed Amazon and Microsoft of its preliminary view that they should be designated as gatekeepers under the Digital Markets Act (DMA), for their cloud computing services, Amazon Web Services (AWS) and Microsoft Azure (Azure) respectively."
@@ -1020,8 +921,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#EUAIAct",
         "#UnitedNations",
+        "#EUAIAct",
         "#Governance"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
@@ -1040,12 +941,12 @@
         "type": "Live RSS Feed"
       },
       "tags": [
+        "#AISecurity",
+        "#Meta",
         "#EUAIAct",
         "#UnitedNations",
-        "#AISecurity",
-        "#Google",
         "#Governance",
-        "#Meta"
+        "#Google"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
       "details": "EU ban on AI \u2018nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including \u2018nudification' apps, and child sexual abuse material. Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU. From day one, the European Commission is also acting under the Digital Services Act. It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability and dissemination of \u2018nudification' apps on their services and how they have ensured that effective mitigating measures have been taken to prevent such dissemination. App stores are often the main way users access these apps, while search engines are another route. The Commission has asked whether these services have properly assessed the risks of potentially fuelling gender-based violence, what they are doing to stop users, including minors, from downloading illegal apps, and how they are addressing related risks on their services. Under the AI Act, these bans will be enforced by Member States' national authorities and the AI Office. Individuals and organisations can submit a complaint to the competent authorities or enforce them directly in court. A dedicated complaint tool is available for AI systems that fall within the AI Office's remit. Violations can be sanctioned with fines of up to \u20ac35 million or, for an undertaking, up to 7% of its total worldwide annual turnover. Henna Virkkunen, Executive Vice-President for Tech Sovereignty, Security and Democracy, said: \u201cNon-consensual deepfake nudes are a form of gender-based violence, mainly targeting women and girls. Removing content after the harm is done, or being transparent about it, is not nearly enough. The AI Act bans tools behind this abuse and strengthens the protection of women and children. If providers are not doing enough, the Commission will not hesitate to hold them to account.\u201d To support implementation, the Commission has also published draft guidelines for stakeholder feedback until 8 January 2027. The guidelines explain how the bans apply and complement the existing Commission guidelines on prohibited AI practices. Related topics Child safety online Trust and security Artificial intelligence"
