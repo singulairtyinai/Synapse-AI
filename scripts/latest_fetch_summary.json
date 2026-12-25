@@ -1,7 +1,25 @@
 {
-  "timestamp": "2026-12-25T04:59:56.028750",
-  "fetched_count": 45,
+  "timestamp": "2026-12-25T15:31:10.963661",
+  "fetched_count": 55,
   "nodes": [
+    {
+      "id": "live-overall-tiny-trackers-are-unlocking-the-lives-of",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "category": "overall",
+      "date": "2026-12-25",
+      "impact": "MODERATE",
+      "company": "MIT Tech Review AI",
+      "tldr": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in e...",
+      "specs": {
+        "source": "MIT Tech Review AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "details": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;"
+    },
     {
       "id": "live-overall-ai-is-giving-people-an-extreme-case-of-f",
       "title": "AI is giving people an extreme case of future shock",
@@ -15,8 +33,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
-        "#Anthropic"
+        "#Anthropic",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
       "details": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic\u2019s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;"
@@ -77,22 +95,102 @@
       "details": "After his son\u2019s death, Armando Ram\u00edrez received a call from the San Diego County Medical Examiner\u2019s Office. The investigator on the phone walked Ram\u00edrez through the results of the autopsy.&#160; Ram\u00edrez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;"
     },
     {
-      "id": "live-overall-the-download-science-s-existential-ai-cr",
-      "title": "The Download: Science\u2019s existential AI crisis and the right to know",
+      "id": "live-overall-why-are-ai-models-dishonest",
+      "title": "(Why) Are AI Models Dishonest?",
       "category": "overall",
       "date": "2026-12-25",
-      "impact": "MODERATE",
-      "company": "MIT Tech Review AI",
-      "tldr": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existent...",
+      "impact": "HIGH",
+      "company": "arXiv CS.AI",
+      "tldr": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work att...",
       "specs": {
-        "source": "MIT Tech Review AI",
+        "source": "arXiv CS.AI",
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AITrend"
+        "#UnitedNations",
+        "#Governance"
       ],
-      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "details": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so&#8230;"
+      "sourceUrl": "https://arxiv.org/abs/2612.37768",
+      "details": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark. We measure the model's uncertainty, code each pressure prompt into 13 categories of span by communicative function, measure the attention the model's response gives each category, and manipulate the model's reliance on the prompt by biasing its attention during generation. We find that dishonesty is not explained by uncertainty. Prompts with more explicit threats are less likely to produce lies. Lying is associated with higher attention to the support proof of a false proposition, while honest responses attend more to true statements and to the explicit instructions. The more the model attends to the prompt, the more likely it is to lie, and reducing that attention modestly raises honesty. Testing three closed commercial models, we further find that rates of lying differ widely despite similar accuracy. These findings locate the source of model dishonesty in how a model weighs its context against its prior, and imply that preventing it requires accountability from those who shape the model's context, not only from those who train it. They also suggest that persuasion drives much of this behavior rather than coercion. If so, models may not be dishonest in the way humans are: rather than knowingly stating falsehoods, they update their beliefs based on given contexts."
+    },
+    {
+      "id": "live-overall-production-engineering-benchmark-peb-gra",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "category": "overall",
+      "date": "2026-12-25",
+      "impact": "HIGH",
+      "company": "arXiv CS.AI",
+      "tldr": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixe...",
+      "specs": {
+        "source": "arXiv CS.AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations",
+        "#Governance",
+        "#AgenticAI"
+      ],
+      "sourceUrl": "https://arxiv.org/abs/2612.37838",
+      "details": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks focus mostly on incident response, where the agent changes production directly rather than through a release process. We introduce the Production Engineering Benchmark (PEB), 41 tasks drawn from everyday work in data engineering, infrastructure, ML, SRE, and product. Each task gives an agent a running system that keeps operating while the agent works, and an incomplete ticket. The fact that decides whether the obvious change is safe is left out, and the agent must find it in places such as live state, logs, or another team's closed issue. Every change must ship through git and the team's deploy process, and holding back earns credit when shipping is unsafe. The verifier then replays production forward through restarts, scheduled runs, and late data, and grades the resulting state rather than trusting the agent's report. A separate harm score records damage such as outages and data loss, and every grader is tested against control solutions before release. Across 40 models, Gemini 4 Neon fully solves 31% of its runs, followed by GPT-6.3 Astra (22%) and Fable 5.2 (16%). Of the runs agents resolved as done, 76% scored below 0.5 once production moved on. Only Gemini 4 Neon reported done with correct work and no serious harm on more than half of its runs. We release 10 tasks publicly and hold out the rest."
+    },
+    {
+      "id": "live-overall-the-narrative-supply-chain-scoping-behav",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, an",
+      "category": "overall",
+      "date": "2026-12-25",
+      "impact": "HIGH",
+      "company": "arXiv CS.AI",
+      "tldr": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the sy...",
+      "specs": {
+        "source": "arXiv CS.AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations",
+        "#Governance"
+      ],
+      "sourceUrl": "https://arxiv.org/abs/2612.37840",
+      "details": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each organization. We define the Narrative Supply Chain (NSC), a claim-centered dependency graph over the artifacts that specify, exemplify, reward, or contextualize model behavior, and the NSC Assurance Manifest, a domain profile over existing assurance formats that binds behavioral evidence to a versioned system build, a target operating domain, the behavior-shaping lineage a claim depends on, and a transfer justification after a material change. Published findings on framing, reward hacking, poisoning, distillation, and context-specific mitigations, arranged in thirteen evidence groups, show that unqualified evidence transfer is unsound for several transformation classes; they do not establish how often handoffs in practice fail in this way. The profile separates evidence applicability, support effect, and overall claim judgment and is implemented as a JSON schema with a reference validator and conformance vectors. We evaluate it analytically on three reconstructed handoffs against equally informed baseline records and on a synthetic revocation scenario, state the comparisons under which it would be refuted, and release the artifact."
+    },
+    {
+      "id": "live-overall-mathstack-de-a-natural-language-and-symb",
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "category": "overall",
+      "date": "2026-12-25",
+      "impact": "HIGH",
+      "company": "arXiv CS.AI",
+      "tldr": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: ran...",
+      "specs": {
+        "source": "arXiv CS.AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations",
+        "#Reasoning",
+        "#Governance"
+      ],
+      "sourceUrl": "https://arxiv.org/abs/2612.37875",
+      "details": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions covering university mathematics and numerics courses. Its 1,604 STACK questions, written for computer-aided assessment, retain their executable templates; 1,603 have typed answer fields, teacher answers, and Potential Response Trees, so responses can be graded by replaying the authored contract. Of these 1,603, 45.9% structurally encode logic beyond one all-or-nothing algebraic-equivalence test per answer field, and 152 explicitly encode partial-credit scores. It adds a 271-concept vocabulary, supervised baselines, and 252 generated worked solutions that passed release criteria. Corpus-scale model-generated labels reach 65.8% design-weighted micro-F1 on the 140-question probability sample of a blind 200-question expert reference annotated by the vocabulary author. Across four instances of 60 randomized questions, five model profiles attain STACK full-credit rates of 77.5-95.0%; under the prespecified output format, two similarly scoring profiles differ in their mixtures of gradable non-full-credit responses and invalid outputs."
+    },
+    {
+      "id": "live-overall-rethinking-abstraction-in-ai",
+      "title": "Rethinking Abstraction in AI",
+      "category": "overall",
+      "date": "2026-12-25",
+      "impact": "HIGH",
+      "company": "arXiv CS.AI",
+      "tldr": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings beco...",
+      "specs": {
+        "source": "arXiv CS.AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations",
+        "#Governance",
+        "#AgenticAI"
+      ],
+      "sourceUrl": "https://arxiv.org/abs/2612.37879",
+      "details": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entails. Specifically, four aspects that current AI leaves implicit should become explicit objects of modeling and evaluation: the levels at which abstraction operates, the purpose that selects among them, the ambiguity that keeps alternative interpretations open, and the interaction through which abstractions are revised. We view abstraction as a process of representational reorganization in which levels are constructed and invoked in context. Its purposes range from generalization and problem solving to explanation, communication, and creative exploration, and each goal shapes what an abstraction must preserve. Ambiguity plays a productive role, signaling where an abstraction can be further reified or contextualized. Finally, abstraction is abductive: it proposes, tests, and revises hypotheses about what matters, and interaction with others supplies the surprises and challenges that drive this revision. These observations point to a vision for AI that abstracts, requiring taxonomies of abstraction levels, new evaluation approaches, and methods that abstract productively in human-AI collaboration."
     },
     {
       "id": "live-agentic_ai-up-to-4-5x-faster-lfm3-on-laptops-and-ph",
@@ -144,8 +242,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AgenticAI",
-        "#Reasoning"
+        "#Reasoning",
+        "#AgenticAI"
       ],
       "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
       "details": "Live news development fetched from official RSS feed."
@@ -217,8 +315,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
         "#OpenAI",
+        "#UnitedNations",
         "#AgenticAI"
       ],
       "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
@@ -256,8 +354,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
-        "#OpenAI"
+        "#OpenAI",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
       "details": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
@@ -293,8 +391,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
-        "#NVIDIA"
+        "#NVIDIA",
+        "#Governance"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
       "details": "Editor\u2019s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production \u2014 from transparent research copilots [\u2026]"
@@ -312,9 +410,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
         "#NVIDIA",
         "#AgenticAI",
+        "#UnitedNations",
         "#Perplexity"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
@@ -333,8 +431,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
         "#NVIDIA",
+        "#UnitedNations",
         "#Governance"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
@@ -353,9 +451,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
         "#NVIDIA",
-        "#EUAIAct"
+        "#EUAIAct",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "details": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world\u2019s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [\u2026]"
@@ -373,8 +471,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
         "#NVIDIA",
+        "#UnitedNations",
         "#Governance"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
@@ -393,11 +491,11 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Fellowship",
         "#UnitedNations",
         "#Governance",
-        "#AISecurity",
-        "#EUAIAct"
+        "#EUAIAct",
+        "#Fellowship",
+        "#AISecurity"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "details": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.&nbsp; CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability&nbsp; CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability&nbsp; CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability&nbsp; CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.&nbsp; Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.&nbsp; While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria.&nbsp; Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.&nbsp;"
@@ -415,10 +513,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
         "#UnitedNations",
-        "#AISecurity",
-        "#Fellowship"
+        "#Fellowship",
+        "#Governance",
+        "#AISecurity"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "details": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance."
@@ -436,10 +534,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
         "#UnitedNations",
-        "#AISecurity",
-        "#Fellowship"
+        "#Fellowship",
+        "#Governance",
+        "#AISecurity"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
       "details": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-152070 Acronis Backup Improper Authorization Vulnerability CVE-2026-152079 Acronis Backup OS Command Injection Vulnerability CVE-2026-155111 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-155112 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-155117 Mitel MiCollab Improper Input Validation Privilege Escalation Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.&nbsp;"
@@ -457,10 +555,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
+        "#DefenseAI",
         "#UnitedNations",
-        "#AISecurity",
-        "#DefenseAI"
+        "#Governance",
+        "#AISecurity"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
       "details": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway &gt;=8.3.0|&lt;=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-146833 Ignition does not correctly enforce the Legacy Database Access client permission on certain database operations. An authenticated Vision client user who lacks this permission could perform unauthorized database operations, including writes, on database connections available to the project. Read More 1 Affected Product Inductive Automation Ignition Gateway &gt;=8.3.0|&lt;=8.3.10 Product Status: known_affected, known_not_affected Remediations Vendor fixInductive Automation has fixed this vulnerability in Ignition 8.3.11 and recommends that users upgrade to 8.3.11 or later. For more information, see the Inductive Automation Trust Center. https://security.inductiveautomation.com/ Additional Metrics Relevant CWE: CWE-863 Incorrect Authorization CVSS Version Base Score Base Severity Vector String 3.1 6.5 MEDIUM CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N 4.0 7.1 HIGH CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N View CVE Details Acknowledgments Ta\u011fma\u00e7 reported this vulnerability to CISA. Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet. Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies. CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets. Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies. Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting this vulnerability has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-17 Date Revision Summary 2026-12-17 1 Initial Publication Legal Notice and Terms of Use"
@@ -478,10 +576,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
+        "#DefenseAI",
         "#UnitedNations",
-        "#AISecurity",
-        "#DefenseAI"
+        "#Governance",
+        "#AISecurity"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
       "details": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware &lt;2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1 Vulnerability Improper Link Resolution Before File Access ('Link Following') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-147700 The dsrcts_server service listens on TCP port 8887 without authentication. It accepts a port number and data from network requests and uses them to create files under /var/run/. The service runs with root privileges and does not validate existing symbolic links before writing to files. Consequently, a remote unauthenticated attacker could exploit a pre-existing symbolic link to create or overwrite files with attacker-controlled content, potentially affecting files targeted through symbolic links. This results in an unauthenticated root-privileged file write vulnerability in the Lantronix EDS5000. Read More 1 Affected Product Lantronix Inc. EDS5000 Device Server Firmware &lt;2.3.0.1R1 Product Status: known_affected Remediations Vendor fixLantronix has provided a fix and recommends users update EDS5000 device server firmware to v2.3.0.1R1. Additional Metrics Relevant CWE: CWE-59 Improper Link Resolution Before File Access ('Link Following') CVSS Version Base Score Base Severity Vector String 3.1 7.4 HIGH CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:H 4.0 8.3 HIGH CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N View CVE Details Acknowledgments Bhaveshkumar Parmar (RAY) reported this vulnerability to CISA Recommended Practices CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities. Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet. Locate control system networks and remote devices behind firewalls and isolating them from business networks. When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices. CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures. CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies. CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets. Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies. Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents. CISA also recommends users take the following measures to protect themselves from social engineering attacks: Do not click web links or open attachments in unsolicited email messages. Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams. Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks. No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time. Revision History Initial Release Date: 2026-12-17 Date Revision Summary 2026-12-17 1 Initial Publication Legal Notice and Terms of Use"
@@ -608,8 +706,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#Governance"
       ],
       "sourceUrl": "https://www.defenseone.com/threats/2026/12/new-counter-drone-handbook-lays-out-lessonsand-unsolved-problems/417977/",
       "details": "JIATF 401\u2019s guide is meant to give practical advice for fighting off small drones."
@@ -771,9 +869,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
         "#UnitedNations",
-        "#EUAIAct"
+        "#EUAIAct",
+        "#Governance"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
       "details": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act Anonymous (not verified) Wed, 12/16/2026 - 13:00 The European Commission has accepted AliExpress\u2019 action plan to remedy its infringements of the Digital Services Act (DSA). The action plan, submitted by AliExpress in October, focuses on remedying its infringements related to its risk assessment and mitigation obligations under the DSA concerning the dissemination of illegal products on its marketplace. Every EU citizen should be able to shop online safely and with confidence. The approved measures mark an important step towards strengthening consumer protection online. To adequately identify, analyse and assess the risks stemming from its service, AliExpress has committed to implementing the following solutions: Monitor and assess specific indicators to evaluate the human resources needed for the content moderation systems. Adopt specific quantitative indicators to assess the risk of dissemination of illegal products, with a focus on the risk scale, impact, survival time and the exposure of identical and similar illegal products on the platform. Assess how its recommender and advertising systems may influence and amplify the dissemination of illegal products on its marketplace, based on relevant and reliable metrics. In order to put in place reasonable, proportionate and effective mitigation measures tailored to the specific systemic risk identified, AliExpress has committed to implementing the following four solutions: Allocate and maintain adequate human moderation resources to ensure an effective detection system of illegal products. Properly enforce the penalty policy to prevent traders from repeatedly uploading illegal products on the platform, building on specific indicators. Allocate sufficient resources to properly enforce the category control and check that products contain the adequate certificate requirements.&nbsp; Allocate sufficient resources to properly enforce the brand authorisation system and implement adequate brand verification controls for branded products and products associated by sellers to unspecified brands. The Board for Digital Services was consulted on the action plan and provided its opinion on 19 November. It considered the proposed changes partially adequate to remedy the infringements, with room for improvement during the implementation phase.&nbsp; The Commission has taken the Board\u2019s opinion into consideration and has clarified key requirements that AliExpress must consider in the implementation of the action plan. Next steps AliExpress has now until 4 September 2027 to implement its action plan.&nbsp; These measures will be subjected to an external and independent audit, which AliExpress has committed to perform. AliExpress will submit the audit report to the Commission within six months after implementing the measures set out in its action plan. AliExpress will follow up with the Commission within one month to report on the implementation of the audit\u2019s recommendations.The Commission will closely supervise AliExpress' implementation of the action plan, paying particular attention to the issues which the Board considered in need of additional information. Background The Commission issued preliminary findings against AliExpress in June 2025, indicating a suspicion that AliExpress was in breach of Article 34 and 35 of the Digital Services Act (DSA) with regards to the assessment and mitigation of the systemic risk of illegal products being disseminated on its marketplace. In July 2026, these findings were confirmed in a non-compliance decision and the Commission issued a \u20ac550 million fine to AliExpress for failing to meet its risk assessment and mitigation obligations. Find further information about: Supervision of the designated very large online platforms and search engines under DSA Digital Services Act - main aspects of the regulation User rights under the Digital Services Act - an overview Related topics Online platforms and e-commerce DSA - Digital Services Act"
@@ -791,9 +889,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
         "#UnitedNations",
-        "#EUAIAct"
+        "#EUAIAct",
+        "#Governance"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
       "details": "Guidelines on trusted flaggers under the Digital Services Act Anonymous (not verified) Wed, 12/16/2026 - 11:25 The guidelines on trusted flaggers under the Digital Services Act (DSA) support the effective functioning of the mechanism and reinforce its safeguards. The Guidelines and their two annexes are available at the bottom of the page in all EU official languages. Trusted flaggers are independent entities with expertise in identifying and notifying specific types of illegal content, such as child sexual abuse material, intellectual property rights infringements and online fraud. The Commission has developed guidelines to further clarify the application of this mechanism under Article 22 of the DSA, reinforce its safeguards and support all stakeholders involved, including existing and prospective trusted flaggers, online platforms, Digital Services Coordinators (DSCs) and civil society. The guidelines address key elements of the trusted flagger mechanism under Article 22 of the DSA, including: The process of awarding trusted flagger status, which falls within the competence of DSCs, for example in the case of entities established across Member States or the type of supporting documents to be provided. Eligibility conditions for trusted flaggers, including the need to demonstrate for proven expertise in detecting and identifying specific types of illegal content, independence from online platforms, impartiality and freedom from political or other influence that could undermine their objectivity. Mechanisms to safeguard the integrity of the system, including procedures for suspending and revoking trusted flagger status where the relevant conditions are no longer met. It provides guidance to DSCs on how to maintain oversight on trusted flaggers activities. Technical and practical aspects of submitting and processing notices which flag illegal content to facilitate effective cooperation between trusted flaggers and providers of online platforms. It addresses, in particular, the interplay between notices submitted by trusted flaggers and those submitted by users. Annual transparency reporting requirements to strengthen public transparency and scrutiny of the activities of trusted flaggers. This should facilitate reporting by trusted flaggers by clarifying what information trusted flaggers should report and enable stronger consistency within the ecosystem.Transparency reporting is particularly important in helping the general public better understand the work of trusted flaggers and the broader challenges posed by illegal content online. The guidelines take due account of the feedback received during the targeted consultation on the draft guidelines, which received contributions from stakeholders with relevant experience and expertise, including online platform providers, trusted flaggers, researchers and civil society organisations. The guidelines were adopted following consultation with the European Board for Digital Services. Explore more: Questions &amp; answers about the Trusted Flaggers Who are the Trusted Flaggers under the Digital Services Act? (factsheet) Background Under the DSA, providers of online platforms must give priority to notices submitted by trusted flaggers, as these notices are expected to be more accurate and easier to process (while they must also process notices coming to them from all users of their services). Online platforms remain responsible for assessing whether the notified content is illegal and whether any content moderation action is necessary. Voluntary cooperation mechanisms between online platforms and organisations with expertise in specific areas of illegal content predate the DSA and have a demonstrated track record of success, for example in combating the dissemination of child sexual abuse material and supporting copyright enforcement. Article 22 of the DSA codified and harmonised these mechanisms across the EU and introduced safeguards to ensure that trusted flaggers operate independently, objectively and transparently. It also introduced new rules to enhance public scrutiny of their activities and ensure full respect for fundamental rights, including freedom of expression. Since the implementation of the DSA in 2024, almost 100 entities have been awarded trusted flagger status across a diverse range of areas of expertise. During this period, trusted flaggers, online platforms, DSCs and the Commission have gained valuable practical experience on the functioning of the mechanism. Downloads 1. Guidelines_BG Download&nbsp; 1. Guidelines_CS Download&nbsp; 1. Guidelines_DA Download&nbsp; 1. Guidelines_DE Download&nbsp; 1. Guidelines_EL Download&nbsp; 1. Guidelines_EN Download&nbsp; 1. Guidelines_ES Download&nbsp; 1. Guidelines_FI Download&nbsp; 1. Guidelines_FR Download&nbsp; 1. Guidelines_GA Download&nbsp; 1. Guidelines_HU Download&nbsp; 1. Guidelines_IT Download&nbsp; 1. Guidelines_LT Download&nbsp; 1. Guidelines_LV Download&nbsp; 1. Guidelines_MT Download&nbsp; 1. Guidelines_NL Download&nbsp; 1. Guidelines_PL Download&nbsp; 1. Guidelines_RO Download&nbsp; 1. Guidelines_SK Download&nbsp; 1. Guidelines_SL Download&nbsp; 1. Guidelines_SV Download&nbsp; 2. Annex I_BG Download&nbsp; 2. Annex I_CS Download&nbsp; 2. Annex I_DA Download&nbsp; 2. Annex I_DE Download&nbsp; 2. Annex I_EL Download&nbsp; 2. Annex I_EN Download&nbsp; 2. Annex I_ES Download&nbsp; 2. Annex I_ET Download&nbsp; 2. Annex I_FI Download&nbsp; 2. Annex I_FR Download&nbsp; 2. Annex I_GA Download&nbsp; 2. Annex I_HR Download&nbsp; 2. Annex I_HU Download&nbsp; 2. Annex I_IT Download&nbsp; 2. Annex I_LT Download&nbsp; 2. Annex I_LV Download&nbsp; 2. Annex I_MT Download&nbsp; 2. Annex I_NL Download&nbsp; 2. Annex I_PL Download&nbsp; 2. Annex I_PT Download&nbsp; 2. Annex I_RO Download&nbsp; 2. Annex I_SK Download&nbsp; 2. Annex I_SL Download&nbsp; 2. Annex I_SV Download&nbsp; 3. Annex II_BG Download&nbsp; 3. Annex II_CS Download&nbsp; 3. Annex II_DA Download&nbsp; 3. Annex II_DE Download&nbsp; 3. Annex II_EL Download&nbsp; 3. Annex II_EN Download&nbsp; 3. Annex II_ES Download&nbsp; 3. Annex II_ET Download&nbsp; 3. Annex II_FI Download&nbsp; 3. Annex II_FR Download&nbsp; 3. Annex II_GA Download&nbsp; 3. Annex II_HR Download&nbsp; 3. Annex II_HU Download&nbsp; 3. Annex II_IT Download&nbsp; 3. Annex II_LT Download&nbsp; 3. Annex II_LV Download&nbsp; 3. Annex II_MT Download&nbsp; 3. Annex II_NL Download&nbsp; 3. Annex II_PL Download&nbsp; 3. Annex II_PT Download&nbsp; 3. Annex II_RO Download&nbsp; 3. Annex II_SK Download&nbsp; 3. Annex II_SL Download&nbsp; 3. Annex II_SV Download&nbsp; Guidelines_ET Download&nbsp; Guidelines_HR Download&nbsp; Guidelines_PT Download&nbsp; Related topics Online platforms and e-commerce DSA - Digital Services Act"
@@ -832,9 +930,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
         "#UnitedNations",
-        "#EUAIAct"
+        "#EUAIAct",
+        "#Governance"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
       "details": "Call for evidence on the Digital Services Act evaluation Anonymous (not verified) Fri, 12/04/2026 - 09:13 &nbsp; Opening: 04 December 2026 &nbsp; Closing: 22 January 2027 The Commission is seeking input for the evaluation of the Digital Services Act (DSA). This will help assess the extent to which the DSA has met its objectives and remains fit for purpose in ensuring a safe, predictable and trustworthy online environment in a rapidly evolving digital world. Contribute to the consultation The evaluation will examine the effectiveness, efficiency, relevance and coherence of the DSA and will measure its added value for the EU. It will assess the scope of services covered by the DSA, its interplay with other legislation and its impact on the internal market and the application of specific provisions. This includes impacts on notice-and-action mechanisms, internal complaint-handling systems, out-of-court dispute settlement, codes of conduct and the requirement to appoint an EU legal representative. It will also assess the effectiveness of supervision and enforcement, the scope of obligations on small and micro enterprises and the DSA\u2019s impact on freedom of expression and information. The Commission will also examine how the DSA has affected the economic growth and development of Small and Medium sized Enterprises (SMEs) in the EU, as well as the functioning of the European Board for Digital Services. The assessment will cover the period since the DSA became applicable. Why a consultation? The Commission is consulting to gather a broad range of perspectives and first-hand input from stakeholders, experts and the wider public on the overall performance of the DSA. The feedback will support the evaluation of the Regulation\u2019s effectiveness and ensure that it remains fit for purpose in addressing emerging challenges in the digital world. Who can contribute? The Commission seeks contributions from providers of intermediary services and other digital services, businesses and trade associations, users and consumer organisations, civil society organisations, trusted flaggers, out-of-court dispute settlement bodies, national authorities, academics, the technical community and the general public. Next steps The main consultation activities are planned to take place from December 2026 till June 2027. In addition to this call for evidence, the Commission envisages targeted consultations on the obligations imposed by the DSA on small and micro enterprises and on the DSA\u2019s impact on SMEs\u2019 economic growth and development. A wide range of stakeholder groups including civil society, academia, national authorities, users and providers of intermediary services, the European Board for Digital Services and the Digital Services Expert Group will also be consulted. By November 2027, the Commission will evaluate the DSA and its impact on SMEs as well as assess the functioning of the Board for Digital Services and the application of Article 43 of the DSA on the supervisory fee and report to the European Parliament, the Council and the European Economic and Social Committee. Background The DSA is a key element of the EU\u2019s digital policy framework. It establishes a horizontal framework to help ensure a safe, predictable and trusted online environment in which fundamental rights are protected. The DSA entered into force in 2022. Some provisions started applying earlier to very large online platforms and very large online search engines, and since February 2024 the DSA has applied more generally to all other providers of intermediary services offering services to recipients located in the European Union. Under Article 91 of the DSA, the Commission is required to: (i) evaluate the DSA by 17 November 2027; (ii) to assess the potential impact of the DSA on the development and economic growth of SMEs; (iii) evaluate the functioning of the Board for Digital Services and the application of Article 43 of the DSA on the supervisory fee and report to the European Parliament, the Council and the European Economic and Social Committee. For the sake of administrative economy and effectiveness, all three reports under Article 91 will be published together in November 2027. Related topics Online platforms and e-commerce DSA - Digital Services Act"
@@ -852,15 +950,105 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AISecurity",
-        "#Meta",
-        "#UnitedNations",
-        "#Governance",
         "#Google",
-        "#EUAIAct"
+        "#UnitedNations",
+        "#EUAIAct",
+        "#Meta",
+        "#Governance",
+        "#AISecurity"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
       "details": "EU ban on AI \u2018nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including \u2018nudification' apps, and child sexual abuse material. Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU. From day one, the European Commission is also acting under the Digital Services Act. It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability and dissemination of \u2018nudification' apps on their services and how they have ensured that effective mitigating measures have been taken to prevent such dissemination. App stores are often the main way users access these apps, while search engines are another route. The Commission has asked whether these services have properly assessed the risks of potentially fuelling gender-based violence, what they are doing to stop users, including minors, from downloading illegal apps, and how they are addressing related risks on their services. Under the AI Act, these bans will be enforced by Member States' national authorities and the AI Office. Individuals and organisations can submit a complaint to the competent authorities or enforce them directly in court. A dedicated complaint tool is available for AI systems that fall within the AI Office's remit. Violations can be sanctioned with fines of up to \u20ac35 million or, for an undertaking, up to 7% of its total worldwide annual turnover. Henna Virkkunen, Executive Vice-President for Tech Sovereignty, Security and Democracy, said: \u201cNon-consensual deepfake nudes are a form of gender-based violence, mainly targeting women and girls. Removing content after the harm is done, or being transparent about it, is not nearly enough. The AI Act bans tools behind this abuse and strengthens the protection of women and children. If providers are not doing enough, the Commission will not hesitate to hold them to account.\u201d To support implementation, the Commission has also published draft guidelines for stakeholder feedback until 8 January 2027. The guidelines explain how the bans apply and complement the existing Commission guidelines on prohibited AI practices. Related topics Child safety online Trust and security Artificial intelligence"
+    },
+    {
+      "id": "live-multilateral-yemen-women-forced-into-roadside-births-",
+      "title": "Yemen: Women forced into roadside births amid funding cuts",
+      "category": "multilateral",
+      "date": "2026-12-25",
+      "impact": "MODERATE",
+      "company": "UN News AI",
+      "tldr": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while fundin...",
+      "specs": {
+        "source": "UN News AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+      "details": "As fighting displaces hundreds of thousands and humanitarian access becomes increasingly restricted in Yemen, pregnant women are delivering babies without medical care while funding shortages threaten vital services for survivors of gender-based violence."
+    },
+    {
+      "id": "live-multilateral-un-rights-chief-appalled-by-us-plan-to-d",
+      "title": "UN rights chief \u2018appalled\u2019 by US plan to deport Somali refugees",
+      "category": "multilateral",
+      "date": "2026-12-25",
+      "impact": "MODERATE",
+      "company": "UN News AI",
+      "tldr": "UN human rights chief Volker T\u00fcrk said on Thursday he was \u201cappalled\u201d by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging t...",
+      "specs": {
+        "source": "UN News AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+      "details": "UN human rights chief Volker T\u00fcrk said on Thursday he was \u201cappalled\u201d by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan."
+    },
+    {
+      "id": "live-multilateral-making-christmas-miracles-possible-in-uk",
+      "title": "Making Christmas miracles possible in Ukraine\u2019s frontline communities",
+      "category": "multilateral",
+      "date": "2026-12-25",
+      "impact": "MODERATE",
+      "company": "UN News AI",
+      "tldr": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have as...",
+      "specs": {
+        "source": "UN News AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169063",
+      "details": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them \u2013 an end to the war, so that they no longer have to be afraid."
+    },
+    {
+      "id": "live-multilateral-who-supports-national-emergency-medical-",
+      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+      "category": "multilateral",
+      "date": "2026-12-25",
+      "impact": "MODERATE",
+      "company": "UN News AI",
+      "tldr": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Heal...",
+      "specs": {
+        "source": "UN News AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+      "details": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday."
+    },
+    {
+      "id": "live-multilateral-war-torn-sudan-launches-polio-vaccine-dr",
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "category": "multilateral",
+      "date": "2026-12-25",
+      "impact": "HIGH",
+      "company": "UN News AI",
+      "tldr": "Despite the ongoing war, Sudan\u2019s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million ch...",
+      "specs": {
+        "source": "UN News AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "details": "Despite the ongoing war, Sudan\u2019s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children\u2019s Fund (UNICEF) and partners."
     }
   ]
 }
