@@ -1,7 +1,25 @@
 {
-  "timestamp": "2026-12-31T05:28:39.701549",
+  "timestamp": "2026-12-31T16:03:28.134529",
   "fetched_count": 55,
   "nodes": [
+    {
+      "id": "live-overall-how-copenhagen-charts-a-path-forward-for",
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "category": "overall",
+      "date": "2026-12-31",
+      "impact": "MODERATE",
+      "company": "MIT Tech Review AI",
+      "tldr": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations\u2019 efforts to mitigate warming. But international transport\u2014including shippin...",
+      "specs": {
+        "source": "MIT Tech Review AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "details": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations\u2019 efforts to mitigate warming. But international transport\u2014including shipping\u2014is one of the Scandinavian nation\u2019s largest industries, and it\u2019s a notoriously dirty sector, accounting for 57% of the country\u2019s emissions.&#160; Waves spray up the sides of the banana-yellow electric ferry as&#8230;"
+    },
     {
       "id": "live-overall-job-titles-of-the-future-neural-implant-",
       "title": "Job titles of the future: Neural implant trainer",
@@ -78,26 +96,6 @@
       "details": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what\u2019s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars\u2019s Chryse Planitia, extended its sampler arm, and scooped up a&#8230;"
     },
     {
-      "id": "live-overall-four-predictions-for-cybersecurity-in-20",
-      "title": "Four predictions for cybersecurity in 2027",
-      "category": "overall",
-      "date": "2026-12-31",
-      "impact": "MODERATE",
-      "company": "MIT Tech Review AI",
-      "tldr": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world\u2019s biggest companies or government a...",
-      "specs": {
-        "source": "MIT Tech Review AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#UnitedNations",
-        "#AISecurity",
-        "#Microsoft"
-      ],
-      "sourceUrl": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "details": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world\u2019s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates\u2014some rushed out to fix AI-discovered flaws\u2014hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,&#8230;"
-    },
-    {
       "id": "live-agentic_ai-up-to-4-5x-faster-lfm3-on-laptops-and-ph",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "category": "agentic_ai",
@@ -128,8 +126,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AgenticAI",
-        "#Governance"
+        "#Governance",
+        "#AgenticAI"
       ],
       "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "details": "Live news development fetched from official RSS feed."
@@ -147,8 +145,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AgenticAI",
-        "#Reasoning"
+        "#Reasoning",
+        "#AgenticAI"
       ],
       "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
       "details": "Live news development fetched from official RSS feed."
@@ -190,6 +188,24 @@
       "details": "Live news development fetched from official RSS feed."
     },
     {
+      "id": "live-agentic_ai-ai-trends-2027-what-s-next-for-ai-agents",
+      "title": "AI Trends 2027: What's next for AI agents and agentic AI [video]",
+      "category": "agentic_ai",
+      "date": "2026-12-31",
+      "impact": "MODERATE",
+      "company": "HackerNews Agentic AI",
+      "tldr": "Article URL: https://www.youtube.com/watch?v=2esNdX4-djY Comments URL: https://news.ycombinator.com/item?id=51129479 Points: 1 # Comments: 0",
+      "specs": {
+        "source": "HackerNews Agentic AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#AgenticAI"
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=2esNdX4-djY",
+      "details": "Article URL: https://www.youtube.com/watch?v=2esNdX4-djY Comments URL: https://news.ycombinator.com/item?id=51129479 Points: 1 # Comments: 0"
+    },
+    {
       "id": "live-agentic_ai-show-hn-nyocoder-agentic-ai-for-visual-s",
       "title": "Show HN: NyoCoder \u2013 Agentic AI for Visual Studio 2005-2026 (Windows XP+)",
       "category": "agentic_ai",
@@ -202,12 +218,12 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AgenticAI",
+        "#UnitedNations",
         "#OpenAI",
-        "#UnitedNations"
+        "#AgenticAI"
       ],
       "sourceUrl": "https://github.com/randomNinja64/NyoCoder",
-      "details": "I've been working on an open-source (MIT License) Visual Studio extension called NyoCoder and I figured I'd share it here.This extension brings AI-driven agentic development to Visual Studio 2005-2026. The software is written in .NET 4 (the 2005-2008 build is written in .NET 3.5) and runs on Windows XP or above. The agent can edit files, run commands and web searches, assist with debugging operations, and plenty more.I'm primarily targeting users of local models and use it myself with a Lemonade server at home running Mistral's new NemoChonk Nano model. The OpenAI-compatible Chat Completions and Responses APIs are supported.I've been able to add a few much-needed features as of late, such as- MCP Support- Firecrawl and SearXNG support for web crawling- ChatGPT (Plus/Pro) sign-inThank you for taking a look. If you have any questions or comments, please let me know. Also, if anyone makes anything cool with it, I would really like to see. Comments URL: https://news.ycombinator.com/item?id=51104060 Points: 3 # Comments: 2"
+      "details": "I've been working on an open-source (MIT License) Visual Studio extension called NyoCoder and I figured I'd share it here.This extension brings AI-driven agentic development to Visual Studio 2005-2026. The software is written in .NET 4 (the 2005-2008 build is written in .NET 3.5) and runs on Windows XP or above. The agent can edit files, run commands and web searches, assist with debugging operations, and plenty more.I'm primarily targeting users of local models and use it myself with a Lemonade server at home running Mistral's new NemoChonk Nano model. The OpenAI-compatible Chat Completions and Responses APIs are supported.I've been able to add a few much-needed features as of late, such as- MCP Support- Firecrawl and SearXNG support for web crawling- ChatGPT (Plus/Pro) sign-inThank you for taking a look. If you have any questions or comments, please let me know. Also, if anyone makes anything cool with it, I would really like to see. Comments URL: https://news.ycombinator.com/item?id=51104060 Points: 4 # Comments: 2"
     },
     {
       "id": "live-agentic_ai-meredith-whittaker-explains-risks-of-age",
@@ -265,25 +281,6 @@
       "details": "Article URL: https://garrettstimpson.ca/posts/2026/12/24/central-intake-non-stop-ai-agent-under-5-dollars-a-month/ Comments URL: https://news.ycombinator.com/item?id=51041642 Points: 4 # Comments: 0"
     },
     {
-      "id": "live-agentic_ai-harbor-open-source-mcp-gateway-for-agent",
-      "title": "Harbor \u2013 Open-Source MCP Gateway for Agentic AI and API Governance",
-      "category": "agentic_ai",
-      "date": "2026-12-31",
-      "impact": "MODERATE",
-      "company": "HackerNews Agentic AI",
-      "tldr": "Article URL: https://github.com/vijaydeepsinha/harbor Comments URL: https://news.ycombinator.com/item?id=50964333 Points: 2 # Comments: 0",
-      "specs": {
-        "source": "HackerNews Agentic AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#AgenticAI",
-        "#Governance"
-      ],
-      "sourceUrl": "https://github.com/vijaydeepsinha/harbor",
-      "details": "Article URL: https://github.com/vijaydeepsinha/harbor Comments URL: https://news.ycombinator.com/item?id=50964333 Points: 2 # Comments: 0"
-    },
-    {
       "id": "live-models-animating-worlds",
       "title": "Animating worlds",
       "category": "models",
@@ -314,9 +311,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AgenticAI",
+        "#UnitedNations",
         "#OpenAI",
-        "#UnitedNations"
+        "#AgenticAI"
       ],
       "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "details": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
@@ -334,8 +331,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#OpenAI",
-        "#Reasoning"
+        "#Reasoning",
+        "#OpenAI"
       ],
       "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
       "details": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
@@ -353,8 +350,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#OpenAI",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#OpenAI"
       ],
       "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
       "details": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
@@ -390,8 +387,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#NVIDIA",
-        "#Governance"
+        "#Governance",
+        "#NVIDIA"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
       "details": "Editor\u2019s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production \u2014 from transparent research copilots [\u2026]"
@@ -409,10 +406,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#NVIDIA",
         "#UnitedNations",
-        "#AgenticAI",
-        "#Perplexity"
+        "#NVIDIA",
+        "#Perplexity",
+        "#AgenticAI"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
       "details": "Perplexity is extending agents from the cloud to users\u2019 local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity\u2019s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following [\u2026]"
@@ -430,9 +427,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#NVIDIA",
         "#UnitedNations",
-        "#Governance"
+        "#Governance",
+        "#NVIDIA"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
       "details": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But [\u2026]"
@@ -450,9 +447,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#NVIDIA",
         "#UnitedNations",
-        "#EUAIAct"
+        "#EUAIAct",
+        "#NVIDIA"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "details": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world\u2019s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [\u2026]"
@@ -470,9 +467,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#NVIDIA",
         "#UnitedNations",
-        "#Governance"
+        "#Governance",
+        "#NVIDIA"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
       "details": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory \u2014 from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches \u2014 he sees one thing. \u201cI see a single unit of computing,\u201d he said Thursday in a spotlight session at GTC Washington, [\u2026]"
@@ -490,10 +487,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Fellowship",
-        "#UnitedNations",
         "#AISecurity",
-        "#Governance"
+        "#UnitedNations",
+        "#Governance",
+        "#Fellowship"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
       "details": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vCenter OS Command Injection Vulnerability CVE-2026-160616 PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability CVE-2026-160618 PaperCut MF External Control of File Name or Path Vulnerability CVE-2026-160619 PaperCut MF Deserialization of Untrusted Data Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance."
@@ -511,9 +508,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Fellowship",
         "#AISecurity",
-        "#Governance"
+        "#Governance",
+        "#Fellowship"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "details": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance."
@@ -531,10 +528,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Fellowship",
-        "#UnitedNations",
         "#AISecurity",
-        "#Governance"
+        "#UnitedNations",
+        "#Governance",
+        "#Fellowship"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "details": "CISA has added three new vulnerabilities to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of&nbsp;KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the&nbsp;specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s&nbsp;KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance."
@@ -552,11 +549,11 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
+        "#AISecurity",
         "#Fellowship",
-        "#EUAIAct",
         "#UnitedNations",
-        "#AISecurity"
+        "#Governance",
+        "#EUAIAct"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "details": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.&nbsp; CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability&nbsp; CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability&nbsp; CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability&nbsp; CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability&nbsp; These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.&nbsp; Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied.&nbsp; While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria.&nbsp; Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.&nbsp;"
@@ -574,10 +571,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Fellowship",
-        "#UnitedNations",
         "#AISecurity",
-        "#Governance"
+        "#UnitedNations",
+        "#Governance",
+        "#Fellowship"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "details": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance."
@@ -721,8 +718,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#UnitedNations",
-        "#AISecurity"
+        "#AISecurity",
+        "#UnitedNations"
       ],
       "sourceUrl": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/",
       "details": "The strategy lays an aggressive U.S. stake in space."
@@ -947,15 +944,71 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
-        "#EUAIAct",
-        "#Google",
+        "#AISecurity",
         "#Meta",
         "#UnitedNations",
-        "#AISecurity"
+        "#Governance",
+        "#Google",
+        "#EUAIAct"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
       "details": "EU ban on AI \u2018nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including \u2018nudification' apps, and child sexual abuse material. Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU. From day one, the European Commission is also acting under the Digital Services Act. It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability and dissemination of \u2018nudification' apps on their services and how they have ensured that effective mitigating measures have been taken to prevent such dissemination. App stores are often the main way users access these apps, while search engines are another route. The Commission has asked whether these services have properly assessed the risks of potentially fuelling gender-based violence, what they are doing to stop users, including minors, from downloading illegal apps, and how they are addressing related risks on their services. Under the AI Act, these bans will be enforced by Member States' national authorities and the AI Office. Individuals and organisations can submit a complaint to the competent authorities or enforce them directly in court. A dedicated complaint tool is available for AI systems that fall within the AI Office's remit. Violations can be sanctioned with fines of up to \u20ac35 million or, for an undertaking, up to 7% of its total worldwide annual turnover. Henna Virkkunen, Executive Vice-President for Tech Sovereignty, Security and Democracy, said: \u201cNon-consensual deepfake nudes are a form of gender-based violence, mainly targeting women and girls. Removing content after the harm is done, or being transparent about it, is not nearly enough. The AI Act bans tools behind this abuse and strengthens the protection of women and children. If providers are not doing enough, the Commission will not hesitate to hold them to account.\u201d To support implementation, the Commission has also published draft guidelines for stakeholder feedback until 8 January 2027. The guidelines explain how the bans apply and complement the existing Commission guidelines on prohibited AI practices. Related topics Child safety online Trust and security Artificial intelligence"
+    },
+    {
+      "id": "live-multilateral-gaza-farmers-slowly-return-to-damaged-fi",
+      "title": "Gaza farmers slowly return to damaged fields",
+      "category": "multilateral",
+      "date": "2026-12-31",
+      "impact": "MODERATE",
+      "company": "UN News AI",
+      "tldr": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-H...",
+      "specs": {
+        "source": "UN News AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+      "details": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land."
+    },
+    {
+      "id": "live-multilateral-general-assembly-adopts-trimmed-3-39-bil",
+      "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+      "category": "multilateral",
+      "date": "2026-12-31",
+      "impact": "MODERATE",
+      "company": "UN News AI",
+      "tldr": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its&nbsp;budget committe...",
+      "specs": {
+        "source": "UN News AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations"
+      ],
+      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169093",
+      "details": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its&nbsp;budget committee reached consensus following many late nights and \u201cgruelling negotiations\u201d."
+    },
+    {
+      "id": "live-multilateral-refugee-and-migrant-deaths-at-sea-rise-d",
+      "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+      "category": "multilateral",
+      "date": "2026-12-31",
+      "impact": "HIGH",
+      "company": "UN News AI",
+      "tldr": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, ...",
+      "specs": {
+        "source": "UN News AI",
+        "type": "Live RSS Feed"
+      },
+      "tags": [
+        "#UnitedNations",
+        "#Governance",
+        "#Fellowship"
+      ],
+      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169092",
+      "details": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said&nbsp;in a fresh call for action to save lives at sea."
     },
     {
       "id": "live-multilateral-un-chief-lays-wreath-in-honour-of-fallen",
@@ -992,60 +1045,6 @@
       ],
       "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169090",
       "details": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities."
-    },
-    {
-      "id": "live-multilateral-un-agencies-assist-240-people-rescued-of",
-      "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
-      "category": "multilateral",
-      "date": "2026-12-31",
-      "impact": "MODERATE",
-      "company": "UN News AI",
-      "tldr": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked are receiving support from two UN agencies.",
-      "specs": {
-        "source": "UN News AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169089",
-      "details": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked are receiving support from two UN agencies."
-    },
-    {
-      "id": "live-multilateral-un-upholds-commitment-to-lebanon-as-peac",
-      "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-      "category": "multilateral",
-      "date": "2026-12-31",
-      "impact": "MODERATE",
-      "company": "UN News AI",
-      "tldr": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an en...",
-      "specs": {
-        "source": "UN News AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169088",
-      "details": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.&nbsp;"
-    },
-    {
-      "id": "live-multilateral-world-news-in-brief-more-people-displace",
-      "title": "World News in Brief: More people displaced in Yemen, \u2018dire\u2019 conditions in rain-hit Gaza, WHO reports",
-      "category": "multilateral",
-      "date": "2026-12-31",
-      "impact": "MODERATE",
-      "company": "UN News AI",
-      "tldr": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN mi...",
-      "specs": {
-        "source": "UN News AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169087",
-      "details": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).&nbsp;"
     }
   ]
 }
