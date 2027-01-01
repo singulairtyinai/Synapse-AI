@@ -1,6 +1,6 @@
 {
-  "timestamp": "2027-01-01T12:16:32.736958",
-  "fetched_count": 50,
+  "timestamp": "2027-01-01T21:59:55.739355",
+  "fetched_count": 45,
   "nodes": [
     {
       "id": "live-overall-until-breathing-feels-good",
@@ -51,8 +51,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
-        "#EUAIAct"
+        "#EUAIAct",
+        "#Governance"
       ],
       "sourceUrl": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
       "details": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell\u2019s speech motor cortex, positioned to record commands his body could no&#8230;"
@@ -219,8 +219,8 @@
       },
       "tags": [
         "#AgenticAI",
-        "#OpenAI",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#OpenAI"
       ],
       "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "details": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
@@ -238,8 +238,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Reasoning",
-        "#OpenAI"
+        "#OpenAI",
+        "#Reasoning"
       ],
       "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
       "details": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
@@ -257,8 +257,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#OpenAI",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#OpenAI"
       ],
       "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
       "details": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
@@ -313,10 +313,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Perplexity",
         "#AgenticAI",
+        "#UnitedNations",
         "#NVIDIA",
-        "#UnitedNations"
+        "#Perplexity"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
       "details": "Perplexity is extending agents from the cloud to users\u2019 local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity\u2019s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following [\u2026]"
@@ -335,8 +335,8 @@
       },
       "tags": [
         "#Governance",
-        "#NVIDIA",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#NVIDIA"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
       "details": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But [\u2026]"
@@ -355,8 +355,8 @@
       },
       "tags": [
         "#EUAIAct",
-        "#NVIDIA",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#NVIDIA"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "details": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world\u2019s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [\u2026]"
@@ -375,8 +375,8 @@
       },
       "tags": [
         "#Governance",
-        "#NVIDIA",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#NVIDIA"
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
       "details": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory \u2014 from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches \u2014 he sees one thing. \u201cI see a single unit of computing,\u201d he said Thursday in a spotlight session at GTC Washington, [\u2026]"
@@ -394,9 +394,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Fellowship",
+        "#Governance",
         "#AISecurity",
-        "#Governance"
+        "#Fellowship"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
       "details": "CISA has added one new vulnerability to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of&nbsp;KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the&nbsp;specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s&nbsp;KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance."
@@ -414,10 +414,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Fellowship",
-        "#AISecurity",
         "#Governance",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#AISecurity",
+        "#Fellowship"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
       "details": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vCenter OS Command Injection Vulnerability CVE-2026-160616 PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability CVE-2026-160618 PaperCut MF External Control of File Name or Path Vulnerability CVE-2026-160619 PaperCut MF Deserialization of Untrusted Data Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance."
@@ -435,9 +435,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Fellowship",
+        "#Governance",
         "#AISecurity",
-        "#Governance"
+        "#Fellowship"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "details": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance."
@@ -455,10 +455,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Fellowship",
-        "#AISecurity",
         "#Governance",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#AISecurity",
+        "#Fellowship"
       ],
       "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "details": "CISA has added three new vulnerabilities to its&nbsp;Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA\u2019s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of&nbsp;KEV Catalog vulnerabilities. CISA will continue to add vulnerabilities to the catalog that meet the&nbsp;specified criteria. Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA\u2019s&nbsp;KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance."
@@ -476,9 +476,9 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
-        "#AISecurity",
         "#EUAIAct",
+        "#AISecurity",
+        "#Governance",
         "#UnitedNations",
         "#Fellowship"
       ],
@@ -624,8 +624,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#AISecurity",
-        "#UnitedNations"
+        "#UnitedNations",
+        "#AISecurity"
       ],
       "sourceUrl": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/",
       "details": "The strategy lays an aggressive U.S. stake in space."
@@ -769,8 +769,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
         "#EUAIAct",
+        "#Governance",
         "#UnitedNations"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
@@ -789,8 +789,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
         "#EUAIAct",
+        "#Governance",
         "#UnitedNations"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
@@ -809,10 +809,10 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
-        "#Microsoft",
         "#EUAIAct",
-        "#UnitedNations"
+        "#Governance",
+        "#UnitedNations",
+        "#Microsoft"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
       "details": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure). The companies now have six months to ensure full compliance of their cloud services with the applicable DMA obligations. The investigation Today's decisions follow two separate investigations launched on 18 November 2025. During these investigations, the Commission had intense exchanges with the companies concerned as well as the cloud industry at large: cloud customers, alternative cloud providers, independent software vendors and other market players. Following these exchanges, on 25 June 2026, the Commission informed Amazon and Microsoft of its preliminary view that they meet the requirements to be designated as gatekeepers, in relation to their cloud computing services. Today's decisions confirm such findings, in particular that: The two companies are the largest cloud providers in the EU. AWS and Azure are important gateways for countless businesses that need to deploy, operate, and scale digital services for consumers, across a wide range of industries such as travel, healthcare, finance and retail. They have held a durable leading market position for nearly two decades. The size of AWS's and Azure's operations, together with the breadth of their cloud offerings create a strong dependence on the two ecosystems, where proprietary technical features in particular make it difficult for businesses to switch to alternative providers. These structural characteristics are reinforced by large\u2011scale investments in artificial intelligence (AI) services, that are becoming increasingly relevant for businesses to deliver their services. Next steps for AWS and Azure Amazon and Microsoft have six months to ensure that AWS and Azure are compliant with the relevant obligations under the DMA, offering more choice and innovation opportunities to users of gatekeepers' services. The Commission will continue the ongoing dialogue with the companies to ensure the effective implementation and compliance with these obligations. Read the full press release Related topics Online platforms and e-commerce DMA - Digital Markets Act Related content Press release18 November 2025Commission launches market investigations on cloud computing services under the Digital Markets ActThe European Commission opened three market investigations on cloud computing services under the Digital Markets Act (DMA). Press release25 June 2026Commission reaches preliminary position that Amazon's and Microsoft's market leading cloud services should be designated under the DMAThe Commission has informed Amazon and Microsoft of its preliminary view that they should be designated as gatekeepers under the Digital Markets Act (DMA), for their cloud computing services, Amazon Web Services (AWS) and Microsoft Azure (Azure) respectively."
@@ -830,8 +830,8 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
         "#EUAIAct",
+        "#Governance",
         "#UnitedNations"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
@@ -850,107 +850,15 @@
         "type": "Live RSS Feed"
       },
       "tags": [
-        "#Governance",
-        "#AISecurity",
         "#EUAIAct",
-        "#UnitedNations",
         "#Google",
+        "#AISecurity",
+        "#Governance",
+        "#UnitedNations",
         "#Meta"
       ],
       "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
       "details": "EU ban on AI \u2018nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including \u2018nudification' apps, and child sexual abuse material. Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU. From day one, the European Commission is also acting under the Digital Services Act. It has sent requests for information to Google Play, the Apple App Store, Google Search and Meta about the potential availability and dissemination of \u2018nudification' apps on their services and how they have ensured that effective mitigating measures have been taken to prevent such dissemination. App stores are often the main way users access these apps, while search engines are another route. The Commission has asked whether these services have properly assessed the risks of potentially fuelling gender-based violence, what they are doing to stop users, including minors, from downloading illegal apps, and how they are addressing related risks on their services. Under the AI Act, these bans will be enforced by Member States' national authorities and the AI Office. Individuals and organisations can submit a complaint to the competent authorities or enforce them directly in court. A dedicated complaint tool is available for AI systems that fall within the AI Office's remit. Violations can be sanctioned with fines of up to \u20ac35 million or, for an undertaking, up to 7% of its total worldwide annual turnover. Henna Virkkunen, Executive Vice-President for Tech Sovereignty, Security and Democracy, said: \u201cNon-consensual deepfake nudes are a form of gender-based violence, mainly targeting women and girls. Removing content after the harm is done, or being transparent about it, is not nearly enough. The AI Act bans tools behind this abuse and strengthens the protection of women and children. If providers are not doing enough, the Commission will not hesitate to hold them to account.\u201d To support implementation, the Commission has also published draft guidelines for stakeholder feedback until 8 January 2027. The guidelines explain how the bans apply and complement the existing Commission guidelines on prohibited AI practices. Related topics Child safety online Trust and security Artificial intelligence"
-    },
-    {
-      "id": "live-multilateral-world-news-in-brief-escalating-violence-",
-      "title": "World News in Brief: Escalating violence in Sudan\u2019s Gedaref state, \u2018Gruesome killings\u2019 in Mozambique",
-      "category": "multilateral",
-      "date": "2027-01-01",
-      "impact": "MODERATE",
-      "company": "UN News AI",
-      "tldr": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination off...",
-      "specs": {
-        "source": "UN News AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169098",
-      "details": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday."
-    },
-    {
-      "id": "live-multilateral-gaza-and-west-bank-palestinians-still-fa",
-      "title": "Gaza and West Bank: Palestinians still facing death and violence",
-      "category": "multilateral",
-      "date": "2027-01-01",
-      "impact": "MODERATE",
-      "company": "UN News AI",
-      "tldr": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza an...",
-      "specs": {
-        "source": "UN News AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169096",
-      "details": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank."
-    },
-    {
-      "id": "live-multilateral-gaza-farmers-slowly-return-to-damaged-fi",
-      "title": "Gaza farmers slowly return to damaged fields",
-      "category": "multilateral",
-      "date": "2027-01-01",
-      "impact": "MODERATE",
-      "company": "UN News AI",
-      "tldr": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-H...",
-      "specs": {
-        "source": "UN News AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169094",
-      "details": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land."
-    },
-    {
-      "id": "live-multilateral-general-assembly-adopts-trimmed-3-39-bil",
-      "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
-      "category": "multilateral",
-      "date": "2027-01-01",
-      "impact": "MODERATE",
-      "company": "UN News AI",
-      "tldr": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its&nbsp;budget committe...",
-      "specs": {
-        "source": "UN News AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169093",
-      "details": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its&nbsp;budget committee reached consensus following many late nights and \u201cgruelling negotiations\u201d."
-    },
-    {
-      "id": "live-multilateral-refugee-and-migrant-deaths-at-sea-rise-d",
-      "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
-      "category": "multilateral",
-      "date": "2027-01-01",
-      "impact": "HIGH",
-      "company": "UN News AI",
-      "tldr": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, ...",
-      "specs": {
-        "source": "UN News AI",
-        "type": "Live RSS Feed"
-      },
-      "tags": [
-        "#Fellowship",
-        "#Governance",
-        "#UnitedNations"
-      ],
-      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169092",
-      "details": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said&nbsp;in a fresh call for action to save lives at sea."
     }
   ]
 }
